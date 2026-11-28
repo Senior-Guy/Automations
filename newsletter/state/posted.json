@@ -3569,6 +3569,12 @@
    "status": "posted",
    "label": "Samsung Recompose Photo Feature",
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+  },
+  "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
+   "ts": 1795899624,
+   "status": "posted",
+   "label": "Anthropic Addresses Claude Sabotage Claims",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
   }
  }
 }
