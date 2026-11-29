@@ -3581,6 +3581,12 @@
    "status": "posted",
    "label": "LlamaIndex Launches OCRia-nano-1",
    "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
+  },
+  "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
+   "ts": 1795946428,
+   "status": "posted",
+   "label": "Amateurs Use OpenAI to Hunt Exoplanets",
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
   }
  }
 }
