@@ -3575,6 +3575,12 @@
    "status": "posted",
    "label": "Anthropic Addresses Claude Sabotage Claims",
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
+  },
+  "www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser": {
+   "ts": 1795932039,
+   "status": "posted",
+   "label": "LlamaIndex Launches OCRia-nano-1",
+   "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
   }
  }
 }
