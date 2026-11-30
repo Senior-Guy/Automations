@@ -3851,6 +3851,30 @@
    "status": "posted",
    "label": "Anthropic Research Targets Post‑Quantum Crypto",
    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat"
+  },
+  "the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
+   "ts": 1796068842,
+   "status": "posted",
+   "label": "OpenAI Calls for Superintelligence Standards",
+   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
+  },
+  "the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers": {
+   "ts": 1796068848,
+   "status": "posted",
+   "label": "Claude Finds Post‑Quantum Flaw",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
+   "ts": 1796068855,
+   "status": "posted",
+   "label": "OpenAI Countersues Apple",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
+  },
+  "research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
+   "ts": 1796068863,
+   "status": "posted",
+   "label": "Google Climate Sustainability",
+   "title": "Bringing climate risk into focus with GenFocal"
   }
  }
 }
