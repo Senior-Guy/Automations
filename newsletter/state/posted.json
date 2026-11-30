@@ -3665,6 +3665,12 @@
    "status": "posted",
    "label": "AI's Opaque Impact on Science",
    "title": "AI learns from us. How can we learn from AI?"
+  },
+  "huggingface.co/blog/arm/edge-ai-in-wonderland": {
+   "ts": 1796040030,
+   "status": "posted",
+   "label": "Missing Article",
+   "title": "Edge AI in wonderland"
   }
  }
 }
