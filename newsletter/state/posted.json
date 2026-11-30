@@ -3911,6 +3911,24 @@
    "status": "posted",
    "label": "OpenAI Calls for Superintelligence Limits",
    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
+  },
+  "arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos": {
+   "ts": 1796079637,
+   "status": "posted",
+   "label": "Valve Cancels Steam Next Fest",
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
+  },
+  "arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware": {
+   "ts": 1796079644,
+   "status": "posted",
+   "label": "China Tightens Robotics Export Controls",
+   "title": "China’s new export rules may block US access to robotics hardware"
+  },
+  "huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+   "ts": 1796079650,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "State of Open Source on Hugging Face: Fall 2026"
   }
  }
 }
