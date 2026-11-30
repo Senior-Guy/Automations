@@ -3707,6 +3707,36 @@
    "status": "posted",
    "label": "Amazon Launches AI Office Suite",
    "title": "Amazon launches AI office apps to challenge Microsoft and Google"
+  },
+  "the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
+   "ts": 1796050836,
+   "status": "posted",
+   "label": "Anthropic Delays Model Pretraining",
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
+  },
+  "the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong": {
+   "ts": 1796050845,
+   "status": "posted",
+   "label": "Caine Prize Clears Author",
+   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong"
+  },
+  "arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions": {
+   "ts": 1796050856,
+   "status": "posted",
+   "label": "OpenAI Sues Apple",
+   "title": "OpenAI says Apple is trying to crush its hardware ambitions"
+  },
+  "techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space": {
+   "ts": 1796050863,
+   "status": "posted",
+   "label": "Caelus Space Detects Shifts",
+   "title": "This startup uses AI to predict building and bridge collapses from space"
+  },
+  "techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation": {
+   "ts": 1796050872,
+   "status": "posted",
+   "label": "Startup Secures $200M Series A",
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation"
   }
  }
 }
