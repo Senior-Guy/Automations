@@ -3935,6 +3935,12 @@
    "status": "posted",
    "label": "Anthropic Cryptography Incident Alert",
    "title": "A mystery cybersecurity paper is sowing panic in the AI world"
+  },
+  "www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code": {
+   "ts": 1796108441,
+   "status": "posted",
+   "label": "Claude-BugHunter Skill Bundle Released",
+   "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code"
   }
  }
 }
