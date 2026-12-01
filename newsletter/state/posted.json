@@ -4139,6 +4139,30 @@
    "status": "posted",
    "label": "Ergo Releases Open-Weight Model",
    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"
+  },
+  "the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses": {
+   "ts": 1796151639,
+   "status": "posted",
+   "label": "Google Plans Personal AI Search Agent",
+   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+  },
+  "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": {
+   "ts": 1796151646,
+   "status": "posted",
+   "label": "OpenAI, Anthropic Show Lower Cheating",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
+  },
+  "developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": {
+   "ts": 1796151654,
+   "status": "posted",
+   "label": "AI Agents Strain Enterprise Data",
+   "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture"
+  },
+  "developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": {
+   "ts": 1796151661,
+   "status": "posted",
+   "label": "Integrated Sensing Boosts 5G",
+   "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks"
   }
  }
 }
