@@ -4013,6 +4013,24 @@
    "status": "posted",
    "label": "AI Agents Raise New Security Risks",
    "title": "Securing the enterprise with AI detection and response"
+  },
+  "techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
+   "ts": 1796137236,
+   "status": "posted",
+   "label": "Anthropic Claude Joins AWS AI Factories",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time"
+  },
+  "techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": {
+   "ts": 1796137245,
+   "status": "posted",
+   "label": "Startup Launches Breath‑Testing Device",
+   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
+  },
+  "www.wired.com/story/youtube-year-end-recaps-generative-ai": {
+   "ts": 1796137257,
+   "status": "posted",
+   "label": "YouTube AI Narrative Tool",
+   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal"
   }
  }
 }
