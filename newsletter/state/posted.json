@@ -3953,6 +3953,18 @@
    "status": "posted",
    "label": "Aries Secures Funding for Larger Acquisitions",
    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
+  },
+  "the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness": {
+   "ts": 1796121731,
+   "status": "posted",
+   "label": "Anthropic Models Threaten Lattice Crypto",
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness"
+  },
+  "www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
+   "ts": 1796121737,
+   "status": "posted",
+   "label": "Anthropic Lattice Crypto Breakthrough",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
   }
  }
 }
