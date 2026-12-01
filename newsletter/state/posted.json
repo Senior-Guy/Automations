@@ -4067,6 +4067,42 @@
    "status": "posted",
    "label": "Nvidia CEO Defends China Chip Sales",
    "title": "Huang defends China chip strategy, denies national security violations"
+  },
+  "openai.com/index/openai-aws-reinvent-2026": {
+   "ts": 1796144443,
+   "status": "posted",
+   "label": "OpenAI, AWS Expand Enterprise AI Partnership",
+   "title": "OpenAI and AWS expand partnership at re:Invent"
+  },
+  "the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap": {
+   "ts": 1796144450,
+   "status": "posted",
+   "label": "GITEX GLOBAL Dubai 2024",
+   "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap"
+  },
+  "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+   "ts": 1796144457,
+   "status": "posted",
+   "label": "Scientific Literature Customizations Launched",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity"
+  },
+  "techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
+   "ts": 1796144463,
+   "status": "posted",
+   "label": "Google Expands Favorites, Analytics",
+   "title": "Google expands its tools for publishers as search traffic dries up"
+  },
+  "www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral": {
+   "ts": 1796144470,
+   "status": "posted",
+   "label": "Mistral Unveils Multimodal Embed",
+   "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder"
+  },
+  "www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai": {
+   "ts": 1796144482,
+   "status": "posted",
+   "label": "Fincher and Morissette Face Fan Backlash",
+   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI"
   }
  }
 }
