@@ -4031,6 +4031,42 @@
    "status": "posted",
    "label": "YouTube AI Narrative Tool",
    "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal"
+  },
+  "www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network": {
+   "ts": 1796140838,
+   "status": "posted",
+   "label": "Evolving Networks for Probabilistic AI",
+   "title": "Building the next cognitive network"
+  },
+  "huggingface.co/blog/allenai/dr-tulu2": {
+   "ts": 1796140844,
+   "status": "posted",
+   "label": "Missing Article Content",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
+  },
+  "www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": {
+   "ts": 1796140851,
+   "status": "posted",
+   "label": "Nvidia CEO Denies Spy Allegations",
+   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’"
+  },
+  "huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+   "ts": 1796140858,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
+  },
+  "www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": {
+   "ts": 1796140865,
+   "status": "posted",
+   "label": "Nvidia, SpaceX Unveil Kyber Galaxy",
+   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year"
+  },
+  "techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations": {
+   "ts": 1796140871,
+   "status": "posted",
+   "label": "Nvidia CEO Defends China Chip Sales",
+   "title": "Huang defends China chip strategy, denies national security violations"
   }
  }
 }
