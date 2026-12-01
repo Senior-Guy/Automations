@@ -4265,6 +4265,18 @@
    "status": "posted",
    "label": "SpaceX, Nvidia Detail Starmind Chips",
    "title": "SpaceX is planning to launch $19 billion of chips into space every year"
+  },
+  "www.theverge.com/tech/1048416/google-ai-training-settings-search-history": {
+   "ts": 1796166029,
+   "status": "posted",
+   "label": "Google Adds AI Training Opt‑Out",
+   "title": "Google will allow you to opt out of AI training without losing your search history"
+  },
+  "news.mit.edu/2026/children-ai-and-chatbots-1201": {
+   "ts": 1796166035,
+   "status": "posted",
+   "label": "AI Toys and Childhood Ethics",
+   "title": "Children, AI, and chatbots"
   }
  }
 }
