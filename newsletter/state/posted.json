@@ -4355,6 +4355,36 @@
    "status": "posted",
    "label": "Jensen Huang's Return Controversy",
    "title": "Will Congress hunt Jensen Huang for sport?"
+  },
+  "techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": {
+   "ts": 1796220030,
+   "status": "posted",
+   "label": "Ora Secures $435M Valuation",
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents"
+  },
+  "techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture": {
+   "ts": 1796220037,
+   "status": "posted",
+   "label": "Reliance-Accenture AI Venture",
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture"
+  },
+  "techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas": {
+   "ts": 1796220043,
+   "status": "posted",
+   "label": "Motional Launches Driverless Robotaxi",
+   "title": "Motional goes driverless in Las Vegas"
+  },
+  "www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion": {
+   "ts": 1796220051,
+   "status": "posted",
+   "label": "IBM Releases Granite Docling V2",
+   "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang"
+  },
+  "www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model": {
+   "ts": 1796220058,
+   "status": "posted",
+   "label": "Alibaba Launches Qwen-Audio-3.1-Live",
+   "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work"
   }
  }
 }
