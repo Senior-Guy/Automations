@@ -4481,6 +4481,36 @@
    "status": "posted",
    "label": "Clay Institute Reviews Riemann Prize",
    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof"
+  },
+  "the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": {
+   "ts": 1796241638,
+   "status": "posted",
+   "label": "Google Unveils Gemini Audio Models",
+   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate"
+  },
+  "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost": {
+   "ts": 1796241646,
+   "status": "posted",
+   "label": "Google Launches Gemini 4 Audio",
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
+  },
+  "www.theverge.com/tech/1048977/google-gemini-4-live-launch": {
+   "ts": 1796241653,
+   "status": "posted",
+   "label": "Google Launches Gemini 4 Live",
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do"
+  },
+  "techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": {
+   "ts": 1796241659,
+   "status": "posted",
+   "label": "Perplexity Hit by Cairn Attack",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+  },
+  "www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now": {
+   "ts": 1796241667,
+   "status": "posted",
+   "label": "Benchmark Reveals Model Weaknesses",
+   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)"
   }
  }
 }
