@@ -4295,6 +4295,18 @@
    "status": "posted",
    "label": "Top AI Gateways 2026",
    "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked"
+  },
+  "www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model": {
+   "ts": 1796194830,
+   "status": "posted",
+   "label": "Amazon Releases Ergo Model",
+   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding"
+  },
+  "www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response": {
+   "ts": 1796194836,
+   "status": "posted",
+   "label": "Google DeepMind Launches CellGemma",
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response"
   }
  }
 }
