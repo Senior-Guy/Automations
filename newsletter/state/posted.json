@@ -4439,6 +4439,30 @@
    "status": "posted",
    "label": "NVIDIA Groq 3 LPX LPUs",
    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX"
+  },
+  "techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content": {
+   "ts": 1796230843,
+   "status": "posted",
+   "label": "AI Photo Disclosure Requirement",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content"
+  },
+  "www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked": {
+   "ts": 1796230850,
+   "status": "posted",
+   "label": "Meta Expands AI Labeling Rules",
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations"
+  },
+  "techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes": {
+   "ts": 1796230857,
+   "status": "posted",
+   "label": "Huang Testifies Chip Diversion",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+  },
+  "www.wired.com/story/deepfake-nude-ban-in-europe-not-working": {
+   "ts": 1796230864,
+   "status": "posted",
+   "label": "EU AI Clothing Removal Apps",
+   "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban"
   }
  }
 }
