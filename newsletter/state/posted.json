@@ -4313,6 +4313,12 @@
    "status": "posted",
    "label": "Prior Labs Unveils TabPFN-4",
    "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass"
+  },
+  "www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all": {
+   "ts": 1796212832,
+   "status": "posted",
+   "label": "Run AI Models Locally",
+   "title": "AI Has So Many Problems. Local AI Might Solve Them All"
   }
  }
 }
