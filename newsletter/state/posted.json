@@ -4463,6 +4463,18 @@
    "status": "posted",
    "label": "EU AI Clothing Removal Apps",
    "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban"
+  },
+  "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat": {
+   "ts": 1796234430,
+   "status": "posted",
+   "label": "Human Role in Coding Agents",
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
+  },
+  "developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b": {
+   "ts": 1796234436,
+   "status": "posted",
+   "label": "NVIDIA Releases New CodonFM Models",
+   "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B"
   }
  }
 }
