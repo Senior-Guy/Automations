@@ -4385,6 +4385,36 @@
    "status": "posted",
    "label": "Alibaba Launches Qwen-Audio-3.1-Live",
    "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work"
+  },
+  "the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers": {
+   "ts": 1796223632,
+   "status": "posted",
+   "label": "OpenAI Dots Agents Launch Europe",
+   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
+  },
+  "techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus": {
+   "ts": 1796223639,
+   "status": "posted",
+   "label": "OpenAI Updates ChatGPT App",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus"
+  },
+  "techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
+   "ts": 1796223651,
+   "status": "posted",
+   "label": "Anthropic Claude Joins AWS AI Factories",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": {
+   "ts": 1796223659,
+   "status": "posted",
+   "label": "OpenAI Dots Now on Plus",
+   "title": "OpenAI just dropped the cost of Dots by $80 a month"
+  },
+  "www.marktechpost.com/2026/12/02/cheaper-aws-alternatives": {
+   "ts": 1796223666,
+   "status": "posted",
+   "label": "Cheapest AWS Alternatives 2026",
+   "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost"
   }
  }
 }
