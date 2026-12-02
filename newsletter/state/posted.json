@@ -4307,6 +4307,12 @@
    "status": "posted",
    "label": "Google DeepMind Launches CellGemma",
    "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response"
+  },
+  "www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows": {
+   "ts": 1796201292,
+   "status": "posted",
+   "label": "Prior Labs Unveils TabPFN-4",
+   "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass"
   }
  }
 }
