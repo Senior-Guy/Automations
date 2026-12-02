@@ -4319,6 +4319,42 @@
    "status": "posted",
    "label": "Run AI Models Locally",
    "title": "AI Has So Many Problems. Local AI Might Solve Them All"
+  },
+  "the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior": {
+   "ts": 1796216431,
+   "status": "posted",
+   "label": "DeepMind Releases Cellgemma Model",
+   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior"
+  },
+  "the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": {
+   "ts": 1796216438,
+   "status": "posted",
+   "label": "Meta Launches Muse Charm",
+   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout"
+  },
+  "the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment": {
+   "ts": 1796216444,
+   "status": "posted",
+   "label": "Claude Bomb Joke Incident",
+   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment"
+  },
+  "the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028": {
+   "ts": 1796216451,
+   "status": "posted",
+   "label": "AWS Announces Trainium3SR and GPU Expansion",
+   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028"
+  },
+  "www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": {
+   "ts": 1796216458,
+   "status": "posted",
+   "label": "Google Adds Favorites to Search",
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics": {
+   "ts": 1796216464,
+   "status": "posted",
+   "label": "Jensen Huang's Return Controversy",
+   "title": "Will Congress hunt Jensen Huang for sport?"
   }
  }
 }
