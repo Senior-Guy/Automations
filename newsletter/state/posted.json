@@ -4559,6 +4559,12 @@
    "status": "posted",
    "label": "Ai2 Releases MolmoWeb 2",
    "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL"
+  },
+  "www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning": {
+   "ts": 1796288431,
+   "status": "posted",
+   "label": "NVIDIA Open‑Sources Kumo Engine",
+   "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases"
   }
  }
 }
