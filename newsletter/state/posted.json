@@ -4727,6 +4727,18 @@
    "status": "posted",
    "label": "OpenAI Climate Harm Complaint",
    "title": "OpenAI slapped with a human rights complaint over its climate pollution"
+  },
+  "arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex": {
+   "ts": 1796335239,
+   "status": "posted",
+   "label": "Amazon Requires AI Toy Pre‑Approval",
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex"
+  },
+  "news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
+   "ts": 1796335246,
+   "status": "posted",
+   "label": "MIT Lab Targets Enterprise Data",
+   "title": "Seeing the future with enterprise AI"
   }
  }
 }
