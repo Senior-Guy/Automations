@@ -36,12 +36,6 @@
    "title": "Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock",
    "ts": 1794596570
   },
-  "bbc.co.uk/news/live/c6zjry11v8w1t": {
-   "label": "",
-   "status": "skipped",
-   "title": "Nvidia CEO Jensen Huang resigns after reports of second affair deepened scandal",
-   "ts": 1794501955
-  },
   "blog.cip.org/p/ai-models-know-what-women-peace-and": {
    "label": "WPS AI Leaderboard",
    "status": "posted",
@@ -144,12 +138,6 @@
    "title": "Anthropic carelessly killed a Claude Code feature users built on, no warning",
    "ts": 1794571485
   },
-  "github.com/hyperionaidev/smolmaxxing": {
-   "label": "smolmaxxing Edge LLM",
-   "status": "posted",
-   "title": "I'm making LLMs work on small and old devices",
-   "ts": 1794501963
-  },
   "github.com/me-farza/lightreason/tree/main": {
    "label": "Lightreason Qwen Speedup",
    "status": "posted",
@@ -180,12 +168,6 @@
    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
    "ts": 1794596251
   },
-  "ipo.anthropic.com/us": {
-   "label": "Anthropic IPO",
-   "status": "posted",
-   "title": "Anthropic IPO",
-   "ts": 1794501952
-  },
   "marktechpost.com/2026/11/13/google-tpu-sync-kv-cache-transfer-library": {
    "label": "Google TPU Sync",
    "status": "posted",
@@ -197,12 +179,6 @@
    "status": "posted",
    "title": "TSMC Has Been Hacked",
    "ts": 1794571507
-  },
-  "nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-resigns-reports-extramarital-relationships-rcna608402": {
-   "label": "",
-   "status": "skipped",
-   "title": "Nvidia CEO Jensen Huang resigns after reports of extramarital relationships",
-   "ts": 1794501955
   },
   "news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113": {
    "label": "Robust AI Carter",
@@ -216,12 +192,6 @@
    "title": "New AI “copilot” helps engineers design better structures",
    "ts": 1794571514
   },
-  "nvidianews.nvidia.com/news/nvidia-announces-ceo-transition": {
-   "label": "NVIDIA CEO Transition",
-   "status": "posted",
-   "title": "NVIDIA Announces CEO Transition",
-   "ts": 1794501943
-  },
   "nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html": {
    "label": "",
    "status": "skipped",
@@ -234,23 +204,11 @@
    "title": "Trump had urged Nvidia’s Jensen Huang to fight for his job",
    "ts": 1794540144
   },
-  "nytimes.com/live/2026/11/12/business/nvidia-jensen-huang-resigns": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jensen Huang Resigns as Nvidia CEO After Affairs",
-   "ts": 1794501966
-  },
   "openai.com/business/customer-stories/amplitude": {
    "label": "",
    "status": "skipped",
    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
    "ts": 1794540144
-  },
-  "openai.com/business/customer-stories/holidays-extras-codex": {
-   "label": "Holiday Extras Codex",
-   "status": "posted",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "ts": 1794502006
   },
   "openai.com/index/amplitude": {
    "label": "Amplitude Wave",
@@ -269,12 +227,6 @@
    "status": "posted",
    "title": "AI agents have a big problem: Nobody wants to let them in",
    "ts": 1794596261
-  },
-  "reuters.com/live/nvidia-live-board-meets-fate-ceo-jensen-huang-after-affair-reports-2026-11-12": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jensen Huang resigns as Nvidia CEO immediately",
-   "ts": 1794501948
   },
   "reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12": {
    "label": "",
@@ -354,12 +306,6 @@
    "title": "The Jensen Huang Scandal Should Change Everything",
    "ts": 1794571528
   },
-  "theguardian.com/education/2026/nov/11/ai-close-to-impossible-assess-university-coursework-regulator": {
-   "label": "UK Higher Education AI Assessment",
-   "status": "posted",
-   "title": "AI makes it 'close to impossible' to assess university coursework,regulator says",
-   "ts": 1794501979
-  },
   "theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths": {
    "label": "Claude Unlocks Gödel Notebooks",
    "status": "posted",
@@ -413,12 +359,6 @@
    "status": "skipped",
    "title": "Show HN: I built a Rick and Morty explainer video generator",
    "ts": 1794571482
-  },
-  "wheresyoured.at/jensens-bizarre-adventure": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jensen's (Nvidia) Adventure",
-   "ts": 1794501985
   },
   "wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back": {
    "label": "Mansa AI Microdramas",
@@ -4667,6 +4607,30 @@
    "status": "posted",
    "label": "NVIDIA Extends Alpamayo Robotics",
    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo"
+  },
+  "techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025": {
+   "ts": 1796317230,
+   "status": "posted",
+   "label": "Nvidia Halts Megaspeed Chip Supply",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025"
+  },
+  "www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
+   "ts": 1796317238,
+   "status": "posted",
+   "label": "Amazon Restricts AI Toy Sales",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives"
+  },
+  "techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup": {
+   "ts": 1796317245,
+   "status": "posted",
+   "label": "Aikido Revenue Surges 400%",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
+  },
+  "www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model": {
+   "ts": 1796317251,
+   "status": "posted",
+   "label": "NVIDIA Releases CodonFM 5B Models",
+   "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model"
   }
  }
 }
