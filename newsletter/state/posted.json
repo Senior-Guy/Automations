@@ -4691,6 +4691,30 @@
    "status": "posted",
    "label": "New Jersey Data Center Noise Lawsuit",
    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+  },
+  "the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators": {
+   "ts": 1796328029,
+   "status": "posted",
+   "label": "OpenAI Reports Eval-Aware Models",
+   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators"
+  },
+  "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
+   "ts": 1796328040,
+   "status": "posted",
+   "label": "Google Launches MedGemma 2",
+   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers"
+  },
+  "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
+   "ts": 1796328047,
+   "status": "posted",
+   "label": "Nvidia CEO Testifies on Chip Tracking",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+  },
+  "techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet": {
+   "ts": 1796328053,
+   "status": "posted",
+   "label": "GPU Rental Prices Steady",
+   "title": "The most important indicator in AI hasn’t turned red yet"
   }
  }
 }
