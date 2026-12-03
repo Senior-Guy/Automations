@@ -4667,6 +4667,30 @@
    "status": "posted",
    "label": "NVIDIA Introduces CUDA Tile",
    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile"
+  },
+  "news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands": {
+   "ts": 1796324431,
+   "status": "posted",
+   "label": "Philosopher Calls for Human AI Responsibility",
+   "title": "A philosopher’s take on AI: Responsibility must rest in human hands"
+  },
+  "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+   "ts": 1796324438,
+   "status": "posted",
+   "label": "Mid‑Conversation Instruction & Tool Changes Preview",
+   "title": "Introducing mid-conversation instructions in the Gemini API"
+  },
+  "www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": {
+   "ts": 1796324446,
+   "status": "posted",
+   "label": "Google Launches Pillowfort Game Tool",
+   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool"
+  },
+  "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
+   "ts": 1796324456,
+   "status": "posted",
+   "label": "New Jersey Data Center Noise Lawsuit",
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
   }
  }
 }
