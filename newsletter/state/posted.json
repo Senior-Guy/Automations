@@ -4625,6 +4625,12 @@
    "status": "posted",
    "label": "MiniMax M4 Model Launch",
    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits"
+  },
+  "www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model": {
+   "ts": 1796374833,
+   "status": "posted",
+   "label": "Google Launches MedGemma 2",
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling"
   }
  }
 }
