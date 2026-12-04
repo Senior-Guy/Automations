@@ -18,41 +18,11 @@
    "title": "Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock",
    "ts": 1794596570
   },
-  "businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11": {
-   "label": "Anthropic Cancer Claim",
-   "status": "posted",
-   "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
-   "ts": 1794596235
-  },
-  "coyotetracks.org/blog/right-amount-of-ai": {
-   "label": "",
-   "status": "skipped",
-   "title": "Is there a 'right amount' of AI?",
-   "ts": 1794596267
-  },
   "developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla": {
    "label": "NVIDIA cuDLA Python Support",
    "status": "posted",
    "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
    "ts": 1794596563
-  },
-  "forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why": {
-   "label": "AI Book Destruction",
-   "status": "posted",
-   "title": "Are we just going to ignore that books are destroyed for AI?",
-   "ts": 1794596227
-  },
-  "fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots": {
-   "label": "OpenAI Robotics Team Disbanded",
-   "status": "posted",
-   "title": "OpenAI disbands its robotics team as its general models start running robots",
-   "ts": 1794596200
-  },
-  "ft.com/content/2a64f698-46dd-4178-a3f4-4c5f4c0a0926": {
-   "label": "Arm CEO Nvidia Search",
-   "status": "posted",
-   "title": "Arm boss Rene Haas approached in Nvidia CEO search",
-   "ts": 1794596171
   },
   "github.com/me-farza/lightreason/tree/main": {
    "label": "Lightreason Qwen Speedup",
@@ -60,35 +30,11 @@
    "title": "6-11X speedup running Qwen3.6 on my RTX 4090, full repo.",
    "ts": 1794596469
   },
-  "huggingface.co/blog/allenai/xybench": {
-   "label": "XYBench Benchmark",
-   "status": "posted",
-   "title": "XYBench: Helping with the problem behind the question",
-   "ts": 1794596270
-  },
   "huggingface.co/blog/ggml-org/llama-cpp-v1": {
    "label": "llama.cpp v1",
    "status": "posted",
    "title": "Llama.cpp v1 Is Out",
    "ts": 1794596524
-  },
-  "huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
-   "label": "",
-   "status": "skipped",
-   "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-   "ts": 1794596251
-  },
-  "openai.com/index/introducing-chatgpt-wallet": {
-   "label": "ChatGPT Wallet",
-   "status": "posted",
-   "title": "Introducing ChatGPT Wallet",
-   "ts": 1794596242
-  },
-  "pcworld.com/article/3283946/ai-agents-have-a-big-problem-nobody-wants-to-let-them-in.html": {
-   "label": "United AI Agent Ban",
-   "status": "posted",
-   "title": "AI agents have a big problem: Nobody wants to let them in",
-   "ts": 1794596261
   },
   "techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you": {
    "label": "",
@@ -108,12 +54,6 @@
    "title": "The unfolding Jensen Huang scandal: a timeline",
    "ts": 1794598558
   },
-  "text.npr.org/nx-s1-6029408": {
-   "label": "Google AI Overviews Policy",
-   "status": "posted",
-   "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
-   "ts": 1794596181
-  },
   "the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls": {
    "label": "",
    "status": "skipped",
@@ -125,18 +65,6 @@
    "status": "skipped",
    "title": "OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet",
    "ts": 1794598517
-  },
-  "theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391": {
-   "label": "AI Literary Scams",
-   "status": "posted",
-   "title": "AI is destroying the trust between writers and readers",
-   "ts": 1794596187
-  },
-  "theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths": {
-   "label": "Claude Unlocks Gödel Notebooks",
-   "status": "posted",
-   "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-   "ts": 1794596165
   },
   "theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow": {
    "label": "",
@@ -167,18 +95,6 @@
    "status": "skipped",
    "title": "What’s really at stake in the Jensen Huang saga",
    "ts": 1794598534
-  },
-  "youtube.com/watch?v=irk8h67ol7q": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jonathan Blow – If AI Solved Coding, Why Is My Software Still the Same? [video]",
-   "ts": 1794596177
-  },
-  "youtube.com/watch?v=yyu_geuwqoa": {
-   "label": "",
-   "status": "skipped",
-   "title": "The Downfall of Jensen Huang: Nvidia's Greed and Corruption [video]",
-   "ts": 1794596248
   },
   "the-decoder.com/jensen-huangs-ouster-likely-traces-back-to-nvidias-risky-business-practices-more-than-his-personal-life": {
    "ts": 1794604008,
@@ -4703,6 +4619,18 @@
    "status": "posted",
    "label": "Rapid Deployment of Open Models",
    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models"
+  },
+  "engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
+   "ts": 1796410826,
+   "status": "posted",
+   "label": "Meta Long Memory Search",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
+  },
+  "www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+   "ts": 1796410832,
+   "status": "posted",
+   "label": "Trump Meets Nvidia CEO",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?"
   }
  }
 }
