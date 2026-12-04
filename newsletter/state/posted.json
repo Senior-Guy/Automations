@@ -1,11 +1,5 @@
 {
  "items": {
-  "aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures": {
-   "ts": 1794607243,
-   "status": "posted",
-   "label": "OpenFold3 Preview on SageMaker",
-   "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures"
-  },
   "techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say": {
    "ts": 1794610843,
    "status": "posted",
@@ -4505,6 +4499,12 @@
    "status": "posted",
    "label": "OpenAI Evaluator Pilot Faces Complaints",
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+  },
+  "techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": {
+   "ts": 1796425233,
+   "status": "posted",
+   "label": "TSMC Invests $100B in Arizona",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
   }
  }
 }
