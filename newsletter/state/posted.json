@@ -1,11 +1,5 @@
 {
  "items": {
-  "aistudio.google.com/docs/whats-new-gemini-4-hydrogen": {
-   "label": "",
-   "status": "skipped",
-   "title": "Gemini 4 Hydrogen",
-   "ts": 1794540151
-  },
   "arstechnica.com/ai/2026/11/ai-is-the-most-likely-reason-youll-die-openai-board-member-warns": {
    "label": "OpenAI Board AI Takeover Warning",
    "status": "posted",
@@ -36,41 +30,17 @@
    "title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
    "ts": 1794596235
   },
-  "cnbc.com/2026/11/12/alice-huang-jensen-huang-nvidia-huawei.html": {
-   "label": "",
-   "status": "skipped",
-   "title": "Alice Huang tied to Nvidia's biggest Chinese competitor",
-   "ts": 1794540146
-  },
   "coyotetracks.org/blog/right-amount-of-ai": {
    "label": "",
    "status": "skipped",
    "title": "Is there a 'right amount' of AI?",
    "ts": 1794596267
   },
-  "deepmind.google/models/model-cards/gemini-4-hydrogen": {
-   "label": "",
-   "status": "skipped",
-   "title": "Gemini 4 Hydrogen",
-   "ts": 1794540176
-  },
   "developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla": {
    "label": "NVIDIA cuDLA Python Support",
    "status": "posted",
    "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
    "ts": 1794596563
-  },
-  "economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash": {
-   "label": "",
-   "status": "skipped",
-   "title": "Why You Should Expect an AI Crash",
-   "ts": 1794540125
-  },
-  "edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer": {
-   "label": "Edge0 145B",
-   "status": "posted",
-   "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-   "ts": 1794540138
   },
   "forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why": {
    "label": "AI Book Destruction",
@@ -101,12 +71,6 @@
    "status": "posted",
    "title": "6-11X speedup running Qwen3.6 on my RTX 4090, full repo.",
    "ts": 1794596469
-  },
-  "github.com/parcha-ai/agentrun/blob/main/readme.md": {
-   "label": "AgentRun Open-Source Platform",
-   "status": "posted",
-   "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents",
-   "ts": 1794540196
   },
   "huggingface.co/blog/allenai/xybench": {
    "label": "XYBench Benchmark",
@@ -150,24 +114,6 @@
    "title": "New AI “copilot” helps engineers design better structures",
    "ts": 1794571514
   },
-  "nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html": {
-   "label": "",
-   "status": "skipped",
-   "title": "Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company",
-   "ts": 1794540149
-  },
-  "nytimes.com/2026/11/12/us/politics/trump-jensen-huang-nvidia.html": {
-   "label": "",
-   "status": "skipped",
-   "title": "Trump had urged Nvidia’s Jensen Huang to fight for his job",
-   "ts": 1794540144
-  },
-  "openai.com/business/customer-stories/amplitude": {
-   "label": "",
-   "status": "skipped",
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "ts": 1794540144
-  },
   "openai.com/index/introducing-chatgpt-wallet": {
    "label": "ChatGPT Wallet",
    "status": "posted",
@@ -186,12 +132,6 @@
    "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
    "ts": 1794571477
   },
-  "techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit": {
-   "label": "Hugging Face CEO Statement",
-   "status": "posted",
-   "title": "Hugging Face CEO vows to keep fighting for open-source AI",
-   "ts": 1794540171
-  },
   "techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you": {
    "label": "",
    "status": "skipped",
@@ -209,12 +149,6 @@
    "status": "skipped",
    "title": "The unfolding Jensen Huang scandal: a timeline",
    "ts": 1794598558
-  },
-  "techspot.com/news/114532-chicago-schools-tell-google-they-can-live-without.html": {
-   "label": "Google Search AI Push",
-   "status": "posted",
-   "title": "Chicago schools to Google – we'd rather lose Search than be forced to accept AI",
-   "ts": 1794540131
   },
   "text.npr.org/nx-s1-6029408": {
    "label": "Google AI Overviews Policy",
@@ -252,24 +186,6 @@
    "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
    "ts": 1794596165
   },
-  "theguardian.com/technology/2026/nov/12/rise-and-fall-of-nvidia-ceo-jensen-huang-profile": {
-   "label": "",
-   "status": "skipped",
-   "title": "Washing dishes at Denny's to rockstar of AI, the rise and fall of Jensen Huang",
-   "ts": 1794540182
-  },
-  "theringer.com/2026/11/12/tech/jensen-huang-nvidia-ceo-resignation-chinese-spy-stock-market": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jensen Huang Fucked Everybody",
-   "ts": 1794540179
-  },
-  "theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang": {
-   "label": "Nvidia CEO Resignation",
-   "status": "posted",
-   "title": "Nvidia CEO Jensen Huang has resigned. What happens next?",
-   "ts": 1794540164
-  },
   "theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow": {
    "label": "",
    "status": "skipped",
@@ -299,12 +215,6 @@
    "status": "skipped",
    "title": "Jensen Huang and the End of the Founder Fairy Tale",
    "ts": 1794596532
-  },
-  "wired.com/story/nvidia-employees-petition-for-jensen-huangs-return": {
-   "label": "",
-   "status": "skipped",
-   "title": "Nvidia employees petition to bring back Jensen Huang",
-   "ts": 1794540123
   },
   "www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow": {
    "label": "",
@@ -4709,6 +4619,12 @@
    "status": "posted",
    "label": "Senate Democrat Mulls Prosecuting Huang",
    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+  },
+  "www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model": {
+   "ts": 1796364037,
+   "status": "posted",
+   "label": "MiniMax M4 Model Launch",
+   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits"
   }
  }
 }
