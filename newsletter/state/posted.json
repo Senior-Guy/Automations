@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls": {
-   "label": "",
-   "status": "skipped",
-   "title": "Banks bar Chinese and Hong Kong investors from Anthropic IPO over US export controls",
-   "ts": 1794600038
-  },
   "the-decoder.com/jensen-huangs-ouster-likely-traces-back-to-nvidias-risky-business-practices-more-than-his-personal-life": {
    "ts": 1794604008,
    "status": "posted",
@@ -4559,6 +4553,12 @@
    "status": "posted",
    "label": "Huang's Capitol Hill Chip Smuggling Attempt",
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
+  },
+  "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls": {
+   "ts": 1796418035,
+   "status": "posted",
+   "label": "Foundation Future Faces Crisis",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls"
   }
  }
 }
