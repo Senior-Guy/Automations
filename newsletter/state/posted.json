@@ -4625,6 +4625,18 @@
    "status": "posted",
    "label": "AI Video Generates Fake Angles",
    "title": "Reframing reality"
+  },
+  "www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
+   "ts": 1796392826,
+   "status": "posted",
+   "label": "DoorDash Data Breach Exposes User Info",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’"
+  },
+  "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute": {
+   "ts": 1796392834,
+   "status": "posted",
+   "label": "AI Agents Face Compute Cost",
+   "title": "The biggest obstacle to runaway AI is paying for compute"
   }
  }
 }
