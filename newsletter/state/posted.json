@@ -4637,6 +4637,24 @@
    "status": "posted",
    "label": "AI Agents Face Compute Cost",
    "title": "The biggest obstacle to runaway AI is paying for compute"
+  },
+  "the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them": {
+   "ts": 1796400049,
+   "status": "posted",
+   "label": "Gates Predicts AI Cyberattack Surge",
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
+  },
+  "huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model": {
+   "ts": 1796400055,
+   "status": "posted",
+   "label": "No Article Content",
+   "title": "Ash: a leading Physical AI model built for the edge"
+  },
+  "aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": {
+   "ts": 1796400061,
+   "status": "posted",
+   "label": "AWS Quick Usage Data Setup",
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
   }
  }
 }
