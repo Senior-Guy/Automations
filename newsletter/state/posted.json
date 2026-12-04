@@ -4679,6 +4679,30 @@
    "status": "posted",
    "label": "Mistral Launches Crashtral Model",
    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model"
+  },
+  "the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": {
+   "ts": 1796407232,
+   "status": "posted",
+   "label": "EU and Companies Launch AI Chip Initiative",
+   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China"
+  },
+  "the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": {
+   "ts": 1796407250,
+   "status": "posted",
+   "label": "Black Forest Labs Launches FLUX 3.1",
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015"
+  },
+  "the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model": {
+   "ts": 1796407258,
+   "status": "posted",
+   "label": "Hugging Face Fall Report",
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model"
+  },
+  "developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
+   "ts": 1796407265,
+   "status": "posted",
+   "label": "Rapid Deployment of Open Models",
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models"
   }
  }
 }
