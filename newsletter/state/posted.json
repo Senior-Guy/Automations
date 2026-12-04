@@ -18,12 +18,6 @@
    "title": "Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock",
    "ts": 1794596570
   },
-  "bloomberg.com/news/articles/2026-11-13/inside-jensen-huang-s-final-hours-as-the-ceo-of-nvidia": {
-   "label": "",
-   "status": "skipped",
-   "title": "Jensen Huang's Last Hours as Nvidia CEO",
-   "ts": 1794571479
-  },
   "businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11": {
    "label": "Anthropic Cancer Claim",
    "status": "posted",
@@ -60,12 +54,6 @@
    "title": "Arm boss Rene Haas approached in Nvidia CEO search",
    "ts": 1794596171
   },
-  "github.com/anthropics/claude-code/issues/109446": {
-   "label": "",
-   "status": "skipped",
-   "title": "Anthropic carelessly killed a Claude Code feature users built on, no warning",
-   "ts": 1794571485
-  },
   "github.com/me-farza/lightreason/tree/main": {
    "label": "Lightreason Qwen Speedup",
    "status": "posted",
@@ -90,30 +78,6 @@
    "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
    "ts": 1794596251
   },
-  "marktechpost.com/2026/11/13/google-tpu-sync-kv-cache-transfer-library": {
-   "label": "Google TPU Sync",
-   "status": "posted",
-   "title": "Google Releases TPU Sync: Open-Source KV Cache Transfer for TPUs",
-   "ts": 1794571534
-  },
-  "mlq.ai/news/tsmc-says-employee-personal-data-was-posted-online-from-a-cloud-providers-systems": {
-   "label": "TSMC Data Breach",
-   "status": "posted",
-   "title": "TSMC Has Been Hacked",
-   "ts": 1794571507
-  },
-  "news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113": {
-   "label": "Robust AI Carter",
-   "status": "posted",
-   "title": "Helping robots fit into the human workplace",
-   "ts": 1794571521
-  },
-  "news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113": {
-   "label": "MIT AI Copilot",
-   "status": "posted",
-   "title": "New AI “copilot” helps engineers design better structures",
-   "ts": 1794571514
-  },
   "openai.com/index/introducing-chatgpt-wallet": {
    "label": "ChatGPT Wallet",
    "status": "posted",
@@ -125,12 +89,6 @@
    "status": "posted",
    "title": "AI agents have a big problem: Nobody wants to let them in",
    "ts": 1794596261
-  },
-  "status.claude.com/incidents/nn11wk485zfn": {
-   "label": "",
-   "status": "skipped",
-   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-   "ts": 1794571477
   },
   "techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you": {
    "label": "",
@@ -174,12 +132,6 @@
    "title": "AI is destroying the trust between writers and readers",
    "ts": 1794596187
   },
-  "theatlantic.com/international/2026/11/nvidia-affair-chips-china/689417": {
-   "label": "",
-   "status": "skipped",
-   "title": "The Jensen Huang Scandal Should Change Everything",
-   "ts": 1794571528
-  },
   "theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths": {
    "label": "Claude Unlocks Gödel Notebooks",
    "status": "posted",
@@ -197,18 +149,6 @@
    "status": "skipped",
    "title": "What’s really at stake in the Jensen Huang saga",
    "ts": 1794596475
-  },
-  "usediorama.com/rick-and-morty": {
-   "label": "",
-   "status": "skipped",
-   "title": "Show HN: I built a Rick and Morty explainer video generator",
-   "ts": 1794571482
-  },
-  "wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back": {
-   "label": "Mansa AI Microdramas",
-   "status": "posted",
-   "title": "This Startup Is Betting on AI Microdramas to Get More Black Stories in Hollywood",
-   "ts": 1794571500
   },
   "wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale": {
    "label": "",
@@ -4673,6 +4613,18 @@
    "status": "posted",
    "label": "AI Toy Makers Face Bans",
    "title": "AI Kids Toys Are Close to Extinction This Christmas"
+  },
+  "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
+   "ts": 1796389230,
+   "status": "posted",
+   "label": "Chrome to Ban ECDSA P-256",
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
+  },
+  "www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
+   "ts": 1796389236,
+   "status": "posted",
+   "label": "AI Video Generates Fake Angles",
+   "title": "Reframing reality"
   }
  }
 }
