@@ -4673,6 +4673,12 @@
    "status": "posted",
    "label": "Introducing Tensor Flop Utilization",
    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization"
+  },
+  "www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model": {
+   "ts": 1796403633,
+   "status": "posted",
+   "label": "Mistral Launches Crashtral Model",
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model"
   }
  }
 }
