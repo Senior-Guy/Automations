@@ -4655,6 +4655,24 @@
    "status": "posted",
    "label": "AWS Quick Usage Data Setup",
    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
+  },
+  "openai.com/index/expanding-ai-access-california-government": {
+   "ts": 1796403214,
+   "status": "posted",
+   "label": "California Agencies Get Discounted ChatGPT",
+   "title": "Expanding AI access for California’s public servants"
+  },
+  "research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
+   "ts": 1796403226,
+   "status": "posted",
+   "label": "Google Research General Science",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales"
+  },
+  "developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
+   "ts": 1796403235,
+   "status": "posted",
+   "label": "Introducing Tensor Flop Utilization",
+   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization"
   }
  }
 }
