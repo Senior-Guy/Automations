@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong": {
-   "ts": 1794657637,
-   "status": "posted",
-   "label": "AI Enters Aviation",
-   "title": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?"
-  },
-  "the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary": {
-   "ts": 1794661239,
-   "status": "posted",
-   "label": "OpenAI Disbands Robotics Team",
-   "title": "OpenAI reassigns robotics researchers to other teams as general-purpose models might make specialized robotics AI unnecessary"
-  },
-  "www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo": {
-   "ts": 1794661246,
-   "status": "posted",
-   "label": "Jensen Huang Departs Nvidia",
-   "title": "Jensen Huang and the decline of the visionary showman founder CEO"
-  },
   "www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom": {
    "ts": 1794664839,
    "status": "posted",
@@ -4481,6 +4463,24 @@
    "status": "posted",
    "label": "Anthropic Withholds METR Report",
    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
+  },
+  "the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast": {
+   "ts": 1796479231,
+   "status": "posted",
+   "label": "Anthropic and OpenAI Model Limits",
+   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
+  },
+  "the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half": {
+   "ts": 1796479238,
+   "status": "posted",
+   "label": "Minimax M4 Matches Kimi",
+   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
+  },
+  "www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic": {
+   "ts": 1796479245,
+   "status": "posted",
+   "label": "Encryption Rumors Debunked",
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
   }
  }
 }
