@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say": {
-   "ts": 1794610843,
-   "status": "posted",
-   "label": "Nvidia AI Funding Slows Post-Huang",
-   "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say"
-  },
-  "aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard": {
-   "ts": 1794610849,
-   "status": "posted",
-   "label": "Routing Coding Agents with Switchyard",
-   "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard"
-  },
-  "aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime": {
-   "ts": 1794610856,
-   "status": "posted",
-   "label": "Bedrock AgentCore V2 Improves Startup",
-   "title": "Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime"
-  },
-  "developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas": {
-   "ts": 1794610868,
-   "status": "posted",
-   "label": "NVIDIA cuBLAS Accelerates Scientific GEMM",
-   "title": "Faster Scientific Simulations with New FP64 Algorithms in NVIDIA cuBLAS"
-  },
-  "www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search": {
-   "ts": 1794614441,
-   "status": "posted",
-   "label": "Amazon Announces World Product Graph",
-   "title": "Amazon has a plan to index the world’s online shopping data"
-  },
-  "aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1": {
-   "ts": 1794614448,
-   "status": "posted",
-   "label": "GS Caltex Streamlines ML Deployment",
-   "title": "Production MLOps at GS Caltex with Amazon SageMaker Canvas, part 1"
-  },
   "developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation": {
    "ts": 1794621635,
    "status": "posted",
@@ -4505,6 +4469,12 @@
    "status": "posted",
    "label": "TSMC Invests $100B in Arizona",
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+  },
+  "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
+   "ts": 1796432438,
+   "status": "posted",
+   "label": "Company Reports Stagnant Quarterly Revenue",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
   }
  }
 }
