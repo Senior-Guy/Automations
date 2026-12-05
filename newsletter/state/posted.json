@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview": {
-   "ts": 1794672041,
-   "status": "posted",
-   "label": "Helen Toner on AI Safety",
-   "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs"
-  },
   "techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit": {
    "ts": 1794675643,
    "status": "posted",
@@ -4493,6 +4487,18 @@
    "status": "posted",
    "label": "Odyssey CEO Discusses World-Model Robots",
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron"
+  },
+  "the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": {
+   "ts": 1796490030,
+   "status": "posted",
+   "label": "Chinese Developers Target Gemini 4",
+   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
+  },
+  "techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
+   "ts": 1796490037,
+   "status": "posted",
+   "label": "Huang Repeats 'I Don't Recall'",
+   "title": "Jensen Huang does not recall"
   }
  }
 }
