@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom": {
-   "ts": 1794664839,
-   "status": "posted",
-   "label": "AI Tools Aid Ransomware Attacks",
-   "title": "Beware the New AI-Fueled Ransomware Boom"
-  },
   "www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview": {
    "ts": 1794672041,
    "status": "posted",
@@ -4481,6 +4475,12 @@
    "status": "posted",
    "label": "Encryption Rumors Debunked",
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+  },
+  "the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
+   "ts": 1796482828,
+   "status": "posted",
+   "label": "YouTube Cuts AI Song Payouts",
+   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists"
   }
  }
 }
