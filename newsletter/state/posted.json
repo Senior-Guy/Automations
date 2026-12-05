@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit": {
-   "ts": 1794675643,
-   "status": "posted",
-   "label": "Governments Act on Chip Supply",
-   "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit"
-  },
-  "techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
-   "ts": 1794679246,
-   "status": "posted",
-   "label": "AI Projects Falter",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
-  },
   "techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang": {
    "ts": 1794693637,
    "status": "posted",
@@ -4499,6 +4487,12 @@
    "status": "posted",
    "label": "Huang Repeats 'I Don't Recall'",
    "title": "Jensen Huang does not recall"
+  },
+  "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
+   "ts": 1796497225,
+   "status": "posted",
+   "label": "YouTube Limits AI Music Monetization",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
   }
  }
 }
