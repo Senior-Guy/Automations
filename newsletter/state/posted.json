@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang": {
-   "ts": 1794693637,
-   "status": "posted",
-   "label": "Petition Gains 115k Signatures",
-   "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang"
-  },
   "techcrunch.com/2026/11/14/where-was-nvidias-security-team": {
    "ts": 1794704440,
    "status": "posted",
@@ -4517,6 +4511,12 @@
    "status": "posted",
    "label": "OpenAI Anthropic Joint Statement",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
+   "ts": 1796511632,
+   "status": "posted",
+   "label": "Pioneer Works Faces Palantir Backlash",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
   }
  }
 }
