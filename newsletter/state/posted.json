@@ -4499,6 +4499,24 @@
    "status": "posted",
    "label": "OpenAI, Anthropic Flag Crypto Flaws",
    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+  },
+  "the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade": {
+   "ts": 1796504432,
+   "status": "posted",
+   "label": "OpenAI Anthropic Flag Encryption Flaws",
+   "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+  },
+  "the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents": {
+   "ts": 1796504438,
+   "status": "posted",
+   "label": "Freehand Boosts LLM Efficiency",
+   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
+  },
+  "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+   "ts": 1796504444,
+   "status": "posted",
+   "label": "OpenAI Anthropic Joint Statement",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
   }
  }
 }
