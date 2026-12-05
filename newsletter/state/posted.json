@@ -4493,6 +4493,12 @@
    "status": "posted",
    "label": "YouTube Limits AI Music Monetization",
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
+   "ts": 1796500827,
+   "status": "posted",
+   "label": "OpenAI, Anthropic Flag Crypto Flaws",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
   }
  }
 }
