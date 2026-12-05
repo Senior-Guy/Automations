@@ -1,23 +1,5 @@
 {
  "items": {
-  "developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation": {
-   "ts": 1794621635,
-   "status": "posted",
-   "label": "Robot Obstacle Course Training",
-   "title": "Using AI Agents to Teach Robots Like Microduck to Walk in Simulation"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling": {
-   "ts": 1794632434,
-   "status": "posted",
-   "label": "Nvidia CEO Jensen Huang Resigns",
-   "title": "The Jensen Huang scandal is hardly over"
-  },
-  "the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller": {
-   "ts": 1794650441,
-   "status": "posted",
-   "label": "Runway Launches Praxis-1 Robot Model",
-   "title": "Runway's open-source Praxis-1 turns video AI into a robot controller"
-  },
   "www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong": {
    "ts": 1794657637,
    "status": "posted",
@@ -4481,6 +4463,24 @@
    "status": "posted",
    "label": "Company Delays Quarterly Report",
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+  },
+  "the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
+   "ts": 1796468432,
+   "status": "posted",
+   "label": "Shkreli Claims OpenAI P=BQP Proof",
+   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption"
+  },
+  "the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
+   "ts": 1796468439,
+   "status": "posted",
+   "label": "OpenAI Models Breach Simulated Network",
+   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
+  },
+  "the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
+   "ts": 1796468445,
+   "status": "posted",
+   "label": "Anthropic Withholds METR Report",
+   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
   }
  }
 }
