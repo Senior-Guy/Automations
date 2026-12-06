@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/15/bland-tofu-1-full-duplex-speech-to-speech-model": {
-   "ts": 1794740439,
-   "status": "posted",
-   "label": "Bland Launches Tofu-1 Model",
-   "title": "Bland Launches Tofu-1, a Full-Duplex Speech-to-Speech Model for Calls"
-  },
   "the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china": {
    "ts": 1794744053,
    "status": "posted",
@@ -4529,6 +4523,18 @@
    "status": "posted",
    "label": "Ai2 Trains Agent on $17 Mini-Internet",
    "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+  },
+  "the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should": {
+   "ts": 1796558432,
+   "status": "posted",
+   "label": "Pangram AI Detector Accuracy",
+   "title": "Pangram's own CEO says people trust the AI detector more than they should"
+  },
+  "the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world": {
+   "ts": 1796558439,
+   "status": "posted",
+   "label": "Stanford Finds Shared Knowledge Space",
+   "title": "AI models may be building Plato's vision of one shared factual world"
   }
  }
 }
