@@ -4523,6 +4523,18 @@
    "status": "posted",
    "label": "Claude AI Election Day Politics",
    "title": "Less news coverage pushed Claude users to seek more voting guidance"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
+   "ts": 1796576334,
+   "status": "posted",
+   "label": "YouTube Demonizes AI Music",
+   "title": "YouTube is demonetizing AI music"
+  },
+  "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
+   "ts": 1796576344,
+   "status": "posted",
+   "label": "Pangram CEO Warns Overconfidence",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
   }
  }
 }
