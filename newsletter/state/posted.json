@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropics-claude-fable-5-2-doesnt-generate-images-it-paints-them": {
-   "ts": 1794762053,
-   "status": "posted",
-   "label": "Claude Fable Paints Images",
-   "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them"
-  },
   "www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china": {
    "ts": 1794772842,
    "status": "posted",
@@ -4535,6 +4529,12 @@
    "status": "posted",
    "label": "Pangram CEO Warns Overconfidence",
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+  },
+  "the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley": {
+   "ts": 1796580031,
+   "status": "posted",
+   "label": "Hinton's Radiology Prediction Critiqued",
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley"
   }
  }
 }
