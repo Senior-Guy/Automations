@@ -4517,6 +4517,18 @@
    "status": "posted",
    "label": "Amazon Launches Chronos-3 Forecasting Model",
    "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text"
+  },
+  "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
+   "ts": 1796551228,
+   "status": "posted",
+   "label": "OpenAI Model Challenges Poincaré Conjecture",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up"
+  },
+  "the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": {
+   "ts": 1796551236,
+   "status": "posted",
+   "label": "Ai2 Trains Agent on $17 Mini-Internet",
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
   }
  }
 }
