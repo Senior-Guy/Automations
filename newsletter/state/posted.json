@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/14/where-was-nvidias-security-team": {
-   "ts": 1794704440,
-   "status": "posted",
-   "label": "Nvidia CEO Jensen Huang Resigns",
-   "title": "Where was Nvidia’s security team?"
-  },
   "www.marktechpost.com/2026/11/15/bland-tofu-1-full-duplex-speech-to-speech-model": {
    "ts": 1794740439,
    "status": "posted",
@@ -4517,6 +4511,12 @@
    "status": "posted",
    "label": "Pioneer Works Faces Palantir Backlash",
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
+  },
+  "www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model": {
+   "ts": 1796533225,
+   "status": "posted",
+   "label": "Amazon Launches Chronos-3 Forecasting Model",
+   "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text"
   }
  }
 }
