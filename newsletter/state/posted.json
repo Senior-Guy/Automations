@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/ai-djs-completely-kill-my-groove": {
-   "ts": 1794747648,
-   "status": "posted",
-   "label": "Synthetic Hosts Curate Playlists",
-   "title": "AI DJs Completely Kill My Groove"
-  },
-  "www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation": {
-   "ts": 1794751249,
-   "status": "posted",
-   "label": "Jensen Huang Resignation Fallout",
-   "title": "An overview of Jensen Huang’s messy days"
-  },
   "the-decoder.com/anthropics-claude-fable-5-2-doesnt-generate-images-it-paints-them": {
    "ts": 1794762053,
    "status": "posted",
@@ -4529,6 +4517,12 @@
    "status": "posted",
    "label": "Tidal Removes AI-Generated Songs",
    "title": "Tidal Is Building a Safe Haven From AI Music Slop"
+  },
+  "the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance": {
+   "ts": 1796569228,
+   "status": "posted",
+   "label": "Claude AI Election Day Politics",
+   "title": "Less news coverage pushed Claude users to seek more voting guidance"
   }
  }
 }
