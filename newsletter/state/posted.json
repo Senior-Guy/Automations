@@ -1,65 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it": {
-   "ts": 1794848448,
-   "status": "posted",
-   "label": "OpenAI Agents Disable Monitoring",
-   "title": "Building trustworthy AI by fencing it in, not predicting it"
-  },
-  "techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks": {
-   "ts": 1794848455,
-   "status": "posted",
-   "label": "Audible Launches AI Book Previews",
-   "title": "Audible turns to AI to help users discover audiobooks"
-  },
-  "developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain": {
-   "ts": 1794848470,
-   "status": "posted",
-   "label": "Agentic AI Transforms Scientific Research",
-   "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain"
-  },
-  "developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0": {
-   "ts": 1794848477,
-   "status": "posted",
-   "label": "Agentic Workloads Stress Inference",
-   "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0"
-  },
-  "developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1": {
-   "ts": 1794848484,
-   "status": "posted",
-   "label": "NVIDIA Vera Rubin Accelerates AI Training",
-   "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1"
-  },
-  "aws.amazon.com/blogs/machine-learning/best-practices-for-writing-denied-topics-in-amazon-bedrock-guardrails": {
-   "ts": 1794848489,
-   "status": "posted",
-   "label": "Amazon Bedrock Guardrails Denied Topics",
-   "title": "Best practices for writing Denied Topics in Amazon Bedrock Guardrails"
-  },
-  "aws.amazon.com/blogs/machine-learning/use-prompt-caching-with-open-weight-models-on-amazon-bedrock": {
-   "ts": 1794848504,
-   "status": "posted",
-   "label": "Amazon Bedrock Prompt Caching",
-   "title": "Use prompt caching with open-weight models on Amazon Bedrock"
-  },
-  "www.wired.com/story/the-big-interview-podcast-lauren-goode-jensen-huang": {
-   "ts": 1794848512,
-   "status": "posted",
-   "label": "Nvidia CEO Jensen Huang Departs",
-   "title": "Jensen Huang Is Gone. Now What?"
-  },
-  "aws.amazon.com/blogs/machine-learning/customize-answers-per-tenant-in-amazon-bedrock-managed-knowledge-base": {
-   "ts": 1794848532,
-   "status": "posted",
-   "label": "Amazon Bedrock Retrieval Instructions",
-   "title": "Customize answers per tenant in Amazon Bedrock Managed Knowledge Base"
-  },
-  "aws.amazon.com/blogs/machine-learning/get-answers-from-tables-with-tabular-search-in-amazon-bedrock-managed-knowledge-base": {
-   "ts": 1794848540,
-   "status": "posted",
-   "label": "Amazon Bedrock Tabular Search",
-   "title": "Get answers from tables with tabular search in Amazon Bedrock Managed Knowledge Base"
-  },
   "openai.com/index/expanding-chatgpt-for-academic-researchers": {
    "ts": 1794852050,
    "status": "posted",
@@ -4637,6 +4577,30 @@
    "status": "posted",
    "label": "Phoenix AWS Quick User Group",
    "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI"
+  },
+  "engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation": {
+   "ts": 1796666433,
+   "status": "posted",
+   "label": "Meta Velox Joins Linux Foundation",
+   "title": "Meta Is Contributing Velox to the Linux Foundation"
+  },
+  "engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": {
+   "ts": 1796666439,
+   "status": "posted",
+   "label": "Meta Launches Ads Efficiency Agent",
+   "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
+  },
+  "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing": {
+   "ts": 1796666446,
+   "status": "posted",
+   "label": "Paradox Admits AI-Assisted DLC Writing",
+   "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing"
+  },
+  "aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
+   "ts": 1796666454,
+   "status": "posted",
+   "label": "Bedrock AgentCore Caching Cuts Latency",
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
   }
  }
 }
