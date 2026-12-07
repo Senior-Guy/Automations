@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down": {
-   "ts": 1794834065,
-   "status": "posted",
-   "label": "Jensen Huang's Dominance in AI",
-   "title": "The Nvidia scandal isn’t slowing down"
-  },
-  "techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm": {
-   "ts": 1794834072,
-   "status": "posted",
-   "label": "Dreamteam Gains 100+ Customers",
-   "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM"
-  },
   "arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia": {
    "ts": 1794841241,
    "status": "posted",
@@ -4517,6 +4505,30 @@
    "status": "posted",
    "label": "QIZ Security Targets Encryption",
    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety"
+  },
+  "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service": {
+   "ts": 1796655648,
+   "status": "posted",
+   "label": "Tidal Removes AI-Generated Songs",
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for"
+  },
+  "news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
+   "ts": 1796655655,
+   "status": "posted",
+   "label": "MIT DeepMind AI Future Talk",
+   "title": "What does it mean to be a scientist in a world with AI?"
+  },
+  "techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": {
+   "ts": 1796655664,
+   "status": "posted",
+   "label": "Tesla Dissolves Merger Committee",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+  },
+  "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
+   "ts": 1796655671,
+   "status": "posted",
+   "label": "Cohere Adds Speech-Cleaning Mode",
+   "title": "Cohere updates its open-source transcription model, launches a nano version"
   }
  }
 }
