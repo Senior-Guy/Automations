@@ -1,35 +1,5 @@
 {
  "items": {
-  "arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia": {
-   "ts": 1794841241,
-   "status": "posted",
-   "label": "Jensen Huang Mulls Nvidia Return",
-   "title": "Jensen Huang allies build a \"war room\" to get him back at Nvidia"
-  },
-  "www.theverge.com/tech/1034083/audible-audio-discovery-ai-feature-availability": {
-   "ts": 1794841250,
-   "status": "posted",
-   "label": "Audible Launches AI Synopsis Feature",
-   "title": "Audible is trying to make it easier to find audiobooks you’ll actually like"
-  },
-  "blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026": {
-   "ts": 1794841268,
-   "status": "posted",
-   "label": "Article Content Not Provided",
-   "title": "New Ask Maps features to help with holiday travel and prep"
-  },
-  "www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning": {
-   "ts": 1794841275,
-   "status": "posted",
-   "label": "Google Maps AI Trip Planner",
-   "title": "Google Maps can now create trip itineraries for you"
-  },
-  "techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop": {
-   "ts": 1794841283,
-   "status": "posted",
-   "label": "Google Maps AI Trip Planner",
-   "title": "Google Maps can now build trip itineraries with real-time details about each stop"
-  },
   "the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store": {
    "ts": 1794844866,
    "status": "posted",
@@ -4529,6 +4499,30 @@
    "status": "posted",
    "label": "Cohere Adds Speech-Cleaning Mode",
    "title": "Cohere updates its open-source transcription model, launches a nano version"
+  },
+  "the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check": {
+   "ts": 1796659233,
+   "status": "posted",
+   "label": "Emaar Founder Threatens AI Lawsuits",
+   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check"
+  },
+  "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": {
+   "ts": 1796659240,
+   "status": "posted",
+   "label": "OpenAI Seeks Dismissal of Lawsuits",
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations"
+  },
+  "aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore": {
+   "ts": 1796659247,
+   "status": "posted",
+   "label": "AWS Launches IDP Evaluation Framework",
+   "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks": {
+   "ts": 1796659254,
+   "status": "posted",
+   "label": "AWS Introduces Policy-as-Code for Payroll",
+   "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks"
   }
  }
 }
