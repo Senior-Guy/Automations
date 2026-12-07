@@ -1,29 +1,5 @@
 {
  "items": {
-  "openai.com/index/lvmh-media-division-partnership": {
-   "ts": 1794823251,
-   "status": "posted",
-   "label": "LVMH Media Partners with OpenAI",
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI"
-  },
-  "www.marktechpost.com/2026/11/16/alibaba-qwen4-max-release": {
-   "ts": 1794823265,
-   "status": "posted",
-   "label": "Alibaba Releases Qwen4-Max: 2.4T MoE, 71B Active, 1M Context",
-   "title": "Alibaba Releases Qwen4-Max: 2.4T MoE, 71B Active, 1M Context"
-  },
-  "www.wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess": {
-   "ts": 1794828145,
-   "status": "posted",
-   "label": "AI Rivals Close In on Nvidia",
-   "title": "Nvidia Was Already in Trouble Before the Jensen Huang Mess"
-  },
-  "www.marktechpost.com/2026/11/16/meta-jittests-llm-catching-tests-privacy-bugs": {
-   "ts": 1794828151,
-   "status": "posted",
-   "label": "Meta Deploys JiTTests System",
-   "title": "Meet Meta’s JiTTests: LLM-Generated Tests Designed to Fail Before Risky Code Lands"
-  },
   "www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down": {
    "ts": 1794834065,
    "status": "posted",
@@ -4511,6 +4487,18 @@
    "status": "posted",
    "label": "NSA Mulls AI Crypto Limits",
    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption"
+  },
+  "www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
+   "ts": 1796644832,
+   "status": "posted",
+   "label": "OpenAI Chief Warns AI Arms Race",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
+  },
+  "the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out": {
+   "ts": 1796644840,
+   "status": "posted",
+   "label": "Ganzi Warns AI Power Shortage",
+   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out"
   }
  }
 }
