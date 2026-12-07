@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store": {
-   "ts": 1794844866,
-   "status": "posted",
-   "label": "Anthropic Improves Claude Memory",
-   "title": "Anthropic says the key to agent memory is knowing what to forget, not how much to store"
-  },
   "www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it": {
    "ts": 1794848448,
    "status": "posted",
@@ -4523,6 +4517,126 @@
    "status": "posted",
    "label": "AWS Introduces Policy-as-Code for Payroll",
    "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks"
+  },
+  "the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules": {
+   "ts": 1796662840,
+   "status": "posted",
+   "label": "Anthropic CEO Reports Investor Threats",
+   "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules"
+  },
+  "aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": {
+   "ts": 1796662847,
+   "status": "posted",
+   "label": "Bedrock AgentCore Simplifies Auth",
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage": {
+   "ts": 1796662854,
+   "status": "posted",
+   "label": "CBA Deploys Agentic Data Lineage",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage"
+  },
+  "aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation": {
+   "ts": 1796662862,
+   "status": "posted",
+   "label": "AWS Unifies Dashboards and Agents",
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation"
+  },
+  "aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore": {
+   "ts": 1796662868,
+   "status": "posted",
+   "label": "AWS Bedrock AgentCore Policy",
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies": {
+   "ts": 1796662875,
+   "status": "posted",
+   "label": "Cost-Optimized Image Summarization Pipeline",
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies"
+  },
+  "aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock": {
+   "ts": 1796662895,
+   "status": "posted",
+   "label": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": {
+   "ts": 1796662903,
+   "status": "posted",
+   "label": "Prompt Caching Boosts SageMaker LLM Performance",
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI"
+  },
+  "aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore": {
+   "ts": 1796662909,
+   "status": "posted",
+   "label": "Nasuni AI Activate Governs File Access",
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning": {
+   "ts": 1796662929,
+   "status": "posted",
+   "label": "Optimize biomedical database agents on AgentCore with reinforcement le",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning"
+  },
+  "aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents": {
+   "ts": 1796662936,
+   "status": "posted",
+   "label": "AWS Quick Agentic OS Overview",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents"
+  },
+  "aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development": {
+   "ts": 1796662948,
+   "status": "posted",
+   "label": "Agentic Approach to Foundation Models",
+   "title": "Foundation first: an agentic approach to foundation model development"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock": {
+   "ts": 1796662959,
+   "status": "posted",
+   "label": "Governed AI Inference on Bedrock",
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock"
+  },
+  "aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock": {
+   "ts": 1796662976,
+   "status": "posted",
+   "label": "Batch-Scale Agent Execution",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore": {
+   "ts": 1796662994,
+   "status": "posted",
+   "label": "Telia Deploys Decentralized AI Agents",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore": {
+   "ts": 1796663011,
+   "status": "posted",
+   "label": "Carbon Arc Accelerates Data Pipelines",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore": {
+   "ts": 1796663028,
+   "status": "posted",
+   "label": "Shared Memory for Enterprise Agents",
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league": {
+   "ts": 1796663045,
+   "status": "posted",
+   "label": "Capital One AI League 2026",
+   "title": "How Capital One associates built agentic AI skills in the AWS AI League"
+  },
+  "aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": {
+   "ts": 1796663066,
+   "status": "posted",
+   "label": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick"
+  },
+  "aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai": {
+   "ts": 1796663072,
+   "status": "posted",
+   "label": "Phoenix AWS Quick User Group",
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI"
   }
  }
 }
