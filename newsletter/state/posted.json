@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back": {
-   "ts": 1794855637,
-   "status": "posted",
-   "label": "Nvidia Board Rejects CEO Return",
-   "title": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back"
-  },
   "the-decoder.com/openais-gpt-6-astra-tackles-the-standard-models-toughest-math-problem-on-a-lattice": {
    "ts": 1794859240,
    "status": "posted",
@@ -4559,6 +4553,12 @@
    "status": "posted",
    "label": "Cohere Launches Transcribe 2 Models",
    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks"
+  },
+  "arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz": {
+   "ts": 1796673636,
+   "status": "posted",
+   "label": "US Drone Boat Rescue Contested",
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz"
   }
  }
 }
