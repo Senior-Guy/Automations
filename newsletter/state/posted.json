@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry": {
-   "ts": 1794780041,
-   "status": "posted",
-   "label": "Jensen Identified with Nvidia",
-   "title": "Is bad news for Jensen Huang also bad news for the AI industry?"
-  },
-  "openai.com/index/our-new-blog-for-science": {
-   "ts": 1794783637,
-   "status": "posted",
-   "label": "OpenAI Science Blog Highlights AI Research",
-   "title": "Our new blog for science"
-  },
-  "openai.com/index/step-toward-defining-the-standard-model": {
-   "ts": 1794783643,
-   "status": "posted",
-   "label": "GPT-6 Aids Lattice Standard Model",
-   "title": "A step toward defining the Standard Model on a lattice"
-  },
-  "techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market": {
-   "ts": 1794787238,
-   "status": "posted",
-   "label": "Bharat Semi Secures Design Wins",
-   "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market"
-  },
-  "github.com/leviathanvuenergy/photoshop28ai-editor": {
-   "ts": 1794790558,
-   "status": "posted",
-   "label": "Photoshop 28 AI Update Guide",
-   "title": "Leviathanvuenergy/PhotoShop28AI-Editor - How to get Photoshop 28 ai (2027) latest update"
-  },
-  "www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools": {
-   "ts": 1794794440,
-   "status": "posted",
-   "label": "Apple Health AI Usage Study",
-   "title": "Apple’s new study looks to improve the effectiveness of AI health tools"
-  },
   "openai.com/index/lvmh-media-division-partnership": {
    "ts": 1794823251,
    "status": "posted",
@@ -4541,6 +4505,12 @@
    "status": "posted",
    "label": "Inevitable Event Noted",
    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+  },
+  "the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
+   "ts": 1796637641,
+   "status": "posted",
+   "label": "NSA Mulls AI Crypto Limits",
+   "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption"
   }
  }
 }
