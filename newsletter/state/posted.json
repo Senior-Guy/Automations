@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/17/sarvam-token-factory-india-inference-platform": {
-   "ts": 1794909642,
-   "status": "posted",
-   "label": "Sarvam Opens Token Factory",
-   "title": "Sarvam Launches Sarvam Token Factory: Bringing India-Hosted Inference to 8 Open Models"
-  },
-  "www.marktechpost.com/2026/11/17/liquid-ai-d1-2-omnimodal-decision-models": {
-   "ts": 1794909652,
-   "status": "posted",
-   "label": "Liquid AI Decision Models Released",
-   "title": "Liquid AI Releases d1.2 and d1.2-ultra: Omnimodal Decision Models That Top the AA Decision Index"
-  },
   "www.marktechpost.com/2026/11/17/nvidia-nvke-nvkr-managed-kubernetes-gpu": {
    "ts": 1794913245,
    "status": "posted",
@@ -4463,6 +4451,12 @@
    "status": "posted",
    "label": "White Circle Offers Security Alternative",
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
+  },
+  "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
+   "ts": 1796727633,
+   "status": "posted",
+   "label": "Inco Raises $45M for AI Acceleration",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
   }
  }
 }
