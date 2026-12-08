@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/17/nvidia-nvke-nvkr-managed-kubernetes-gpu": {
-   "ts": 1794913245,
-   "status": "posted",
-   "label": "NVIDIA Launches Open-Source Kubernetes Tools",
-   "title": "NVIDIA Open-Sources NVKE and NVKR for Managed Kubernetes on GPU Infrastructure"
-  },
-  "www.wired.com/story/ai-told-these-ex-google-guys-how-to-build-a-billion-dollar-weapons-business": {
-   "ts": 1794913252,
-   "status": "posted",
-   "label": "Tech Alumni Enter Munitions",
-   "title": "AI Told These Ex-Google Guys How to Build a Billion-Dollar Weapons Business"
-  },
-  "www.wired.com/story/wired-yearbook-2026-clement-delangue": {
-   "ts": 1794915695,
-   "status": "posted",
-   "label": "Hugging Face CEO Warns AI Control",
-   "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?"
-  },
-  "www.wired.com/story/apple-watch-audio-intelligence-live-rewind-siri-recap": {
-   "ts": 1794915705,
-   "status": "posted",
-   "label": "Live Rewind and Siri Recap",
-   "title": "The Apple Watch’s Live Rewind Can Record and Rewind Spoken Conversations. It’s Pretty Awkward"
-  },
   "techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials": {
    "ts": 1794927652,
    "status": "posted",
@@ -4457,6 +4433,12 @@
    "status": "posted",
    "label": "Inco Raises $45M for AI Acceleration",
    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+   "ts": 1796731231,
+   "status": "posted",
+   "label": "NYT Sues SpaceX Over Grok",
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
   }
  }
 }
