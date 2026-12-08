@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories": {
-   "ts": 1794873642,
-   "status": "posted",
-   "label": "Jensen Huang Resignation Sparks Reinstatement Calls",
-   "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him"
-  },
-  "techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months": {
-   "ts": 1794877239,
-   "status": "posted",
-   "label": "Corba Secures $125M Series A",
-   "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months"
-  },
-  "news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117": {
-   "ts": 1794895245,
-   "status": "posted",
-   "label": "MIT Professor Merges AI and Math",
-   "title": "Q&A: Why building math muscles remains important in the AI era"
-  },
-  "news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117": {
-   "ts": 1794895252,
-   "status": "posted",
-   "label": "MIT Professor Develops AI Self-Explanation",
-   "title": "Learning the language of machine learning"
-  },
   "www.marktechpost.com/2026/11/17/sarvam-token-factory-india-inference-platform": {
    "ts": 1794909642,
    "status": "posted",
@@ -4475,6 +4451,18 @@
    "status": "posted",
    "label": "Instinct‑DoorDash AI Ordering Partnership",
    "title": "Instinct and DoorDash team up for agent-led deliveries"
+  },
+  "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
+   "ts": 1796720433,
+   "status": "posted",
+   "label": "Suno Announces AI Music Labeling",
+   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity"
+  },
+  "www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing": {
+   "ts": 1796720441,
+   "status": "posted",
+   "label": "White Circle Offers Security Alternative",
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
   }
  }
 }
