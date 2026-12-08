@@ -1,47 +1,5 @@
 {
  "items": {
-  "openai.com/index/introducing-gpt-6-2-astra-sol": {
-   "ts": 1794942050,
-   "status": "posted",
-   "label": "GPT‑6.2 Astra and Sol",
-   "title": "Introducing GPT-6.2 Astra and Sol"
-  },
-  "news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences": {
-   "ts": 1794942065,
-   "status": "posted",
-   "label": "Copilotforce Unites Salesforce and Microsoft",
-   "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences"
-  },
-  "techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain": {
-   "ts": 1794942071,
-   "status": "posted",
-   "label": "Agentic AI Boosts Supply Chains",
-   "title": "Pedestal AI raises $4.7 million to agentify the supply chain"
-  },
-  "techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off": {
-   "ts": 1794942078,
-   "status": "posted",
-   "label": "Google Gemini Extends Chat Retention",
-   "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off"
-  },
-  "aws.amazon.com/blogs/machine-learning/build-whatsapp-ai-agents-with-amazon-bedrock-agentcore": {
-   "ts": 1794942090,
-   "status": "posted",
-   "label": "SMART Toolkit Simplifies WhatsApp AI Integration",
-   "title": "Build WhatsApp AI agents with Amazon Bedrock AgentCore"
-  },
-  "aws.amazon.com/blogs/machine-learning/reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart": {
-   "ts": 1794942098,
-   "status": "posted",
-   "label": "Temporal Models for Proactive IT",
-   "title": "Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart"
-  },
-  "techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier": {
-   "ts": 1794942104,
-   "status": "posted",
-   "label": "Sqwish Labs Enables Custom Training",
-   "title": "As decision model use skyrockets, is customization the next frontier?"
-  },
   "www.theverge.com/tech/1035756/google-spark-ai-tasks-free": {
    "ts": 1794945640,
    "status": "posted",
@@ -4469,6 +4427,60 @@
    "status": "posted",
    "label": "GPU Node Health Checks Essential",
    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation"
+  },
+  "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
+   "ts": 1796760037,
+   "status": "posted",
+   "label": "Anthropic Adds Encryption Guardrails",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+  },
+  "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
+   "ts": 1796760045,
+   "status": "posted",
+   "label": "Google Releases Nano Banana 3",
+   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model"
+  },
+  "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": {
+   "ts": 1796760052,
+   "status": "posted",
+   "label": "Brad Smith Warns AI Risks",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
+  },
+  "www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": {
+   "ts": 1796760059,
+   "status": "posted",
+   "label": "DOJ Indicts Exec Over Nvidia Chips",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
+  },
+  "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories": {
+   "ts": 1796760065,
+   "status": "posted",
+   "label": "NYT Sues SpaceX Over Grok",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time"
+  },
+  "news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": {
+   "ts": 1796760072,
+   "status": "posted",
+   "label": "Satellites Detect AI Data Center Pollution",
+   "title": "Data centers can produce pollution that is detectable from space, MIT study finds"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": {
+   "ts": 1796760079,
+   "status": "posted",
+   "label": "CentralSquare AI Development Workshops",
+   "title": "How CentralSquare builds and tests software with AI-driven development"
+  },
+  "aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
+   "ts": 1796760095,
+   "status": "posted",
+   "label": "Strands Box Deploys on AgentCore",
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"
+  },
+  "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers": {
+   "ts": 1796760107,
+   "status": "posted",
+   "label": "Amazon Tests New Delivery Robots",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers"
   }
  }
 }
