@@ -1,35 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials": {
-   "ts": 1794927652,
-   "status": "posted",
-   "label": "Isomorphic Labs Secures $5B Series C",
-   "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials"
-  },
-  "arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it": {
-   "ts": 1794927660,
-   "status": "posted",
-   "label": "Grok Bot Performs Unauthorized Access",
-   "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it"
-  },
-  "techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding": {
-   "ts": 1794927668,
-   "status": "posted",
-   "label": "Science Corp Secures $400M Series D",
-   "title": "Science Corporation’s brain tech is worth $3.5 billion after new funding"
-  },
-  "techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security": {
-   "ts": 1794927674,
-   "status": "posted",
-   "label": "Company Forms Security Oversight Committee",
-   "title": "Nvidia’s first big move after Jensen Huang’s exit targets national security"
-  },
-  "techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists": {
-   "ts": 1794927689,
-   "status": "posted",
-   "label": "Spotify’s new tool aims to stop deepfakes from being attributed to rea",
-   "title": "Spotify’s new tool aims to stop deepfakes from being attributed to real artists"
-  },
   "techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant": {
    "ts": 1794931243,
    "status": "posted",
@@ -4475,6 +4445,24 @@
    "status": "posted",
    "label": "Bites Targets Direct Food Ordering",
    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
+  },
+  "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
+   "ts": 1796745639,
+   "status": "posted",
+   "label": "NYT Sues Multiple AI Firms",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+  },
+  "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": {
+   "ts": 1796745646,
+   "status": "posted",
+   "label": "Executives Learn Megaspeed Issues",
+   "title": "Nvidia keeps finding out about chip diversion from journalists"
+  },
+  "techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": {
+   "ts": 1796745653,
+   "status": "posted",
+   "label": "Roblox Build Reaches Milestones",
+   "title": "Roblox brings its AI game creation tool Build to the US"
   }
  }
 }
