@@ -1,41 +1,5 @@
 {
  "items": {
-  "arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history": {
-   "ts": 1794934838,
-   "status": "posted",
-   "label": "Google Adds Gemini Training Controls",
-   "title": "Google will let you opt out of AI training in Gemini without losing your history"
-  },
-  "www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update": {
-   "ts": 1794934850,
-   "status": "posted",
-   "label": "US Probes Megaspeed Over Nvidia Resignation",
-   "title": "The DOJ says it’s investigating Megaspeed"
-  },
-  "www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement": {
-   "ts": 1794934875,
-   "status": "posted",
-   "label": "Jensen Huang Open to Return",
-   "title": "Jensen Huang says he’s willing to return as Nvidia CEO"
-  },
-  "techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo": {
-   "ts": 1794934885,
-   "status": "posted",
-   "label": "Jensen Huang Open to Return",
-   "title": "Jensen Huang says he would be ‘honored’ if allowed to return as Nvidia CEO"
-  },
-  "techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too": {
-   "ts": 1794934891,
-   "status": "posted",
-   "label": "Daydream Launches AI Shopping Agent",
-   "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too"
-  },
-  "aws.amazon.com/blogs/machine-learning/responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-teams": {
-   "ts": 1794934907,
-   "status": "posted",
-   "label": "Agentic AI Platform Governance Roadmap",
-   "title": "Responsible AI for agentic AI: A phased roadmap for platform and application teams"
-  },
   "blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features": {
    "ts": 1794938457,
    "status": "posted",
@@ -4457,6 +4421,72 @@
    "status": "posted",
    "label": "SuperNori Launches Multifunctional Assistant",
    "title": "Nori launches an AI agent to help families manage their everyday lives"
+  },
+  "blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
+   "ts": 1796752833,
+   "status": "posted",
+   "label": "Google Analytics Introduces Ask Advisor",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+  },
+  "www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": {
+   "ts": 1796752840,
+   "status": "posted",
+   "label": "Niantic Spatial Launches Vega",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world"
+  },
+  "arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers": {
+   "ts": 1796752847,
+   "status": "posted",
+   "label": "Google launches Nano Banana 3",
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers"
+  },
+  "blog.google/products-and-platforms/products/search/nano-banana-3-search": {
+   "ts": 1796752854,
+   "status": "posted",
+   "label": "Google Launches Nano Banana 3",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+  },
+  "arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says": {
+   "ts": 1796752861,
+   "status": "posted",
+   "label": "AI Data Centers Spark Car Chip Shortage",
+   "title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says"
+  },
+  "developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency": {
+   "ts": 1796752868,
+   "status": "posted",
+   "label": "Storm Systems Drive Extreme Rain",
+   "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency"
+  },
+  "techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": {
+   "ts": 1796752886,
+   "status": "posted",
+   "label": "Canva launches Cora, a new AI assistant, after layoffs and slowing gro",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
+  },
+  "techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": {
+   "ts": 1796752893,
+   "status": "posted",
+   "label": "Men Charged with Export Violations",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
+  },
+  "www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort": {
+   "ts": 1796752904,
+   "status": "posted",
+   "label": "Google Debuts New Image Interface",
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort"
+  },
+  "techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": {
+   "ts": 1796752916,
+   "status": "posted",
+   "label": "Google Launches New Image Model",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing"
+  },
+  "developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap": {
+   "ts": 1796752928,
+   "status": "posted",
+   "label": "Precision Medicine DNA Analysis Gap",
+   "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP"
   }
  }
 }
