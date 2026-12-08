@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/17/zero-data-retention-ai-apis-explained": {
-   "ts": 1794949237,
-   "status": "posted",
-   "label": "AI Data Retention Framework",
-   "title": "Clearing Up the Confusion on AI Data Retention: Two Standard Designs Explained"
-  },
   "techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit": {
    "ts": 1794952839,
    "status": "posted",
@@ -4439,6 +4433,30 @@
    "status": "posted",
    "label": "Agent Mission Alignment Gap",
    "title": "Concept raises $18M to teach AI agents how to be good coworkers"
+  },
+  "the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory": {
+   "ts": 1796767236,
+   "status": "posted",
+   "label": "Anthropic Blocks Claude Cryptanalysis",
+   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+  },
+  "news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208": {
+   "ts": 1796767242,
+   "status": "posted",
+   "label": "Leinweber Fellows Meet at MIT",
+   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows"
+  },
+  "aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
+   "ts": 1796767250,
+   "status": "posted",
+   "label": "Odyssey Optimizes World Model Performance",
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+  },
+  "aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
+   "ts": 1796767257,
+   "status": "posted",
+   "label": "Amazon Transcribe Synchronous API",
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
   }
  }
 }
