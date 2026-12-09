@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers": {
-   "ts": 1795003241,
-   "status": "posted",
-   "label": "Humyn Labs Founded February",
-   "title": "India’s Humyn Labs raises $47M to feed U.S. robotics companies the data they need"
-  },
   "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents": {
    "ts": 1795006840,
    "status": "posted",
@@ -4355,6 +4349,18 @@
    "status": "posted",
    "label": "Rude Chatbot Blocks Ex",
    "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends"
+  },
+  "techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing": {
+   "ts": 1796821229,
+   "status": "posted",
+   "label": "Reflection Robotics Secures $12M Seed",
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
+  },
+  "www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release": {
+   "ts": 1796821235,
+   "status": "posted",
+   "label": "Google DeepMind Launches Gemini 4 Live",
+   "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency"
   }
  }
 }
