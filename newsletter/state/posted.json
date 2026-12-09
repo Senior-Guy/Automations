@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere": {
-   "ts": 1795014057,
-   "status": "posted",
-   "label": "AI Overload Across Daily Life",
-   "title": "The AI Hype Index: AI is everywhere"
-  },
-  "huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
-   "ts": 1795014065,
-   "status": "posted",
-   "label": "Recent AI News Highlights",
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases"
-  },
-  "www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview": {
-   "ts": 1795014073,
-   "status": "posted",
-   "label": "Will Wright Announces MyMems",
-   "title": "Will Wright’s next game uses AI to map your memories"
-  },
   "www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models": {
    "ts": 1795017670,
    "status": "posted",
@@ -4373,6 +4355,18 @@
    "status": "posted",
    "label": "Google Launches Cute AI Helpers",
    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+  },
+  "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
+   "ts": 1796832044,
+   "status": "posted",
+   "label": "Startup Enables AI Agents Messaging",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+  },
+  "www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track": {
+   "ts": 1796832051,
+   "status": "posted",
+   "label": "AI 2027 Report Review",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
   }
  }
 }
