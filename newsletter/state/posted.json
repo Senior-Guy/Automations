@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor": {
-   "ts": 1795035644,
-   "status": "posted",
-   "label": "Snapchat AI Lens Creator",
-   "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor"
-  },
   "deepmind.google/blog/introducing-gemini-4-neon": {
    "ts": 1795039238,
    "status": "posted",
@@ -4415,6 +4409,30 @@
    "status": "posted",
    "label": "Lawmakers Face Data Center Backlash",
    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+  },
+  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
+   "ts": 1796853637,
+   "status": "posted",
+   "label": "Neolab Probes AI Perception",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
+  },
+  "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": {
+   "ts": 1796853644,
+   "status": "posted",
+   "label": "US Charges Nvidia Chip Smuggling Ring",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
+  },
+  "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1": {
+   "ts": 1796853652,
+   "status": "posted",
+   "label": "Nvidia Cuts CEO Salary",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+  },
+  "www.wired.com/story/openai-power-users-water-and-energy-use": {
+   "ts": 1796853659,
+   "status": "posted",
+   "label": "Report Shows Query Resource Cost",
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use"
   }
  }
 }
