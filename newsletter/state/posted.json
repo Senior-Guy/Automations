@@ -1,53 +1,5 @@
 {
  "items": {
-  "deepmind.google/blog/introducing-gemini-4-neon": {
-   "ts": 1795039238,
-   "status": "posted",
-   "label": "Missing Article Content",
-   "title": "Introducing Gemini 4 Neon"
-  },
-  "techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated": {
-   "ts": 1795039248,
-   "status": "posted",
-   "label": "Anduril CEO Defends Jensen Huang",
-   "title": "Palmer Luckey thinks China is ‘thrilled to have Jensen out,’ so he wants the ousted Nvidia CEO reinstated"
-  },
-  "techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report": {
-   "ts": 1795039258,
-   "status": "posted",
-   "label": "Nvidia Delays 10-Q Filing",
-   "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report"
-  },
-  "techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running": {
-   "ts": 1795039265,
-   "status": "posted",
-   "label": "Anduril Co-Founder Warns AI Attacks",
-   "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’"
-  },
-  "aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock": {
-   "ts": 1795039272,
-   "status": "posted",
-   "label": "Airbnb Monitors Bedrock Coding Agents",
-   "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock"
-  },
-  "aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql": {
-   "ts": 1795039288,
-   "status": "posted",
-   "label": "Aurora PostgreSQL Enables Responsible AI",
-   "title": "Design responsible AI controls for Amazon Aurora PostgreSQL"
-  },
-  "www.wired.com/story/the-ai-chip-war-meets-the-jensen-huang-affair": {
-   "ts": 1795039308,
-   "status": "posted",
-   "label": "America’s AI Chip War Is Heating Up in the Dumbest Possible Ways",
-   "title": "America’s AI Chip War Is Heating Up in the Dumbest Possible Ways"
-  },
-  "aws.amazon.com/blogs/machine-learning/private-certificate-authority-support-in-amazon-bedrock-agentcore-identity": {
-   "ts": 1795039317,
-   "status": "posted",
-   "label": "AgentCore Identity Adds Private CA Support",
-   "title": "Private certificate authority support in Amazon Bedrock AgentCore Identity"
-  },
   "techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web": {
    "ts": 1795042838,
    "status": "posted",
@@ -4433,6 +4385,36 @@
    "status": "posted",
    "label": "Report Shows Query Resource Cost",
    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use"
+  },
+  "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+   "ts": 1796857231,
+   "status": "posted",
+   "label": "Google Announces Gemini 4 Integration",
+   "title": "Try your Google AI Ultra plan in eligible coding agents"
+  },
+  "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": {
+   "ts": 1796857245,
+   "status": "posted",
+   "label": "Valkai Secures $1.5B Series B",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
+  },
+  "news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209": {
+   "ts": 1796857252,
+   "status": "posted",
+   "label": "MIT SES 10th Anniversary",
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise"
+  },
+  "www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
+   "ts": 1796857259,
+   "status": "posted",
+   "label": "Nvidia Earnings Reveal Investigations",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal"
+  },
+  "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
+   "ts": 1796857265,
+   "status": "posted",
+   "label": "Startup Differentiates Good vs Bad Bots",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil"
   }
  }
 }
