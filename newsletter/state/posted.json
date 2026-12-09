@@ -1,11 +1,5 @@
 {
  "items": {
-  "huggingface.co/blog/radixark/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
-   "ts": 1795033418,
-   "status": "posted",
-   "label": "No Article Content Provided",
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency"
-  },
   "techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor": {
    "ts": 1795035644,
    "status": "posted",
@@ -4403,6 +4397,18 @@
    "status": "posted",
    "label": "Anthropic Releases Public Artifacts Page",
    "title": "Claude’s new explore page will let you find artifacts created by your colleagues"
+  },
+  "the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": {
+   "ts": 1796848648,
+   "status": "posted",
+   "label": "OpenAI textGrain Watermark Detection",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use"
+  },
+  "techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam": {
+   "ts": 1796848654,
+   "status": "posted",
+   "label": "AI Jevons Paradox Cracks",
+   "title": "AI’s Jevons paradox may be losing steam"
   }
  }
 }
