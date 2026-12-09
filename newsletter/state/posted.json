@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents": {
-   "ts": 1795006840,
-   "status": "posted",
-   "label": "Unsiloed AI Targets Document Market",
-   "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents"
-  },
   "techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds": {
    "ts": 1795010449,
    "status": "posted",
@@ -4361,6 +4355,18 @@
    "status": "posted",
    "label": "Google DeepMind Launches Gemini 4 Live",
    "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency"
+  },
+  "techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device": {
+   "ts": 1796824830,
+   "status": "posted",
+   "label": "Amazon Bee Eclipse Privacy Concerns",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too"
+  },
+  "www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded": {
+   "ts": 1796824838,
+   "status": "posted",
+   "label": "Iranian Malware Disrupts US Water Utilities",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded"
   }
  }
 }
