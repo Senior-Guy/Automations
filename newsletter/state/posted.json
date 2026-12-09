@@ -1,35 +1,5 @@
 {
  "items": {
-  "blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices": {
-   "ts": 1795021243,
-   "status": "posted",
-   "label": "Google Gemini Supports Low‑Memory Android",
-   "title": "The Gemini app is now available on lower-memory Android devices."
-  },
-  "techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots": {
-   "ts": 1795021250,
-   "status": "posted",
-   "label": "Altman Brockman Reject AI Takeover Debate",
-   "title": "Sam Altman warns against a future where AI, not humans, calls the shots"
-  },
-  "techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen": {
-   "ts": 1795021256,
-   "status": "posted",
-   "label": "Jensen Huang Resigns Amid Scandal",
-   "title": "OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’"
-  },
-  "www.marktechpost.com/2026/11/18/hugging-face-qwen3-8-27b-pi-adapted-lora": {
-   "ts": 1795021262,
-   "status": "posted",
-   "label": "Hugging Face Releases Qwen3.8 LoRA Adapter",
-   "title": "New LoRA Adapter Lifts Qwen3.8 Coding Success From 39% to 65%"
-  },
-  "www.wired.com/story/artex-ai-hacking-tools": {
-   "ts": 1795021283,
-   "status": "posted",
-   "label": "Artex Enables Hackers' Chatbot Attacks",
-   "title": "Criminals Have a New Favorite ‘Point-and-Shoot’ AI Hacking Tool"
-  },
   "techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked": {
    "ts": 1795024848,
    "status": "posted",
@@ -4373,6 +4343,54 @@
    "status": "posted",
    "label": "AI Detects Antidepressant Use via Breathing",
    "title": "An AI sensor can tell from thin air when someone is taking an antidepressant"
+  },
+  "the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates": {
+   "ts": 1796839234,
+   "status": "posted",
+   "label": "Google Launches Gemini Agent Minis",
+   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
+  },
+  "the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": {
+   "ts": 1796839245,
+   "status": "posted",
+   "label": "Gemini 4 Carbon Practice Gains",
+   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers"
+  },
+  "techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us": {
+   "ts": 1796839254,
+   "status": "posted",
+   "label": "ChatGPT Followed by Multiple Platforms",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US"
+  },
+  "techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
+   "ts": 1796839260,
+   "status": "posted",
+   "label": "Hercules AI App Builder",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
+  },
+  "huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+   "ts": 1796839266,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+  },
+  "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger": {
+   "ts": 1796839272,
+   "status": "posted",
+   "label": "Meta Deploys Muse to Messenger",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+  },
+  "aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": {
+   "ts": 1796839280,
+   "status": "posted",
+   "label": "Amazon Bedrock AgentCore Payments",
+   "title": "Enable safe agentic payments through your agent with AgentCore payments"
+  },
+  "aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": {
+   "ts": 1796839286,
+   "status": "posted",
+   "label": "Amazon Expands AgentCore Payments",
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
   }
  }
 }
