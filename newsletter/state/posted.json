@@ -1,11 +1,5 @@
 {
  "items": {
-  "deepmind.google/blog/genie-4-is-now-available": {
-   "ts": 1795028437,
-   "status": "posted",
-   "label": "Recent AI News Compilation",
-   "title": "Genie 4 is now available"
-  },
   "huggingface.co/blog/radixark/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
    "ts": 1795033418,
    "status": "posted",
@@ -4385,6 +4379,30 @@
    "status": "posted",
    "label": "Post-Quantum Crypto Threat",
    "title": "The transition to post-quantum cryptography is urgent but confusing"
+  },
+  "the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": {
+   "ts": 1796846432,
+   "status": "posted",
+   "label": "CIA Shares China AI Intel",
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
+  },
+  "huggingface.co/blog/dharma-ai/lenovo-nvidia-hackathon-thinkstation-pgx": {
+   "ts": 1796846438,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+  },
+  "www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe": {
+   "ts": 1796846446,
+   "status": "posted",
+   "label": "AI Agents Holiday Shopping",
+   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy"
+  },
+  "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues": {
+   "ts": 1796846453,
+   "status": "posted",
+   "label": "Anthropic Releases Public Artifacts Page",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues"
   }
  }
 }
