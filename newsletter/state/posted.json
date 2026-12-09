@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked": {
-   "ts": 1795024848,
-   "status": "posted",
-   "label": "More banks says customers using AI agents are on their own — even if t",
-   "title": "More banks says customers using AI agents are on their own — even if they get hacked"
-  },
-  "engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models": {
-   "ts": 1795024857,
-   "status": "posted",
-   "label": "Meta Scales Ranking Technique Propagation",
-   "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models"
-  },
-  "engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem": {
-   "ts": 1795024879,
-   "status": "posted",
-   "label": "Meta Introduces Template‑Driven ML Scaling",
-   "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem"
-  },
-  "developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos": {
-   "ts": 1795024888,
-   "status": "posted",
-   "label": "NVIDIA Streamlines Training Data",
-   "title": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos"
-  },
-  "www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai": {
-   "ts": 1795024900,
-   "status": "posted",
-   "label": "Disney Unveils AI Animatronics",
-   "title": "Disney’s new Star Wars animatronics interact with guests using AI"
-  },
-  "www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo": {
-   "ts": 1795024921,
-   "status": "posted",
-   "label": "Collette Kress Promises Raises",
-   "title": "Inside Nvidia’s First Post-Jensen All-Hands: Pay Raises and More Equity"
-  },
   "deepmind.google/blog/genie-4-is-now-available": {
    "ts": 1795028437,
    "status": "posted",
@@ -4391,6 +4355,36 @@
    "status": "posted",
    "label": "Amazon Expands AgentCore Payments",
    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
+  },
+  "the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": {
+   "ts": 1796842831,
+   "status": "posted",
+   "label": "OpenAI Internal Model Boosts Design Optimization",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\""
+  },
+  "engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses": {
+   "ts": 1796842838,
+   "status": "posted",
+   "label": "Meta AI Glasses Battery Engineering",
+   "title": "Battery Life Engineering for AI Glasses"
+  },
+  "www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
+   "ts": 1796842844,
+   "status": "posted",
+   "label": "Prince Sparks Bitcoin Security Debate",
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare"
+  },
+  "developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics": {
+   "ts": 1796842851,
+   "status": "posted",
+   "label": "NVIDIA NCCL Communication Library",
+   "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
+   "ts": 1796842858,
+   "status": "posted",
+   "label": "Post-Quantum Crypto Threat",
+   "title": "The transition to post-quantum cryptography is urgent but confusing"
   }
  }
 }
