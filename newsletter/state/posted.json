@@ -4355,6 +4355,12 @@
    "status": "posted",
    "label": "AI Agents Expose Security Gaps",
    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds"
+  },
+  "news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209": {
+   "ts": 1796814027,
+   "status": "posted",
+   "label": "AI Model Boosts Molecule Identification",
+   "title": "A better way to identify unknown molecules"
   }
  }
 }
