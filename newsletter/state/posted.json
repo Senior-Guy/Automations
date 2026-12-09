@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models": {
-   "ts": 1795017670,
-   "status": "posted",
-   "label": "Nvidia Ships Vera Rubin, OpenAI Pauses Training",
-   "title": "Remember the frontier AI pause? Chip companies don’t either"
-  },
-  "developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision": {
-   "ts": 1795017698,
-   "status": "posted",
-   "label": "NVIDIA Details MLIP Training Requirements",
-   "title": "Tackling GPU Bottlenecks in Plane-Wave DFT with K-Point Batching and Mixed Precision"
-  },
-  "www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness": {
-   "ts": 1795017706,
-   "status": "posted",
-   "label": "Nagel Wins Berggruen Prize",
-   "title": "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness"
-  },
   "blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices": {
    "ts": 1795021243,
    "status": "posted",
@@ -4367,6 +4349,30 @@
    "status": "posted",
    "label": "AI 2027 Report Review",
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+  },
+  "openai.com/index/mazda-openai-automotive-design-astra": {
+   "ts": 1796835628,
+   "status": "posted",
+   "label": "Mazda Partners with OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+  },
+  "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
+   "ts": 1796835638,
+   "status": "posted",
+   "label": "Google Co-Designs Policy Compass",
+   "title": "We’re co-designing an AI research assistant for policymakers."
+  },
+  "techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot": {
+   "ts": 1796835646,
+   "status": "posted",
+   "label": "Palihapitiya Bets on Arizona AI Hub",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
+  },
+  "news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209": {
+   "ts": 1796835652,
+   "status": "posted",
+   "label": "AI Detects Antidepressant Use via Breathing",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant"
   }
  }
 }
