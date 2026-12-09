@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans": {
-   "ts": 1794999663,
-   "status": "posted",
-   "label": "Osmo Claims Human-Level Smell AI",
-   "title": "This smell startup says its AI nose is as good as a human’s"
-  },
-  "the-decoder.com/sunos-new-visuals-feature-pairs-ai-generated-music-with-ai-generated-video": {
-   "ts": 1795001361,
-   "status": "posted",
-   "label": "Suno Adds Visuals Feature",
-   "title": "Suno's new Visuals feature pairs AI-generated music with AI-generated video"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature": {
-   "ts": 1795001369,
-   "status": "posted",
-   "label": "Suno Launches Visuals Feature",
-   "title": "Suno now lets you make AI videos for your AI music"
-  },
-  "www.wired.com/story/lovable-wants-you-to-vibe-code-a-living": {
-   "ts": 1795001375,
-   "status": "posted",
-   "label": "Lovable Shifts to Business Tools",
-   "title": "Lovable Wants You to Vibe Code Your Dream Job"
-  },
   "techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers": {
    "ts": 1795003241,
    "status": "posted",
@@ -4361,6 +4337,24 @@
    "status": "posted",
    "label": "AI Model Boosts Molecule Identification",
    "title": "A better way to identify unknown molecules"
+  },
+  "news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209": {
+   "ts": 1796817658,
+   "status": "posted",
+   "label": "MIT, Google Install Quantum Computer",
+   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": {
+   "ts": 1796817665,
+   "status": "posted",
+   "label": "Hochul Proposes AI-Driven Regulatory Overhaul",
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI"
+  },
+  "www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends": {
+   "ts": 1796817678,
+   "status": "posted",
+   "label": "Rude Chatbot Blocks Ex",
+   "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends"
   }
  }
 }
