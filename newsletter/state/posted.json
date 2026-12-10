@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere": {
-   "ts": 1795096839,
-   "status": "posted",
-   "label": "Superhuman Deploys Go Agent",
-   "title": "Superhuman pushes its Go assistant everywhere"
-  },
   "techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test": {
    "ts": 1795100442,
    "status": "posted",
@@ -4385,6 +4379,30 @@
    "status": "posted",
    "label": "Conduct Valuation Surges 4.5x",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+  },
+  "openai.com/index/honoring-human-rights-defenders": {
+   "ts": 1796914837,
+   "status": "posted",
+   "label": "OpenAI Releases Human Rights Resources",
+   "title": "Honoring human rights defenders"
+  },
+  "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
+   "ts": 1796914843,
+   "status": "posted",
+   "label": "Nvidia Austerity Halts Anthropic Data Center",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+  },
+  "www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
+   "ts": 1796914853,
+   "status": "posted",
+   "label": "Gemini AI Guides Coffee Walk",
+   "title": "I wore Google’s trendy new AI glasses for a week"
+  },
+  "www.wired.com/story/flora-ai-ivy-agent": {
+   "ts": 1796914860,
+   "status": "posted",
+   "label": "Flora Launches Ivy Agent",
+   "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps"
   }
  }
 }
