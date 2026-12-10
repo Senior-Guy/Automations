@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation": {
-   "ts": 1795104040,
-   "status": "posted",
-   "label": "ChatGPT Live Dictation Rolls Out",
-   "title": "ChatGPT can transcribe as you speak now with Live Dictation"
-  },
   "techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories": {
    "ts": 1795107639,
    "status": "posted",
@@ -4415,6 +4409,42 @@
    "status": "posted",
    "label": "AI Coding Spurs Security Tradeoff",
    "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report"
+  },
+  "the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data": {
+   "ts": 1796922033,
+   "status": "posted",
+   "label": "Claude AI Finds Dwarf Planet",
+   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data"
+  },
+  "blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+   "ts": 1796922040,
+   "status": "posted",
+   "label": "Barn in Grass Field",
+   "title": "Our work with the Farm Bureau to support U.S. farmers"
+  },
+  "techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
+   "ts": 1796922047,
+   "status": "posted",
+   "label": "Google RCS AI Assistant Expansion",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support"
+  },
+  "techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms": {
+   "ts": 1796922054,
+   "status": "posted",
+   "label": "Meta Muse Expands App Integrations",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock": {
+   "ts": 1796922062,
+   "status": "posted",
+   "label": "GUESS Virtual Styling Assistant",
+   "title": "How GUESS builds shoppable looks with Amazon Bedrock"
+  },
+  "developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe": {
+   "ts": 1796922069,
+   "status": "posted",
+   "label": "Simulation Boosts AV Safety Validation",
+   "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
   }
  }
 }
