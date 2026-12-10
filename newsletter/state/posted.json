@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/18/nutrient-data-extraction-api-citations-confidence": {
-   "ts": 1795060837,
-   "status": "posted",
-   "label": "Nutrient Data Extraction API Overview",
-   "title": "Nutrient Data Extraction API: JSON Matching Your Schema With Per-Field Citations and Confidence"
-  },
   "www.marktechpost.com/2026/11/18/google-gemini-4-neon-release": {
    "ts": 1795071638,
    "status": "posted",
@@ -4361,6 +4355,12 @@
    "status": "posted",
    "label": "Nothing Lags AI Adoption",
    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+  },
+  "www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine": {
+   "ts": 1796878831,
+   "status": "posted",
+   "label": "MiniMax Open-Sources MFlashKV Engine",
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed"
   }
  }
 }
