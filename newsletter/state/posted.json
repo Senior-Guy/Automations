@@ -1,47 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories": {
-   "ts": 1795107639,
-   "status": "posted",
-   "label": "Everful Secures $48.5M Funding",
-   "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories"
-  },
-  "techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development": {
-   "ts": 1795107646,
-   "status": "posted",
-   "label": "Anthropic Commits to Pacing AI",
-   "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development"
-  },
-  "techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price": {
-   "ts": 1795107654,
-   "status": "posted",
-   "label": "Anthropic IPO Priced at $83",
-   "title": "Anthropic hits NASDAQ exchanges at $110, $27 above IPO price"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq": {
-   "ts": 1795107662,
-   "status": "posted",
-   "label": "Anthropic Goes Public on Nasdaq",
-   "title": "Anthropic starts trading on Wall Street"
-  },
-  "aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues": {
-   "ts": 1795107670,
-   "status": "posted",
-   "label": "SageMaker HyperPod Observability Upgrade",
-   "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod"
-  },
-  "aws.amazon.com/blogs/machine-learning/using-nvidia-runai-gpu-fractioning-on-amazon-eks": {
-   "ts": 1795107687,
-   "status": "posted",
-   "label": "NVIDIA Run:ai GPU Fractioning on EKS",
-   "title": "Using NVIDIA Run:ai GPU Fractioning on Amazon EKS"
-  },
-  "developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents": {
-   "ts": 1795107695,
-   "status": "posted",
-   "label": "NVIDIA Tool-Call Parsing Guide",
-   "title": "Build Tool-Calling Parsers in Rust with AI Agents"
-  },
   "blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson": {
    "ts": 1795111247,
    "status": "posted",
@@ -4445,6 +4403,60 @@
    "status": "posted",
    "label": "Simulation Boosts AV Safety Validation",
    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
+  },
+  "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+   "ts": 1796925634,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Accurate, robust transcription for real-world audio"
+  },
+  "blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
+   "ts": 1796925641,
+   "status": "posted",
+   "label": "Google Updates SynthID Detector",
+   "title": "New updates to SynthID Detector"
+  },
+  "blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
+   "ts": 1796925649,
+   "status": "posted",
+   "label": "Google Search Live Visual Update",
+   "title": "Search Live adds new visual responses for your voice conversations."
+  },
+  "www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": {
+   "ts": 1796925656,
+   "status": "posted",
+   "label": "AI Threatens Internet Cryptography",
+   "title": "Cryptography for normies"
+  },
+  "arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations": {
+   "ts": 1796925662,
+   "status": "posted",
+   "label": "Google Upgrades Gemini Notebook",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations"
+  },
+  "blog.google/innovation-and-ai/technology/ai/playground-expansion": {
+   "ts": 1796925669,
+   "status": "posted",
+   "label": "Google Playground Global Expansion",
+   "title": "Playground is expanding to more countries and languages around the world."
+  },
+  "aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer": {
+   "ts": 1796925676,
+   "status": "posted",
+   "label": "Amazon SageMaker AI Optimizer",
+   "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer"
+  },
+  "aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore": {
+   "ts": 1796925683,
+   "status": "posted",
+   "label": "AWS Bedrock Agent Governance Prototype",
+   "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
+  },
+  "developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix": {
+   "ts": 1796925699,
+   "status": "posted",
+   "label": "AI Coding Agents Refactor OptiX",
+   "title": "Develop NVIDIA OptiX Applications Faster with MockOptix"
   }
  }
 }
