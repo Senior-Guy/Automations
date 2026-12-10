@@ -1,23 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test": {
-   "ts": 1795100442,
-   "status": "posted",
-   "label": "Anthropic Goes Public, Compute Burden",
-   "title": "Anthropic’s IPO puts AI’s circular financing boom to the test"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure": {
-   "ts": 1795100461,
-   "status": "posted",
-   "label": "Anthropic IPO Sets New Record",
-   "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line"
-  },
-  "news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119": {
-   "ts": 1795100468,
-   "status": "posted",
-   "label": "Data Centers Harm U.S. Health",
-   "title": "Study reveals data centers’ long-distance damage to air quality"
-  },
   "www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation": {
    "ts": 1795104040,
    "status": "posted",
@@ -4403,6 +4385,36 @@
    "status": "posted",
    "label": "Flora Launches Ivy Agent",
    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps"
+  },
+  "openai.com/index/investing-in-san-francisco-housing": {
+   "ts": 1796918434,
+   "status": "posted",
+   "label": "OpenAI Loans $100M Housing Fund",
+   "title": "Investing in San Francisco"
+  },
+  "techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
+   "ts": 1796918441,
+   "status": "posted",
+   "label": "Sunflower Secures $4.2M Seed Funding",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place"
+  },
+  "huggingface.co/blog/allenai/google-cloud-neurips": {
+   "ts": 1796918450,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Training the next Olmo with Google Cloud TPUs"
+  },
+  "www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
+   "ts": 1796918461,
+   "status": "posted",
+   "label": "Anthropic Governance Explained by Noah Feldman",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure"
+  },
+  "www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report": {
+   "ts": 1796918468,
+   "status": "posted",
+   "label": "AI Coding Spurs Security Tradeoff",
+   "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report"
   }
  }
 }
