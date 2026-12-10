@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit": {
-   "ts": 1795050039,
-   "status": "posted",
-   "label": "Nadella Offers Voluntary Buyouts",
-   "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit"
-  },
-  "aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization": {
-   "ts": 1795050047,
-   "status": "posted",
-   "label": "Full Fine‑Tuning Beats LoRA",
-   "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization"
-  },
   "www.marktechpost.com/2026/11/18/nutrient-data-extraction-api-citations-confidence": {
    "ts": 1795060837,
    "status": "posted",
@@ -4367,6 +4355,12 @@
    "status": "posted",
    "label": "Nvidia 10-Q Highlights Business Woes",
    "title": "Nvidia just issued a slew of new warnings about problems with its business"
+  },
+  "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
+   "ts": 1796871628,
+   "status": "posted",
+   "label": "Nothing Lags AI Adoption",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
   }
  }
 }
