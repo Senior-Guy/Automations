@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/19/ai-security-incident-response-playbook-2026": {
-   "ts": 1795086049,
-   "status": "posted",
-   "label": "AI Attack Surge Response",
-   "title": "Not If, But How: Responding to Security Incidents in the Age of AI Attackers"
-  },
-  "the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago": {
-   "ts": 1795087674,
-   "status": "posted",
-   "label": "Google DeepMind Launches Gemini 4 Neon",
-   "title": "Google's latest AI model is faster, cheaper and smarter than its flagship predecessor from just weeks ago"
-  },
   "www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button": {
    "ts": 1795093256,
    "status": "posted",
@@ -4385,6 +4373,12 @@
    "status": "posted",
    "label": "Anthropic Study on Early AI Misbehavior",
    "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started"
+  },
+  "www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation": {
+   "ts": 1796904047,
+   "status": "posted",
+   "label": "Meta Moves Velox to Linux Foundation",
+   "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance"
   }
  }
 }
