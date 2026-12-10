@@ -4373,6 +4373,12 @@
    "status": "posted",
    "label": "Black Forest Labs Targets Robotics",
    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing"
+  },
+  "huggingface.co/blog/qvac/transcribepsy2": {
+   "ts": 1796894686,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
   }
  }
 }
