@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/18/google-gemini-4-neon-release": {
-   "ts": 1795071638,
-   "status": "posted",
-   "label": "Google DeepMind Launches Gemini 4 Neon",
-   "title": "Google DeepMind Releases Gemini 4 Neon: 1M Context, #1 on AA Coding Agent Index"
-  },
   "www.marktechpost.com/2026/11/19/ai-security-incident-response-playbook-2026": {
    "ts": 1795086049,
    "status": "posted",
@@ -4367,6 +4361,18 @@
    "status": "posted",
    "label": "Tool‑Choosing System Boosts LLM Accuracy",
    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy"
+  },
+  "the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": {
+   "ts": 1796893246,
+   "status": "posted",
+   "label": "Meta Unveils Universal Brain Model",
+   "title": "Meta brings the foundation model approach behind modern AI to brain research"
+  },
+  "www.wired.com/story/black-forest-labs-acquires-mimic-robotics": {
+   "ts": 1796893254,
+   "status": "posted",
+   "label": "Black Forest Labs Targets Robotics",
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing"
   }
  }
 }
