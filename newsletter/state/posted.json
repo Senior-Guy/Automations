@@ -1,59 +1,5 @@
 {
  "items": {
-  "the-decoder.com/ai-industry-growth-remains-strong-but-the-pace-is-slowing": {
-   "ts": 1795118454,
-   "status": "posted",
-   "label": "AI Token Prices Drop 21%",
-   "title": "AI industry growth remains strong, but the pace is slowing"
-  },
-  "aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand": {
-   "ts": 1795118470,
-   "status": "posted",
-   "label": "Amazon Polly Voice Cloning GA",
-   "title": "Amazon Polly launches voice cloning: A unique voice for your brand"
-  },
-  "techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity": {
-   "ts": 1795118478,
-   "status": "posted",
-   "label": "Frontier Lab Foundation Hits $156B",
-   "title": "Anthropic’s IPO could deliver $156 billion to charity"
-  },
-  "techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
-   "ts": 1795120043,
-   "status": "posted",
-   "label": "Nvidia CEO Jensen Huang Resigns",
-   "title": "The unfolding Jensen Huang scandal: a timeline"
-  },
-  "www.theverge.com/tech/1038087/meta-muse-charm-ai-price": {
-   "ts": 1795120049,
-   "status": "posted",
-   "label": "Meta Announces Muse Charm Pricing",
-   "title": "Meta’s Muse Charm might cost $300"
-  },
-  "arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert": {
-   "ts": 1795120056,
-   "status": "posted",
-   "label": "Baltimore School AI Gun Alert",
-   "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert"
-  },
-  "www.theverge.com/tech/1038059/google-search-homepage-ai-chats": {
-   "ts": 1795120063,
-   "status": "posted",
-   "label": "Google Adds AI Sidebar to Homepage",
-   "title": "Google is putting AI chats right on the homepage"
-  },
-  "aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks": {
-   "ts": 1795120069,
-   "status": "posted",
-   "label": "Bedrock AgentCore Harness Upgrade",
-   "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks"
-  },
-  "research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer": {
-   "ts": 1795120086,
-   "status": "posted",
-   "label": "Google Research Quantum Article",
-   "title": "A game you cannot win unless you have a quantum computer"
-  },
   "developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo": {
    "ts": 1795122048,
    "status": "posted",
@@ -4439,6 +4385,30 @@
    "status": "posted",
    "label": "Black Forest Labs Unveils Flung 8B",
    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique"
+  },
+  "the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors": {
+   "ts": 1796936438,
+   "status": "posted",
+   "label": "Google Launches Gemini Transcribe Models",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors"
+  },
+  "the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist": {
+   "ts": 1796936445,
+   "status": "posted",
+   "label": "Anthropic Launches Claude Duet",
+   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
+  },
+  "www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model": {
+   "ts": 1796936452,
+   "status": "posted",
+   "label": "Nvidia Halts Advanced AI Sales",
+   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
+   "ts": 1796936459,
+   "status": "posted",
+   "label": "Databox Adds Memory to Genie",
+   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
   }
  }
 }
