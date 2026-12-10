@@ -1,35 +1,5 @@
 {
  "items": {
-  "blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson": {
-   "ts": 1795111247,
-   "status": "posted",
-   "label": "Isaacson Discusses Innovation with Google",
-   "title": "Walter Isaacson on curiosity and creativity in the AI age."
-  },
-  "www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents": {
-   "ts": 1795111265,
-   "status": "posted",
-   "label": "Chrome Team Uses Sandbox",
-   "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents"
-  },
-  "techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says": {
-   "ts": 1795111271,
-   "status": "posted",
-   "label": "Muse Sends Incorrect Personal Messages",
-   "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says"
-  },
-  "aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart": {
-   "ts": 1795111283,
-   "status": "posted",
-   "label": "Dialog-RSN-1 Available on AWS",
-   "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart"
-  },
-  "developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition": {
-   "ts": 1795111303,
-   "status": "posted",
-   "label": "Real-Time Sensor Data for AI",
-   "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition"
-  },
   "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval": {
    "ts": 1795114867,
    "status": "posted",
@@ -4457,6 +4427,36 @@
    "status": "posted",
    "label": "AI Coding Agents Refactor OptiX",
    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix"
+  },
+  "engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta": {
+   "ts": 1796929230,
+   "status": "posted",
+   "label": "Meta Deploys Oblivious HTTP",
+   "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
+  },
+  "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
+   "ts": 1796929240,
+   "status": "posted",
+   "label": "Chrome Adds Gemini Skill Builder",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills"
+  },
+  "huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
+   "ts": 1796929247,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Why Open Models Matter, and When Should Teams Customize Them"
+  },
+  "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context": {
+   "ts": 1796929254,
+   "status": "posted",
+   "label": "SageMaker AI Integrates with Glue Catalog",
+   "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
+  },
+  "www.wired.com/story/great-the-robots-are-speaking-in-tongues-now": {
+   "ts": 1796929262,
+   "status": "posted",
+   "label": "Growing Risks of Machine-Only Language",
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans"
   }
  }
 }
