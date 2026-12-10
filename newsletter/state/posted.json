@@ -1,17 +1,5 @@
 {
  "items": {
-  "developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo": {
-   "ts": 1795122048,
-   "status": "posted",
-   "label": "Reinforcement Learning Training Loop",
-   "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo"
-  },
-  "www.wired.com/story/jensen-huangs-favorite-restaurants-are-caught-up-in-his-scandals-too": {
-   "ts": 1795122069,
-   "status": "posted",
-   "label": "Taiwan Vendors Split Over Nvidia Ex-CEO",
-   "title": "The Jensen Huang Blast Radius Has Hit His Favorite Restaurants"
-  },
   "www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings": {
    "ts": 1795125637,
    "status": "posted",
@@ -4409,6 +4397,36 @@
    "status": "posted",
    "label": "Databox Adds Memory to Genie",
    "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
+  },
+  "www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+   "ts": 1796940034,
+   "status": "posted",
+   "label": "Apple Adds Third-Party AI to HomeView",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude"
+  },
+  "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
+   "ts": 1796940040,
+   "status": "posted",
+   "label": "Google Engineer Jeff Klinger Resigns",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’"
+  },
+  "www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+   "ts": 1796940047,
+   "status": "posted",
+   "label": "Nvidia Announces New Compliance Policy",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+  },
+  "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
+   "ts": 1796940054,
+   "status": "posted",
+   "label": "Nvidia CEO Testifies in Congress",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
+   "ts": 1796940061,
+   "status": "posted",
+   "label": "Amazon IVS Enables Real-Time Voice Agents",
+   "title": "Build conversational voice agents on WebRTC with Amazon IVS"
   }
  }
 }
