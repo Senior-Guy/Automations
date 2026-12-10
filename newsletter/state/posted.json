@@ -1,59 +1,5 @@
 {
  "items": {
-  "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval": {
-   "ts": 1795114867,
-   "status": "posted",
-   "label": "Gemini Spark Visualized",
-   "title": "Introducing Tool Retrieval in the Gemini API"
-  },
-  "techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you": {
-   "ts": 1795114873,
-   "status": "posted",
-   "label": "Google Adds Gemini Agent to Mac",
-   "title": "Google gives Gemini the ability to use your Mac for you"
-  },
-  "www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use": {
-   "ts": 1795114880,
-   "status": "posted",
-   "label": "Gemini Gains Mac Computer Use",
-   "title": "Gemini on Mac can now use your computer"
-  },
-  "aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach": {
-   "ts": 1795114886,
-   "status": "posted",
-   "label": "Optimizing Token Spend on Bedrock",
-   "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach"
-  },
-  "aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league": {
-   "ts": 1795114901,
-   "status": "posted",
-   "label": "Cisco Embraces AWS AI League",
-   "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League"
-  },
-  "aws.amazon.com/blogs/machine-learning/keep-inference-running-through-regional-capacity-shortfalls-with-cross-region-inference-routing-in-amazon-sagemaker-ai": {
-   "ts": 1795114914,
-   "status": "posted",
-   "label": "SageMaker Adds Cross-Region Routing",
-   "title": "Keep inference running through regional capacity shortfalls with cross-Region inference routing in Amazon SageMaker AI"
-  },
-  "aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway": {
-   "ts": 1795114934,
-   "status": "posted",
-   "label": "Skyflow Integrates with Bedrock AgentCore",
-   "title": "Protect agent tool calls with Skyflow and Amazon Bedrock AgentCore Gateway"
-  },
-  "www.marktechpost.com/2026/11/19/best-agent-gateways-2026": {
-   "ts": 1795114939,
-   "status": "posted",
-   "label": "Top 13 Agent Gateways Compared",
-   "title": "13 Best Agent Gateways in 2026 for MCP, A2A and LLM Traffic: Kong, Bifrost, AgentCore, Arcade"
-  },
-  "www.marktechpost.com/2026/11/19/perplexity-orchestrator-api-failover-model-routing": {
-   "ts": 1795114945,
-   "status": "posted",
-   "label": "Perplexity Orchestrator API Launch",
-   "title": "Perplexity Launches Orchestrator API for Failover and Model Routing"
-  },
   "the-decoder.com/ai-industry-growth-remains-strong-but-the-pace-is-slowing": {
    "ts": 1795118454,
    "status": "posted",
@@ -4457,6 +4403,42 @@
    "status": "posted",
    "label": "Growing Risks of Machine-Only Language",
    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans"
+  },
+  "the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy": {
+   "ts": 1796932834,
+   "status": "posted",
+   "label": "UK Court Rejects Getty Claim",
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation"
+  },
+  "arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says": {
+   "ts": 1796932841,
+   "status": "posted",
+   "label": "Amazon Targets Mobile AI Gadgets",
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+  },
+  "www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+   "ts": 1796932847,
+   "status": "posted",
+   "label": "Google Launches Gemini Transcribe Models",
+   "title": "Google’s new Gemini transcription models are built right into the app"
+  },
+  "huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+   "ts": 1796932854,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "The Open Data Behind Nemotron Models"
+  },
+  "aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore": {
+   "ts": 1796932860,
+   "status": "posted",
+   "label": "Amazon Bedrock Continuous Insights",
+   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore"
+  },
+  "the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique": {
+   "ts": 1796932866,
+   "status": "posted",
+   "label": "Black Forest Labs Unveils Flung 8B",
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique"
   }
  }
 }
