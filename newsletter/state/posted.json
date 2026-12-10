@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button": {
-   "ts": 1795093256,
-   "status": "posted",
-   "label": "Canva Adds AI Toggle",
-   "title": "Canva adds an AI ‘off’ button"
-  },
-  "www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on": {
-   "ts": 1795093263,
-   "status": "posted",
-   "label": "Apple Watch Siri Recap Toggle",
-   "title": "I let Apple’s always-listening AI summarize my life for two weeks"
-  },
-  "www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself": {
-   "ts": 1795093288,
-   "status": "posted",
-   "label": "Investors Bet $107B on Growth",
-   "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself"
-  },
   "techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere": {
    "ts": 1795096839,
    "status": "posted",
@@ -4391,6 +4373,18 @@
    "status": "posted",
    "label": "Black Forest Labs Acquires Mimic Robotics",
    "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics"
+  },
+  "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+   "ts": 1796911234,
+   "status": "posted",
+   "label": "AlphaFold Kinome Maps Cellular Signals",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+  },
+  "techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+   "ts": 1796911242,
+   "status": "posted",
+   "label": "Conduct Valuation Surges 4.5x",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
   }
  }
 }
