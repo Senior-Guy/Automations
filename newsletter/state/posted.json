@@ -4379,6 +4379,12 @@
    "status": "posted",
    "label": "No Article Provided",
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+  },
+  "the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": {
+   "ts": 1796896827,
+   "status": "posted",
+   "label": "Anthropic Study on Early AI Misbehavior",
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started"
   }
  }
 }
