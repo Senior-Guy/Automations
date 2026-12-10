@@ -4361,6 +4361,12 @@
    "status": "posted",
    "label": "MiniMax Open-Sources MFlashKV Engine",
    "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed"
+  },
+  "news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210": {
+   "ts": 1796882430,
+   "status": "posted",
+   "label": "Tool‑Choosing System Boosts LLM Accuracy",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy"
   }
  }
 }
