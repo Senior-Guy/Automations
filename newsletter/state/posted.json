@@ -4367,6 +4367,12 @@
    "status": "posted",
    "label": "Meta Releases Muse Charm",
    "title": "Meta’s Muse Charm is a little too cute"
+  },
+  "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+   "ts": 1797001238,
+   "status": "posted",
+   "label": "CANOS Tools Ease Grid Congestion",
+   "title": "Easing power grid congestion"
   }
  }
 }
