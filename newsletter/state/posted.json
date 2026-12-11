@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": {
-   "ts": 1795194043,
-   "status": "posted",
-   "label": "Anthropic Mathematician Claims Riemann Proof",
-   "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude"
-  },
   "www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model": {
    "ts": 1795197648,
    "status": "posted",
@@ -4385,6 +4379,18 @@
    "status": "posted",
    "label": "Fallon Comments on Unclear Incident",
    "title": "Jensen Huang had another bad day in Congress"
+  },
+  "the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
+   "ts": 1797012037,
+   "status": "posted",
+   "label": "Alibaba Unveils Qwen‑SVG Model",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code"
+  },
+  "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
+   "ts": 1797012045,
+   "status": "posted",
+   "label": "Google Research Health Article",
+   "title": "10 years: From a landmark paper to one million AI eye screenings"
   }
  }
 }
