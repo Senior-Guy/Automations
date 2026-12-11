@@ -1,11 +1,5 @@
 {
  "items": {
-  "aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments": {
-   "ts": 1795132851,
-   "status": "posted",
-   "label": "AWS Marketplace Integration for AgentCore Payments",
-   "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments"
-  },
   "techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac": {
    "ts": 1795136438,
    "status": "posted",
@@ -4373,6 +4367,18 @@
    "status": "posted",
    "label": "Nvidia CEO Testimony Reaction",
    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee"
+  },
+  "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
+   "ts": 1796950835,
+   "status": "posted",
+   "label": "Nvidia Stock Retraces Gains",
+   "title": "Nvidia’s stock gives back its Huang bump entirely"
+  },
+  "www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
+   "ts": 1796950842,
+   "status": "posted",
+   "label": "Washington Outraged Over AI Chip Smuggling",
+   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle"
   }
  }
 }
