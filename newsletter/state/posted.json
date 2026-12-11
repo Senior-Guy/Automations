@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare": {
-   "ts": 1795161649,
-   "status": "posted",
-   "label": "Henrijs Dandzbergs Missile Startup",
-   "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’"
-  },
   "the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill": {
    "ts": 1795173718,
    "status": "posted",
@@ -4367,6 +4361,12 @@
    "status": "posted",
    "label": "WhatsApp Pushes Off AI Agents",
    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
+   "ts": 1796983228,
+   "status": "posted",
+   "label": "Chamberlain Revises AI Data Policy",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data"
   }
  }
 }
