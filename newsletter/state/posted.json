@@ -1,11 +1,5 @@
 {
  "items": {
-  "news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120": {
-   "ts": 1795190441,
-   "status": "posted",
-   "label": "AI Transforming Mathematics",
-   "title": "Following the “mathocalypse,” mathematicians consider the future"
-  },
   "www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": {
    "ts": 1795194043,
    "status": "posted",
@@ -4361,6 +4355,36 @@
    "status": "posted",
    "label": "Light Phone III Expands Features",
    "title": "The minimalist phones are starting to figure it out"
+  },
+  "the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load": {
+   "ts": 1797008428,
+   "status": "posted",
+   "label": "OpenAI Reveals Usage Energy",
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
+  },
+  "techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": {
+   "ts": 1797008435,
+   "status": "posted",
+   "label": "US Mulls Soft AI Nationalization",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+  },
+  "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
+   "ts": 1797008442,
+   "status": "posted",
+   "label": "Claude Managed Agents Preview",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
+  },
+  "techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
+   "ts": 1797008449,
+   "status": "posted",
+   "label": "Karman Industries Secures $320M Series B",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
+  },
+  "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
+   "ts": 1797008459,
+   "status": "posted",
+   "label": "Fallon Comments on Unclear Incident",
+   "title": "Jensen Huang had another bad day in Congress"
   }
  }
 }
