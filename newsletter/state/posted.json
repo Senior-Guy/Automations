@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill": {
-   "ts": 1795173718,
-   "status": "posted",
-   "label": "Hermes Agent Integrates with Teams",
-   "title": "Hermes Agent's Collective Wisdom feature turns one employee's AI trick into the whole team's skill"
-  },
-  "www.wired.com/story/regular-tech-bros-are-worried-about-honeypots": {
-   "ts": 1795173727,
-   "status": "posted",
-   "label": "Jensen Huang Scandal Sparks Dating Anxiety",
-   "title": "Regular Tech Bros Are Worried About Honeypots"
-  },
   "www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app": {
    "ts": 1795179651,
    "status": "posted",
@@ -4367,6 +4355,24 @@
    "status": "posted",
    "label": "Chamberlain Revises AI Data Policy",
    "title": "After outcry, Chamberlain decides it doesn’t own your data"
+  },
+  "the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold": {
+   "ts": 1796994050,
+   "status": "posted",
+   "label": "Anthropic Delays Flagship Model",
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
+  },
+  "www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": {
+   "ts": 1796994057,
+   "status": "posted",
+   "label": "Warren Vows AI Accountability",
+   "title": "Elizabeth Warren is sharpening her knives for AI industry"
+  },
+  "www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release": {
+   "ts": 1796994064,
+   "status": "posted",
+   "label": "Zyphra Unveils ZAYA1.5 Diffusion Model",
+   "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding"
   }
  }
 }
