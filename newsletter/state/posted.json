@@ -1,23 +1,5 @@
 {
  "items": {
-  "techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues": {
-   "ts": 1795186852,
-   "status": "posted",
-   "label": "Nvidia Reports Growth, Halts H200 Sales",
-   "title": "The fallout from Nvidia’s Jensen Huang scandal continues"
-  },
-  "techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter": {
-   "ts": 1795186859,
-   "status": "posted",
-   "label": "Six AI Gadgets for Workspaces",
-   "title": "Six AI-powered gadgets that could make your home office smarter"
-  },
-  "www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model": {
-   "ts": 1795186866,
-   "status": "posted",
-   "label": "NVIDIA Unveils Nemotron Sigma",
-   "title": "NVIDIA AI Releases Nemotron-Labs-Sigma, a Continuous Diffusion Language Model with 14 checkpoints at 3B/8B"
-  },
   "news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120": {
    "ts": 1795190441,
    "status": "posted",
@@ -4373,6 +4355,12 @@
    "status": "posted",
    "label": "CANOS Tools Ease Grid Congestion",
    "title": "Easing power grid congestion"
+  },
+  "www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": {
+   "ts": 1797004839,
+   "status": "posted",
+   "label": "Light Phone III Expands Features",
+   "title": "The minimalist phones are starting to figure it out"
   }
  }
 }
