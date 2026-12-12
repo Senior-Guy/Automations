@@ -4343,6 +4343,24 @@
    "status": "posted",
    "label": "AI-Generated Videos Miss the Mark",
    "title": "AI fan films have none of their low-budget predecessors’ human charm"
+  },
+  "the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
+   "ts": 1797080433,
+   "status": "posted",
+   "label": "AI Training Data Suppliers Shared",
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
+  },
+  "the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": {
+   "ts": 1797080443,
+   "status": "posted",
+   "label": "Andon Labs AI Startup Test",
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit"
+  },
+  "the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": {
+   "ts": 1797080450,
+   "status": "posted",
+   "label": "Allen Institute Unveils Molmo 3",
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
   }
  }
 }
