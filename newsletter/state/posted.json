@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages": {
-   "ts": 1795284045,
-   "status": "posted",
-   "label": "Top AI Messaging Agents",
-   "title": "Here are the top AI agents that can live in your text messages"
-  },
   "www.theverge.com/tech/1039554/un-regulations-killer-robots": {
    "ts": 1795294838,
    "status": "posted",
@@ -4331,6 +4325,18 @@
    "status": "posted",
    "label": "OpenAI Reports Query Energy Use",
    "title": "OpenAI’s new water and power numbers are missing the big picture"
+  },
+  "the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": {
+   "ts": 1797102029,
+   "status": "posted",
+   "label": "OpenAI Introduces Codex Persistent Mode",
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+  },
+  "techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": {
+   "ts": 1797102035,
+   "status": "posted",
+   "label": "Ex-OpenAI Staff Advocate AI Limits",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
   }
  }
 }
