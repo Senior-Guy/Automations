@@ -1,23 +1,5 @@
 {
  "items": {
-  "research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": {
-   "ts": 1795219240,
-   "status": "posted",
-   "label": "Google Research on Generative AI",
-   "title": "How Google Duplex evolved to also call businesses for you in Gemini"
-  },
-  "aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm": {
-   "ts": 1795219246,
-   "status": "posted",
-   "label": "SageMaker HyperPod Slurm Extensions",
-   "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm"
-  },
-  "www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi": {
-   "ts": 1795219253,
-   "status": "posted",
-   "label": "Game Criticizes Police, Departments Recruit",
-   "title": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop"
-  },
   "aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": {
    "ts": 1795222836,
    "status": "posted",
@@ -4349,6 +4331,18 @@
    "status": "posted",
    "label": "Google SynthID Detects C2PA Credentials",
    "title": "Google’s SynthID Detector is checking for C2PA metadata now"
+  },
+  "www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
+   "ts": 1797037224,
+   "status": "posted",
+   "label": "Thinking Machines Releases Inkling 2 Mini Base",
+   "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model"
+  },
+  "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
+   "ts": 1797037231,
+   "status": "posted",
+   "label": "Hyprlabs Commits to Fee‑Free Delivery",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
   }
  }
 }
