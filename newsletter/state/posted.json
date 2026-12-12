@@ -1,23 +1,5 @@
 {
  "items": {
-  "aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": {
-   "ts": 1795222836,
-   "status": "posted",
-   "label": "Distributed KV Caching for LLMs",
-   "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
-  },
-  "aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together": {
-   "ts": 1795224203,
-   "status": "posted",
-   "label": "AWS Quick Enhances Team Workflows",
-   "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together"
-  },
-  "the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model": {
-   "ts": 1795253844,
-   "status": "posted",
-   "label": "Bytedance Launches Axion 1.0",
-   "title": "Bytedance argues most AI training phases are unnecessary and backs it up with a competitive open model"
-  },
   "www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer": {
    "ts": 1795266036,
    "status": "posted",
@@ -4343,6 +4325,12 @@
    "status": "posted",
    "label": "Hyprlabs Commits to Fee‑Free Delivery",
    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+  },
+  "www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": {
+   "ts": 1797073086,
+   "status": "posted",
+   "label": "Local AI Scam Detection Feature",
+   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
   }
  }
 }
