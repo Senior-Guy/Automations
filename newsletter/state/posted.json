@@ -1,17 +1,5 @@
 {
  "items": {
-  "arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar": {
-   "ts": 1795215640,
-   "status": "posted",
-   "label": "Google Search Homepage Redesign",
-   "title": "Google rolls out new search homepage with AI chat history and no search button"
-  },
-  "aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters": {
-   "ts": 1795215647,
-   "status": "posted",
-   "label": "SageMaker Global Inference Gateway",
-   "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters"
-  },
   "research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": {
    "ts": 1795219240,
    "status": "posted",
@@ -4355,6 +4343,12 @@
    "status": "posted",
    "label": "Retailer-Owned AI Assistants Advantage",
    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+   "ts": 1797033639,
+   "status": "posted",
+   "label": "Google SynthID Detects C2PA Credentials",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now"
   }
  }
 }
