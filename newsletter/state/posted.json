@@ -1,47 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/brace-yourself-for-years-of-outage-chaos": {
-   "ts": 1795269636,
-   "status": "posted",
-   "label": "AI Accelerates Patch Race",
-   "title": "The Outages Are Just Getting Started"
-  },
-  "the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions": {
-   "ts": 1795273251,
-   "status": "posted",
-   "label": "OpenAI Releases Prompt Templates",
-   "title": "OpenAI shares new prompting tips for GPT-6.2 Astra and Sol to fix brief answers and unnecessary questions"
-  },
-  "www.theverge.com/games/1038099/chess-classic-games-expansion-ai": {
-   "ts": 1795273257,
-   "status": "posted",
-   "label": "Chess.com Launches Classic Games",
-   "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku"
-  },
-  "www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure": {
-   "ts": 1795276837,
-   "status": "posted",
-   "label": "Anthropic IPO Highlights Safety Tension",
-   "title": "Can Anthropic afford to put safety first?"
-  },
-  "techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood": {
-   "ts": 1795280437,
-   "status": "posted",
-   "label": "Actor Licenses Face to Startup",
-   "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?"
-  },
-  "the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end": {
-   "ts": 1795281717,
-   "status": "posted",
-   "label": "Nvidia Researchers Question Large Context Windows",
-   "title": "Nvidia researchers argue huge AI context windows are a dead end"
-  },
-  "the-decoder.com/silicon-valleys-growing-obsession-with-ai-doomsday-is-turning-parts-of-the-tech-industry-toward-cult-like-devotion": {
-   "ts": 1795281724,
-   "status": "posted",
-   "label": "Maple Monastery AI God",
-   "title": "Silicon Valley's growing obsession with AI doomsday is turning parts of the tech industry toward cult-like devotion"
-  },
   "techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages": {
    "ts": 1795284045,
    "status": "posted",
@@ -4355,6 +4313,24 @@
    "status": "posted",
    "label": "Jen Easterly Discusses Cyber Crisis",
    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
+  },
+  "the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": {
+   "ts": 1797098429,
+   "status": "posted",
+   "label": "UK AI Institute Issues Guidelines",
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models"
+  },
+  "techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": {
+   "ts": 1797098437,
+   "status": "posted",
+   "label": "OpenAI Misses November Revenue Targets",
+   "title": "OpenAI reportedly sees major revenue slowdown"
+  },
+  "www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
+   "ts": 1797098446,
+   "status": "posted",
+   "label": "OpenAI Reports Query Energy Use",
+   "title": "OpenAI’s new water and power numbers are missing the big picture"
   }
  }
 }
