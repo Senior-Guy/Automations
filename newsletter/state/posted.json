@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer": {
-   "ts": 1795266036,
-   "status": "posted",
-   "label": "Thinking Machines Releases Inkling 2 Mini",
-   "title": "Meet Thinking Machines Inkling 2 Mini: 26B Looped MoE Runs on a 32GB Mac"
-  },
-  "www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode": {
-   "ts": 1795266042,
-   "status": "posted",
-   "label": "OpenAI Launches GPT-Live-1.1",
-   "title": "OpenAI Ships GPT-Live-1.1 for Voice Agents, Cuts Idle Cost to $0.02/Min"
-  },
   "www.wired.com/story/brace-yourself-for-years-of-outage-chaos": {
    "ts": 1795269636,
    "status": "posted",
@@ -4361,6 +4349,12 @@
    "status": "posted",
    "label": "Allen Institute Unveils Molmo 3",
    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
+  },
+  "www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security": {
+   "ts": 1797084052,
+   "status": "posted",
+   "label": "Jen Easterly Discusses Cyber Crisis",
+   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
   }
  }
 }
