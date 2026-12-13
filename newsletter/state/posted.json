@@ -4349,6 +4349,18 @@
    "status": "posted",
    "label": "Nvidia Introduces Nanolize Tool",
    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
+  },
+  "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet": {
+   "ts": 1797181237,
+   "status": "posted",
+   "label": "Viking Imagery in Far‑Right Videos",
+   "title": "There’s more to the AI viking slop that’s circulating the internet"
+  },
+  "www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model": {
+   "ts": 1797181246,
+   "status": "posted",
+   "label": "Aleph Alpha Unveils Bienenelfe-Mini",
+   "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params"
   }
  }
 }
