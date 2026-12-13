@@ -4331,6 +4331,18 @@
    "status": "posted",
    "label": "OpenAI Launches GPT-6.3 Astra",
    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price"
+  },
+  "the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams": {
+   "ts": 1797159635,
+   "status": "posted",
+   "label": "Stanford Applies Management to AI Agents",
+   "title": "How decades of human management research could guide the design of AI agent teams"
+  },
+  "www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions": {
+   "ts": 1797159640,
+   "status": "posted",
+   "label": "DeepMind Releases AlphaFold Kinome",
+   "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species"
   }
  }
 }
