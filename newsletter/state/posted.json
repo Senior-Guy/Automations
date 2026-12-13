@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/22/best-personal-ai-agents-2026": {
-   "ts": 1795345236,
-   "status": "posted",
-   "label": "Personal AI Agents Compared",
-   "title": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost"
-  },
-  "www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval": {
-   "ts": 1795345243,
-   "status": "posted",
-   "label": "Google Gemini Tool Retrieval",
-   "title": "Google AI Previews Tool Retrieval in the Gemini API for Large Tool Libraries"
-  },
-  "the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude": {
-   "ts": 1795345525,
-   "status": "posted",
-   "label": "GPT-6.2 vs Claude Transparency",
-   "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude"
-  },
-  "www.wired.com/story/banks-are-cracking-down-on-ai-agents": {
-   "ts": 1795345533,
-   "status": "posted",
-   "label": "US Banks Ban Third-Party Bots",
-   "title": "Banks Have Had It Up to Here With Your AI Agent"
-  },
   "www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera": {
    "ts": 1795356036,
    "status": "posted",
@@ -4343,6 +4319,24 @@
    "status": "posted",
    "label": "DeepMind Releases AlphaFold Kinome",
    "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species"
+  },
+  "the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai": {
+   "ts": 1797163243,
+   "status": "posted",
+   "label": "OpenAI Publishes Extended Riemann Proof",
+   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
+  },
+  "www.marktechpost.com/2026/12/13/how-llms-are-trained": {
+   "ts": 1797163252,
+   "status": "posted",
+   "label": "Meta Llama 3 Training Overview",
+   "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models"
+  },
+  "www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here": {
+   "ts": 1797163259,
+   "status": "posted",
+   "label": "Google Launches Advanced Image Model",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here"
   }
  }
 }
