@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera": {
-   "ts": 1795356036,
-   "status": "posted",
-   "label": "AI-Driven Hardware Hacking",
-   "title": "The vibe-coding revolution is coming to all the gadgets"
-  },
   "www.theverge.com/games/1039770/binding-of-isaac-ai-music": {
    "ts": 1795370439,
    "status": "posted",
@@ -4343,6 +4337,12 @@
    "status": "posted",
    "label": "AI Progress Accelerates on Complex Tasks",
    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect"
+  },
+  "the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes": {
+   "ts": 1797174028,
+   "status": "posted",
+   "label": "GPT-6.3 Astra Scans Microfilm",
+   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes"
   }
  }
 }
