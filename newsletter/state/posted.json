@@ -1,35 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1039554/un-regulations-killer-robots": {
-   "ts": 1795294838,
-   "status": "posted",
-   "label": "UN Talks on Killer Robots",
-   "title": "The UN fails to agree on rules regulating ‘killer robots’"
-  },
-  "techcrunch.com/2026/11/21/a-tale-of-two-nvidias": {
-   "ts": 1795298438,
-   "status": "posted",
-   "label": "Nvidia Earnings vs Executive Calls",
-   "title": "A tale of two Nvidias"
-  },
-  "techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance": {
-   "ts": 1795298445,
-   "status": "posted",
-   "label": "Signal Blocks Screenshot Function",
-   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance"
-  },
-  "aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick": {
-   "ts": 1795312840,
-   "status": "posted",
-   "label": "AWS Quick Adds Meta Ads Connector",
-   "title": "Meta ads is now available in AWS Quick"
-  },
-  "www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels": {
-   "ts": 1795312846,
-   "status": "posted",
-   "label": "TensorLean Verifies GPU Kernels",
-   "title": "A Team of Researchers from Columbia and CertiK Introduce TensorLean for Formal Verification of GPU Kernels"
-  },
   "www.marktechpost.com/2026/11/22/best-personal-ai-agents-2026": {
    "ts": 1795345236,
    "status": "posted",
@@ -4349,6 +4319,12 @@
    "status": "posted",
    "label": "Mercor News Unrelated to China Accusations",
    "title": "Google may have paused its work with data labeling startup Mercor"
+  },
+  "www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai": {
+   "ts": 1797129886,
+   "status": "posted",
+   "label": "Cloudflare Launches Clef 2",
+   "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI"
   }
  }
 }
