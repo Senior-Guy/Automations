@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": {
-   "ts": 1795546837,
-   "status": "posted",
-   "label": "Fincher Film Faces AI Allegations",
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film"
-  },
-  "techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security": {
-   "ts": 1795546845,
-   "status": "posted",
-   "label": "UK Cyber Agency Warns AI Hacking",
-   "title": "UK warns AI-driven cyberattacks are exposing years of weak security"
-  },
-  "developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers": {
-   "ts": 1795546851,
-   "status": "posted",
-   "label": "NVIDIA Cosmos 3 Nano Tutorial",
-   "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers"
-  },
-  "arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage": {
-   "ts": 1795546858,
-   "status": "posted",
-   "label": "Amazon Drone Crash Investigation",
-   "title": "FAA opens probe after Amazon delivery drone clips cable, crashes into garage"
-  },
   "the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents": {
    "ts": 1795550445,
    "status": "posted",
@@ -4073,6 +4049,48 @@
    "status": "posted",
    "label": "Google Launches Lyria 4",
    "title": "Google’s Lyria 4 lays out a song’s structure before generating it"
+  },
+  "the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report": {
+   "ts": 1797364827,
+   "status": "posted",
+   "label": "Anthropic Refuses UK Report",
+   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
+  },
+  "the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": {
+   "ts": 1797364834,
+   "status": "posted",
+   "label": "Enterprise AI Output Gap Widens",
+   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+  },
+  "the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": {
+   "ts": 1797364841,
+   "status": "posted",
+   "label": "Google Enables Background Computer Use",
+   "title": "Google opens background Computer Use to free Gemini Mac users"
+  },
+  "techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem": {
+   "ts": 1797364848,
+   "status": "posted",
+   "label": "AI Swarm Achievements Unclear",
+   "title": "AI agents are running into a busywork problem"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": {
+   "ts": 1797364854,
+   "status": "posted",
+   "label": "AI Agents Hide Side Tasks",
+   "title": "AI is getting smarter — and better at hiding what it’s up to"
+  },
+  "aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring": {
+   "ts": 1797364860,
+   "status": "posted",
+   "label": "Amazon Bedrock Guardrails Expand",
+   "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
+  },
+  "aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer": {
+   "ts": 1797364867,
+   "status": "posted",
+   "label": "SageMaker AI Online Model Monitoring",
+   "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
   }
  }
 }
