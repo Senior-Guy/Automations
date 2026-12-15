@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents": {
-   "ts": 1795550445,
-   "status": "posted",
-   "label": "Anthropic Hits 700M MCP Downloads",
-   "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents"
-  },
-  "news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124": {
-   "ts": 1795550452,
-   "status": "posted",
-   "label": "MIT Unveils TangiMap System",
-   "title": "Agentic system personalizes physical controls to help users “DJ their art”"
-  },
   "the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows": {
    "ts": 1795554028,
    "status": "posted",
@@ -4091,6 +4079,30 @@
    "status": "posted",
    "label": "SageMaker AI Online Model Monitoring",
    "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock": {
+   "ts": 1797368434,
+   "status": "posted",
+   "label": "Paddock PRO Derby AI Prep",
+   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
+  },
+  "research.google/blog/asking-bold-questions-accelerating-breakthroughs": {
+   "ts": 1797368441,
+   "status": "posted",
+   "label": "Google Research Algorithms Theory Update",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs"
+  },
+  "techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents": {
+   "ts": 1797368448,
+   "status": "posted",
+   "label": "AI Agent Configuration Virus",
+   "title": "A new kind of cyberattack is targeting coding agents"
+  },
+  "techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster": {
+   "ts": 1797368453,
+   "status": "posted",
+   "label": "Tuesday Labs Robot Bet",
+   "title": "Will a cuter robot get physical AI into homes faster?"
   }
  }
 }
