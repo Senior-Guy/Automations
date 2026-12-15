@@ -4025,6 +4025,48 @@
    "status": "posted",
    "label": "OpenAI Launches Skydive Interface",
    "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac"
+  },
+  "the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os": {
+   "ts": 1797339633,
+   "status": "posted",
+   "label": "Claude Adds Custom Widgets",
+   "title": "Claude's new widgets hint at a future where you prompt your own phone OS"
+  },
+  "the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china": {
+   "ts": 1797339641,
+   "status": "posted",
+   "label": "Nvidia Stops China Chip Shipments",
+   "title": "Nvidia halts shipments of four US-compliant AI chips to China"
+  },
+  "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
+   "ts": 1797339647,
+   "status": "posted",
+   "label": "CMA Orders Meta to Open WhatsApp",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": {
+   "ts": 1797339654,
+   "status": "posted",
+   "label": "AI Projects Hit Hollywood 2026",
+   "title": "In 2026, AI entertainment was still too sloppy for its own good"
+  },
+  "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": {
+   "ts": 1797339661,
+   "status": "posted",
+   "label": "Claude Adds Custom Widgets",
+   "title": "Claude now lets you create widgets on iOS and Android"
+  },
+  "www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control": {
+   "ts": 1797339667,
+   "status": "posted",
+   "label": "Genmo Unveils Mochi 2",
+   "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control"
+  },
+  "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how": {
+   "ts": 1797339674,
+   "status": "posted",
+   "label": "Neuralwatt Boosts Data Center Inference",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
   }
  }
 }
