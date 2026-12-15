@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving": {
-   "ts": 1795518040,
-   "status": "posted",
-   "label": "Generational Tension Over AI",
-   "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving"
-  },
-  "www.wired.com/story/ai-solved-maths-most-famous-problem": {
-   "ts": 1795518048,
-   "status": "posted",
-   "label": "Anthropic's 17‑Million‑Line Riemann Solution",
-   "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It"
-  },
-  "the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own": {
-   "ts": 1795521628,
-   "status": "posted",
-   "label": "Anthropic Launches Claude Ship",
-   "title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests on their own"
-  },
   "the-decoder.com/german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and-ai-science": {
    "ts": 1795525237,
    "status": "posted",
@@ -4013,6 +3995,36 @@
    "status": "posted",
    "label": "Google Nano Banana 3 Photo Edit",
    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down"
+  },
+  "the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras": {
+   "ts": 1797336053,
+   "status": "posted",
+   "label": "AI Turns Worker Footage Into Training",
+   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras"
+  },
+  "the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks": {
+   "ts": 1797336060,
+   "status": "posted",
+   "label": "Strong AI Beats Routers",
+   "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks"
+  },
+  "the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams": {
+   "ts": 1797336067,
+   "status": "posted",
+   "label": "AI Agent Earns College Diploma",
+   "title": "This developer got a real college diploma while an AI agent handled his coursework and exams"
+  },
+  "www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": {
+   "ts": 1797336074,
+   "status": "posted",
+   "label": "Fujifilm Warns Against Custom Firmware",
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral"
+  },
+  "www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac": {
+   "ts": 1797336081,
+   "status": "posted",
+   "label": "OpenAI Launches Skydive Interface",
+   "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac"
   }
  }
 }
