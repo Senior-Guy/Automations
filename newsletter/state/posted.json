@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents": {
-   "ts": 1795482038,
-   "status": "posted",
-   "label": "Anthropic Launches Claude Ship",
-   "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes"
-  },
-  "aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls": {
-   "ts": 1795499713,
-   "status": "posted",
-   "label": "AWS Bedrock Trusted Access API",
-   "title": "Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls"
-  },
   "www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving": {
    "ts": 1795518040,
    "status": "posted",
@@ -4013,6 +4001,12 @@
    "status": "posted",
    "label": "Kimi vs DeepSeek Model Comparison",
    "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)"
+  },
+  "www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move": {
+   "ts": 1797325241,
+   "status": "posted",
+   "label": "Robotics Need Simulation Over Imitation",
+   "title": "AI taught robots to think. Now they need to learn to move."
   }
  }
 }
