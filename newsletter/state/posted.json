@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and-ai-science": {
-   "ts": 1795525237,
-   "status": "posted",
-   "label": "TU Darmstadt Calls Redefinition",
-   "title": "German researchers call for computer science to reinvent itself as \"Computer and AI Science\""
-  },
-  "arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input": {
-   "ts": 1795525244,
-   "status": "posted",
-   "label": "Amazon AI Agents Exploit Zero-Day",
-   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input"
-  },
   "the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout": {
    "ts": 1795532436,
    "status": "posted",
@@ -4067,6 +4055,12 @@
    "status": "posted",
    "label": "Neuralwatt Boosts Data Center Inference",
    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
+  },
+  "the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus": {
+   "ts": 1797343249,
+   "status": "posted",
+   "label": "Claude Enterprise Adds Model Router",
+   "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus"
   }
  }
 }
