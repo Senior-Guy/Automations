@@ -1,29 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life": {
-   "ts": 1795557644,
-   "status": "posted",
-   "label": "AI Assistants Benchmark Reveals Gaps",
-   "title": "Even the best AI agents struggle with everyday life"
-  },
-  "techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself": {
-   "ts": 1795557651,
-   "status": "posted",
-   "label": "Startup Deploys Encrypted AI",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself"
-  },
-  "techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy": {
-   "ts": 1795557657,
-   "status": "posted",
-   "label": "Nvidia Founder Apologizes, Grateful",
-   "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy"
-  },
-  "techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse": {
-   "ts": 1795557664,
-   "status": "posted",
-   "label": "Walmart Offers Black Friday Shopping via Muse",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse"
-  },
   "techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy": {
    "ts": 1795561235,
    "status": "posted",
@@ -4103,6 +4079,12 @@
    "status": "posted",
    "label": "NYT Signs AI Licensing Deal with Google",
    "title": "The New York Times reaches AI licensing deal with Google"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+   "ts": 1797375637,
+   "status": "posted",
+   "label": "Google Gemini Desktop Automation",
+   "title": "Gemini’s computer use is now free on Mac"
   }
  }
 }
