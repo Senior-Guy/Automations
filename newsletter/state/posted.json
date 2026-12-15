@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress": {
-   "ts": 1795543238,
-   "status": "posted",
-   "label": "OpenAI Co‑Creator Urges Dropouts",
-   "title": "OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a \"very steep rate of progress\""
-  },
-  "arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9": {
-   "ts": 1795543245,
-   "status": "posted",
-   "label": "Tidal Bans Fully AI Music",
-   "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted"
-  },
-  "www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return": {
-   "ts": 1795543252,
-   "status": "posted",
-   "label": "Nvidia CEO Reinstated, Admits Misconduct",
-   "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return"
-  },
-  "the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease": {
-   "ts": 1795546825,
-   "status": "posted",
-   "label": "Novartis CEO Tempering AI Hype",
-   "title": "Novartis CEO says AI will shave four years off drug development, not cure all disease"
-  },
-  "techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups": {
-   "ts": 1795546831,
-   "status": "posted",
-   "label": "Anthropic IPO Slump Impacts Valuations",
-   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups"
-  },
   "www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": {
    "ts": 1795546837,
    "status": "posted",
@@ -4037,6 +4007,72 @@
    "status": "posted",
    "label": "Wikimedia Faces Tripled Hardware Costs",
    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping"
+  },
+  "openai.com/index/dynamic-weird-machine-programming": {
+   "ts": 1797361254,
+   "status": "posted",
+   "label": "OpenAI Probes NGINX Vulnerability",
+   "title": "Dynamic Weird Machine Programming"
+  },
+  "openai.com/index/the-judgement-bubble": {
+   "ts": 1797361260,
+   "status": "posted",
+   "label": "AI Advice Cost Debate",
+   "title": "The judgement bubble"
+  },
+  "the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": {
+   "ts": 1797361275,
+   "status": "posted",
+   "label": "Deepseek V4.1 Leads Hacking Benchmark",
+   "title": "Deepseek's newest model beat rivals on hacking performance and price"
+  },
+  "huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+   "ts": 1797361281,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+  },
+  "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+   "ts": 1797361294,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Lyria 4: Evolving music generation into co-production"
+  },
+  "arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices": {
+   "ts": 1797361301,
+   "status": "posted",
+   "label": "Wikimedia Faces Tripled Hardware Costs",
+   "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices"
+  },
+  "arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control": {
+   "ts": 1797361319,
+   "status": "posted",
+   "label": "Google Launches Lyria 4",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\""
+  },
+  "blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+   "ts": 1797361331,
+   "status": "posted",
+   "label": "Google AI Flow Launch Video",
+   "title": "A more helpful creative agent in Google Flow"
+  },
+  "developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry": {
+   "ts": 1797361343,
+   "status": "posted",
+   "label": "NVIDIA Updates for Game Developers",
+   "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry"
+  },
+  "www.theverge.com/games/1056824/meta-muse-windows-app": {
+   "ts": 1797361359,
+   "status": "posted",
+   "label": "Meta Launches Windows Muse App",
+   "title": "Muse AI now has a Windows app"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": {
+   "ts": 1797361366,
+   "status": "posted",
+   "label": "Google Launches Lyria 4",
+   "title": "Google’s Lyria 4 lays out a song’s structure before generating it"
   }
  }
 }
