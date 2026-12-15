@@ -4061,6 +4061,18 @@
    "status": "posted",
    "label": "Claude Enterprise Adds Model Router",
    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus"
+  },
+  "blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
+   "ts": 1797346836,
+   "status": "posted",
+   "label": "Google Releases AI Economy Atlas",
+   "title": "3 things we learned from 60 million AI interactions"
+  },
+  "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
+   "ts": 1797346843,
+   "status": "posted",
+   "label": "YC-Backed Startup Hits Milestones",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools"
   }
  }
 }
