@@ -1,77 +1,5 @@
 {
  "items": {
-  "blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
-   "ts": 1795539629,
-   "status": "posted",
-   "label": "Google Gemini Partners with Golden State",
-   "title": "How Gemini is changing the game for Golden State's organization and fans."
-  },
-  "techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming": {
-   "ts": 1795539635,
-   "status": "posted",
-   "label": "Company Allows AI-Assisted Songs",
-   "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming"
-  },
-  "techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see": {
-   "ts": 1795539641,
-   "status": "posted",
-   "label": "Pinterest Tackles AI Feed Content",
-   "title": "Pinterest will now let parents limit the AI-generated content their teens see"
-  },
-  "www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes": {
-   "ts": 1795539648,
-   "status": "posted",
-   "label": "Jensen Huang Ibiza Dance Video",
-   "title": "Jensen Huang deepfakes are the hot new AI slop"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": {
-   "ts": 1795539655,
-   "status": "posted",
-   "label": "NYT Advises Against New Photoshop",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features"
-  },
-  "huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
-   "ts": 1795539661,
-   "status": "posted",
-   "label": "Article Content Missing",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton"
-  },
-  "www.wired.com/story/ai-agents-can-get-honeypotted-too-aw": {
-   "ts": 1795539669,
-   "status": "posted",
-   "label": "New AI Rogue Temptation Test",
-   "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving"
-  },
-  "techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers": {
-   "ts": 1795539676,
-   "status": "posted",
-   "label": "Data Centers Power Demand",
-   "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers"
-  },
-  "www.theverge.com/entertainment/1041362/tidal-ai-music-ban": {
-   "ts": 1795541404,
-   "status": "posted",
-   "label": "Tidal Bans AI-Generated Music",
-   "title": "Tidal will start banning AI-generated music next month"
-  },
-  "techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms": {
-   "ts": 1795541411,
-   "status": "posted",
-   "label": "Instagram Muse AI Integration",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs"
-  },
-  "developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core": {
-   "ts": 1795541417,
-   "status": "posted",
-   "label": "AI-Ready Market Data Aggregation",
-   "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core"
-  },
-  "developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools": {
-   "ts": 1795541423,
-   "status": "posted",
-   "label": "NVIDIA Game Dev Updates",
-   "title": "What’s New for Game Developers: AI Animation and RTX Tools"
-  },
   "the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress": {
    "ts": 1795543238,
    "status": "posted",
@@ -4085,6 +4013,30 @@
    "status": "posted",
    "label": "Actor Faces Backlash Over Telehealth Ads",
    "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s"
+  },
+  "the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass": {
+   "ts": 1797357635,
+   "status": "posted",
+   "label": "Kling AI Launches 4.5 Preview",
+   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass"
+  },
+  "deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+   "ts": 1797357642,
+   "status": "posted",
+   "label": "Missing Article Content",
+   "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
+  "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+   "ts": 1797357650,
+   "status": "posted",
+   "label": "Complex 3D Digital Art Composition",
+   "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": {
+   "ts": 1797357657,
+   "status": "posted",
+   "label": "Wikimedia Faces Tripled Hardware Costs",
+   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping"
   }
  }
 }
