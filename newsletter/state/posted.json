@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization": {
-   "ts": 1795536032,
-   "status": "posted",
-   "label": "AI Strains Enterprise Networks",
-   "title": "Raising the stakes for enterprise networks with AI modernization"
-  },
-  "techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race": {
-   "ts": 1795536045,
-   "status": "posted",
-   "label": "Amazon Acquires Decart for $7.5B",
-   "title": "Amazon’s Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race"
-  },
-  "arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back": {
-   "ts": 1795536052,
-   "status": "posted",
-   "label": "Jensen Huang Reinstated as Nvidia CEO",
-   "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back"
-  },
   "blog.google/products-and-platforms/products/gemini/gemini-golden-state": {
    "ts": 1795539629,
    "status": "posted",
@@ -4073,6 +4055,36 @@
    "status": "posted",
    "label": "Missing Article Content",
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+  },
+  "aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick": {
+   "ts": 1797354029,
+   "status": "posted",
+   "label": "From Q&A to Actionable Chat Agents",
+   "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick"
+  },
+  "aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production": {
+   "ts": 1797354040,
+   "status": "posted",
+   "label": "Harness Engineering for Production AI Agents",
+   "title": "Harness engineering in practice: moving Deep Insight from development to production"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore": {
+   "ts": 1797354046,
+   "status": "posted",
+   "label": "Amazon Deploys Multi-Agent Bank Workflow",
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore"
+  },
+  "developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents": {
+   "ts": 1797354053,
+   "status": "posted",
+   "label": "AI Agent Decision Complexity",
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents"
+  },
+  "www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo": {
+   "ts": 1797354060,
+   "status": "posted",
+   "label": "Actor Faces Backlash Over Telehealth Ads",
+   "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s"
   }
  }
 }
