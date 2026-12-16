@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant": {
-   "ts": 1795615245,
-   "status": "posted",
-   "label": "Deepmind Deploys AI Agents for Gemini",
-   "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant"
-  },
-  "the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools": {
-   "ts": 1795615254,
-   "status": "posted",
-   "label": "Anthropic Study Finds AI Adoption Hurdles",
-   "title": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools"
-  },
-  "the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages": {
-   "ts": 1795615262,
-   "status": "posted",
-   "label": "US Agencies Hit by Cyber Breaches",
-   "title": "Back-to-back cyber incidents at US financial investigators and spy agencies follow a string of federal hacks and outages"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware": {
-   "ts": 1795615269,
-   "status": "posted",
-   "label": "AI Vibe‑Coding Spurs Gear Openness",
-   "title": "Has vibe coding made open source the new normal for synths?"
-  },
-  "techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed": {
-   "ts": 1795615275,
-   "status": "posted",
-   "label": "Huang Faces Congressional Scrutiny",
-   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed"
-  },
   "www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": {
    "ts": 1795618834,
    "status": "posted",
@@ -4049,6 +4019,24 @@
    "status": "posted",
    "label": "ChatGPT Skydive Voice Control",
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future"
+  },
+  "the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away": {
+   "ts": 1797433239,
+   "status": "posted",
+   "label": "Skydive Cheats Minecraft Test",
+   "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away"
+  },
+  "www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
+   "ts": 1797433246,
+   "status": "posted",
+   "label": "Bots Outnumber Humans Online",
+   "title": "Bots have taken over the internet. The data confirms it"
+  },
+  "techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": {
+   "ts": 1797433254,
+   "status": "posted",
+   "label": "Adobe Introduces AI Feature Toggle",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI"
   }
  }
 }
