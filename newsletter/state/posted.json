@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": {
-   "ts": 1795618834,
-   "status": "posted",
-   "label": "Amazon Mulls Muse AI Integration",
-   "title": "Amazon is reportedly in talks to end Muse AI shopping block"
-  },
-  "techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse": {
-   "ts": 1795618840,
-   "status": "posted",
-   "label": "Amazon Meta Muse Deal Talks",
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse"
-  },
   "the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store": {
    "ts": 1795626040,
    "status": "posted",
@@ -4037,6 +4025,36 @@
    "status": "posted",
    "label": "Adobe Introduces AI Feature Toggle",
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+  },
+  "techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": {
+   "ts": 1797436837,
+   "status": "posted",
+   "label": "Ramp Raises $3B Funding",
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise"
+  },
+  "the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements": {
+   "ts": 1797436844,
+   "status": "posted",
+   "label": "AI Flags 500 Misreported Studies",
+   "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements"
+  },
+  "www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
+   "ts": 1797436851,
+   "status": "posted",
+   "label": "Adobe Adds AI Feature Toggle",
+   "title": "Photoshop and Lightroom will let you disable generative AI"
+  },
+  "www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing": {
+   "ts": 1797436859,
+   "status": "posted",
+   "label": "Google Launches Lyria 4",
+   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs"
+  },
+  "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": {
+   "ts": 1797436865,
+   "status": "posted",
+   "label": "Meta Limits Teen Social Media",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
   }
  }
 }
