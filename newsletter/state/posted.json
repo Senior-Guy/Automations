@@ -1,11 +1,5 @@
 {
  "items": {
-  "arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next": {
-   "ts": 1795610197,
-   "status": "posted",
-   "label": "Physicist Tests AI on Unpublished Problem",
-   "title": "AI may soon change what it means to be a theoretical physicist"
-  },
   "the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant": {
    "ts": 1795615245,
    "status": "posted",
@@ -4025,6 +4019,12 @@
    "status": "posted",
    "label": "First Self-Service Grocery Store",
    "title": "AI shopping is glitchy, messy, and maybe great for business"
+  },
+  "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence": {
+   "ts": 1797426033,
+   "status": "posted",
+   "label": "Judge Reviews AI Legal Docs",
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
   }
  }
 }
