@@ -4055,6 +4055,42 @@
    "status": "posted",
    "label": "Meta Limits Teen Social Media",
    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+  },
+  "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
+   "ts": 1797440436,
+   "status": "posted",
+   "label": "OpenAI Warns AI Dependency Risks",
+   "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding"
+  },
+  "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": {
+   "ts": 1797440443,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
+  },
+  "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+   "ts": 1797440451,
+   "status": "posted",
+   "label": "Gemini Titanium Logo Reveal",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
+   "ts": 1797440458,
+   "status": "posted",
+   "label": "OpenAI Targets AI Agent Streamlining",
+   "title": "OpenAI thinks AI agents need to get simpler"
+  },
+  "aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": {
+   "ts": 1797440465,
+   "status": "posted",
+   "label": "Trust in Depth for AI Agents",
+   "title": "Trust in Depth at work: Let agents do more, on your terms"
+  },
+  "developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson": {
+   "ts": 1797440472,
+   "status": "posted",
+   "label": "NVIDIA Jetson Enables AI Vision",
+   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson"
   }
  }
 }
