@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent": {
-   "ts": 1795644030,
-   "status": "posted",
-   "label": "Google's Rejected My Channel Patent",
-   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future"
-  },
   "techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks": {
    "ts": 1795647649,
    "status": "posted",
@@ -4115,6 +4109,12 @@
    "status": "posted",
    "label": "Earth AI",
    "title": "Building planetary resilience against disease outbreaks"
+  },
+  "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": {
+   "ts": 1797462062,
+   "status": "posted",
+   "label": "Google Deploys Frontier Cyber Model",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model"
   }
  }
 }
