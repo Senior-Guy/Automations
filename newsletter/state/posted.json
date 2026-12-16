@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": {
-   "ts": 1795629654,
-   "status": "posted",
-   "label": "FCC Approves SpaceX AI Satellite Constellation",
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
-  },
   "the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data": {
    "ts": 1795633231,
    "status": "posted",
@@ -4091,6 +4085,24 @@
    "status": "posted",
    "label": "NVIDIA Publishes Signed Plugins",
    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills"
+  },
+  "arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war": {
+   "ts": 1797447629,
+   "status": "posted",
+   "label": "AI-Driven Russian Recruiters Disrupted",
+   "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war"
+  },
+  "www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
+   "ts": 1797447636,
+   "status": "posted",
+   "label": "Google Reverses School AI Search Policy",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": {
+   "ts": 1797447643,
+   "status": "posted",
+   "label": "Meta Launches Muse Glasses Beta",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now"
   }
  }
 }
