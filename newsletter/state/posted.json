@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb": {
-   "ts": 1795608036,
-   "status": "posted",
-   "label": "PrismML Launches Ternary Bonsai 2.5",
-   "title": "PrismML shrinks a 54 GB language model to 5.9 GB by reducing every weight to just three possible values"
-  },
-  "www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid": {
-   "ts": 1795608044,
-   "status": "posted",
-   "label": "Crowdsourced Data Boosts Physics Problem",
-   "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long"
-  },
   "arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next": {
    "ts": 1795610197,
    "status": "posted",
@@ -4031,6 +4019,12 @@
    "status": "posted",
    "label": "Meta Misses 2026 Compute Target",
    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start"
+  },
+  "www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": {
+   "ts": 1797423296,
+   "status": "posted",
+   "label": "First Self-Service Grocery Store",
+   "title": "AI shopping is glitchy, messy, and maybe great for business"
   }
  }
 }
