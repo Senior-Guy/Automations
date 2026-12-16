@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework": {
-   "ts": 1795586430,
-   "status": "posted",
-   "label": "Laminar RL Post-Training Framework",
-   "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework"
-  },
   "the-decoder.com/mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-more-reliable": {
    "ts": 1795604435,
    "status": "posted",
@@ -4025,6 +4019,12 @@
    "status": "posted",
    "label": "Meta Muse iOS‑Only India Launch",
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+  },
+  "the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs": {
+   "ts": 1797415244,
+   "status": "posted",
+   "label": "Google DeepMind Launches Lyria 4",
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs"
   }
  }
 }
