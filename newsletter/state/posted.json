@@ -1,41 +1,5 @@
 {
  "items": {
-  "the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store": {
-   "ts": 1795626040,
-   "status": "posted",
-   "label": "Amazon, Meta Negotiate Muse Return",
-   "title": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store."
-  },
-  "techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
-   "ts": 1795626046,
-   "status": "posted",
-   "label": "Nvidia Delays AI Data Center Backstop",
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it"
-  },
-  "www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal": {
-   "ts": 1795626053,
-   "status": "posted",
-   "label": "Nothing Announces Ear Note Earbuds",
-   "title": "Nothing offers a full look at its AI earbuds and charging case"
-  },
-  "arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop": {
-   "ts": 1795626059,
-   "status": "posted",
-   "label": "Drone Strikes Target Data Centers",
-   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop"
-  },
-  "research.google/blog/verifiable-social-reasoning-for-llm-assistants": {
-   "ts": 1795629640,
-   "status": "posted",
-   "label": "Google Research Generative AI",
-   "title": "Verifiable Social Reasoning for LLM Assistants"
-  },
-  "techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats": {
-   "ts": 1795629646,
-   "status": "posted",
-   "label": "Character.ai Bankruptcy Data Sale",
-   "title": "State AGs fight Character AI’s plan to auction off users’ private chats"
-  },
   "www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": {
    "ts": 1795629654,
    "status": "posted",
@@ -4091,6 +4055,42 @@
    "status": "posted",
    "label": "NVIDIA Jetson Enables AI Vision",
    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson"
+  },
+  "the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says": {
+   "ts": 1797444060,
+   "status": "posted",
+   "label": "Anthropic AI Economic Analysis",
+   "title": "AI isn't killing US jobs yet, Anthropic says"
+  },
+  "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
+   "ts": 1797444067,
+   "status": "posted",
+   "label": "Google: AI-Search Too Integrated",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+  },
+  "arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools": {
+   "ts": 1797444074,
+   "status": "posted",
+   "label": "Google Pays $1B FTC Settlement",
+   "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools"
+  },
+  "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": {
+   "ts": 1797444080,
+   "status": "posted",
+   "label": "Devin Maker Acquires Startup",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months"
+  },
+  "developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance": {
+   "ts": 1797444087,
+   "status": "posted",
+   "label": "Rolling Analytics Ingestion Challenges",
+   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance"
+  },
+  "developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": {
+   "ts": 1797444093,
+   "status": "posted",
+   "label": "NVIDIA Publishes Signed Plugins",
+   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills"
   }
  }
 }
