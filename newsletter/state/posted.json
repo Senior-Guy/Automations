@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-more-reliable": {
-   "ts": 1795604435,
-   "status": "posted",
-   "label": "MIT Reduces AI Climate Model Training",
-   "title": "MIT team discovers that unrealistic training data makes AI climate predictions more reliable"
-  },
-  "www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems": {
-   "ts": 1795604442,
-   "status": "posted",
-   "label": "AI‑Driven FOIA Surge Strains Town Halls",
-   "title": "AI is straining America’s open records systems"
-  },
-  "huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-   "ts": 1795604448,
-   "status": "posted",
-   "label": "Recent AI News Highlights",
-   "title": "An Indic Voice Agent with CUGA"
-  },
   "the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb": {
    "ts": 1795608036,
    "status": "posted",
@@ -4025,6 +4007,30 @@
    "status": "posted",
    "label": "Google DeepMind Launches Lyria 4",
    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs"
+  },
+  "the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them": {
+   "ts": 1797422443,
+   "status": "posted",
+   "label": "ChatGPT Claude Forgetfulness Study",
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them"
+  },
+  "www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie": {
+   "ts": 1797422450,
+   "status": "posted",
+   "label": "Thinking Machines Open-Weight AI",
+   "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal"
+  },
+  "www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model": {
+   "ts": 1797422456,
+   "status": "posted",
+   "label": "NVIDIA Releases Nemotron 3.5 Decision",
+   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents"
+  },
+  "www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets": {
+   "ts": 1797422463,
+   "status": "posted",
+   "label": "Meta Misses 2026 Compute Target",
+   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start"
   }
  }
 }
