@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy": {
-   "ts": 1795561235,
-   "status": "posted",
-   "label": "Company Tests Founder Absence",
-   "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy"
-  },
   "www.wired.com/story/jensen-huang-nvidia-us-national-security-risks": {
    "ts": 1795564844,
    "status": "posted",
@@ -4085,6 +4079,18 @@
    "status": "posted",
    "label": "Google Gemini Desktop Automation",
    "title": "Gemini’s computer use is now free on Mac"
+  },
+  "techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
+   "ts": 1797379245,
+   "status": "posted",
+   "label": "OpenAI Hires Goodfire",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+  },
+  "techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": {
+   "ts": 1797379252,
+   "status": "posted",
+   "label": "Insurance Giant Incident Investigation",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
   }
  }
 }
