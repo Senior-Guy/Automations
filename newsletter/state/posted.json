@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data": {
-   "ts": 1795633231,
-   "status": "posted",
-   "label": "OpenAI Tests Private Inference",
-   "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data"
-  },
-  "huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-   "ts": 1795633238,
-   "status": "posted",
-   "label": "Article Content Missing",
-   "title": "Where scientists draw the line on AI agents"
-  },
-  "techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york": {
-   "ts": 1795633244,
-   "status": "posted",
-   "label": "NY Bans AI Chatbot Toys",
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York"
-  },
   "techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd": {
    "ts": 1795636833,
    "status": "posted",
@@ -4103,6 +4085,24 @@
    "status": "posted",
    "label": "Meta Launches Muse Glasses Beta",
    "title": "You can talk to Muse on Meta’s AI smart glasses now"
+  },
+  "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
+   "ts": 1797451237,
+   "status": "posted",
+   "label": "Google Deepmind Unveils Gemini Titanium",
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
+  },
+  "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
+   "ts": 1797451244,
+   "status": "posted",
+   "label": "Cyera Valued at $20 Billion",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
+   "ts": 1797451251,
+   "status": "posted",
+   "label": "Sevii Deploys Autonomous Defense on AWS",
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
   }
  }
 }
