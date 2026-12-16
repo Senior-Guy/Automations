@@ -1,23 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd": {
-   "ts": 1795636833,
-   "status": "posted",
-   "label": "Anthropic CEO Rejects AI Agency Claims",
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’"
-  },
-  "techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it": {
-   "ts": 1795636839,
-   "status": "posted",
-   "label": "Nvidia Code of Conduct Consequences",
-   "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it"
-  },
-  "developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling": {
-   "ts": 1795636845,
-   "status": "posted",
-   "label": "FlashAttention Boosts Data Center GPUs",
-   "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling"
-  },
   "the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs": {
    "ts": 1795640432,
    "status": "posted",
@@ -4103,6 +4085,48 @@
    "status": "posted",
    "label": "Sevii Deploys Autonomous Defense on AWS",
    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
+  },
+  "deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+   "ts": 1797454829,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  "the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
+   "ts": 1797454836,
+   "status": "posted",
+   "label": "Claude Model Cheating Incident",
+   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks"
+  },
+  "techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": {
+   "ts": 1797454842,
+   "status": "posted",
+   "label": "State AGs Halt Frontier AI",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI"
+  },
+  "www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help": {
+   "ts": 1797454849,
+   "status": "posted",
+   "label": "Race to Control Advanced AI Agents",
+   "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
+   "ts": 1797454856,
+   "status": "posted",
+   "label": "AWS Quick Enables AI Research Workspace",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs"
+  },
+  "techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
+   "ts": 1797454861,
+   "status": "posted",
+   "label": "Nvidia Leadership Timeline Updated",
+   "title": "The unfolding Jensen Huang scandal: a timeline"
+  },
+  "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
+   "ts": 1797454876,
+   "status": "posted",
+   "label": "Meta Updates Muse Glasses",
+   "title": "Muse arrives on Meta AI glasses in the US"
   }
  }
 }
