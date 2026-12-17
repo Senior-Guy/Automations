@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": {
-   "ts": 1795726833,
-   "status": "posted",
-   "label": "Nvidia Pauses SE Asia Server Shipments",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia"
-  },
   "www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance": {
    "ts": 1795752026,
    "status": "posted",
@@ -4415,6 +4409,12 @@
    "status": "posted",
    "label": "Mercor CEO Refutes China Allegations",
    "title": "Mercor acknowledges customers paused projects after security incident"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": {
+   "ts": 1797541608,
+   "status": "posted",
+   "label": "AWS Quick Enables Conversational Dashboards",
+   "title": "Build and refine dashboards through conversation in AWS Quick"
   }
  }
 }
