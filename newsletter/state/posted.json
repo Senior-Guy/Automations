@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": {
-   "ts": 1795687228,
-   "status": "posted",
-   "label": "AGs Block Character.AI Data Sale",
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats"
-  },
   "www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains": {
    "ts": 1795690827,
    "status": "posted",
@@ -4163,6 +4157,24 @@
    "status": "posted",
    "label": "AI Scaling Hits Limits",
    "title": "These 10 charts show what changed in AI in 2026"
+  },
+  "the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement": {
+   "ts": 1797505241,
+   "status": "posted",
+   "label": "Google Pays $1B FTC Settlement",
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement"
+  },
+  "the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china": {
+   "ts": 1797505249,
+   "status": "posted",
+   "label": "US Chip Smuggling to China",
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China"
+  },
+  "www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts": {
+   "ts": 1797505256,
+   "status": "posted",
+   "label": "AI Assists Relationship Counseling",
+   "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts"
   }
  }
 }
