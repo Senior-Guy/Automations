@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it": {
-   "ts": 1795723230,
-   "status": "posted",
-   "label": "Aaronson Warns AI Math Impact",
-   "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it"
-  },
   "techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": {
    "ts": 1795726833,
    "status": "posted",
@@ -4403,6 +4397,24 @@
    "status": "posted",
    "label": "VC Focus Shifts to Fluid Lines",
    "title": "Small pipes could be a big business—if Autofac can automate it"
+  },
+  "the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app": {
+   "ts": 1797541245,
+   "status": "posted",
+   "label": "Anthropic Adds Quick Write",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app"
+  },
+  "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": {
+   "ts": 1797541252,
+   "status": "posted",
+   "label": "Senator Questions Nvidia Security",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+  },
+  "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": {
+   "ts": 1797541259,
+   "status": "posted",
+   "label": "Mercor CEO Refutes China Allegations",
+   "title": "Mercor acknowledges customers paused projects after security incident"
   }
  }
 }
