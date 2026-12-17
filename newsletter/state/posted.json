@@ -4247,6 +4247,66 @@
    "status": "posted",
    "label": "Pocket says it has sold 600k devices as it preps to launch an agent fo",
    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
+  },
+  "openai.com/index/global-post-election-report": {
+   "ts": 1797530437,
+   "status": "posted",
+   "label": "OpenAI Reviews ChatGPT Election Aid",
+   "title": "Global post-election report"
+  },
+  "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
+   "ts": 1797530443,
+   "status": "posted",
+   "label": "MHS Standard Expands to Robotics",
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry"
+  },
+  "blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+   "ts": 1797530450,
+   "status": "posted",
+   "label": "Google Finance iOS Launch",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+  },
+  "techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year": {
+   "ts": 1797530461,
+   "status": "posted",
+   "label": "Lawmakers Question Nvidia Chip Smuggling",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year"
+  },
+  "the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio": {
+   "ts": 1797530468,
+   "status": "posted",
+   "label": "Google Finance iPhone Launch",
+   "title": "Google Finance lands on iPhone with AI answers about your portfolio"
+  },
+  "huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+   "ts": 1797530475,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+  },
+  "blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+   "ts": 1797530482,
+   "status": "posted",
+   "label": "EmbeddingGemma for Biomedicine",
+   "title": "Introducing EmbeddingGemma for Biomedicine"
+  },
+  "www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
+   "ts": 1797530500,
+   "status": "posted",
+   "label": "Claude-Generated Biology Funding",
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
+  },
+  "developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": {
+   "ts": 1797530517,
+   "status": "posted",
+   "label": "Analytics Agent Definition Mismatch",
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology"
+  },
+  "developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": {
+   "ts": 1797530528,
+   "status": "posted",
+   "label": "NVIDIA Adds FP64 Emulation",
+   "title": "Flexible Floating Point Precision and Analysis in CCCL"
   }
  }
 }
