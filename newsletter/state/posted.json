@@ -4193,6 +4193,36 @@
    "status": "posted",
    "label": "Perplexity Hydra 1 Flash",
    "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model"
+  },
+  "the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records": {
+   "ts": 1797523233,
+   "status": "posted",
+   "label": "AI Uncovers 1593 Shakespeare Document",
+   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records"
+  },
+  "the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon": {
+   "ts": 1797523240,
+   "status": "posted",
+   "label": "Physical Intelligence Launches π1 Robot",
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon"
+  },
+  "www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
+   "ts": 1797523247,
+   "status": "posted",
+   "label": "Signal Founder Warns AI Threat",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years"
+  },
+  "techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing": {
+   "ts": 1797523254,
+   "status": "posted",
+   "label": "AI Safety Researchers Need Lab Access",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing"
+  },
+  "developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": {
+   "ts": 1797523263,
+   "status": "posted",
+   "label": "Diffusion Models on RTX",
+   "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX"
   }
  }
 }
