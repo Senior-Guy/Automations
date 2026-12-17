@@ -4373,6 +4373,36 @@
    "status": "posted",
    "label": "French Lab Releases Affordable Models",
    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
+  },
+  "the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government": {
+   "ts": 1797537644,
+   "status": "posted",
+   "label": "Allstate AI Cyberattack Disruptions",
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government"
+  },
+  "huggingface.co/blog/allenai/molmo3-vllm": {
+   "ts": 1797537651,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+  },
+  "arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors": {
+   "ts": 1797537659,
+   "status": "posted",
+   "label": "LG Launches AIbyMe for Windows",
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors"
+  },
+  "techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china": {
+   "ts": 1797537665,
+   "status": "posted",
+   "label": "Lutnick Proposes Chip Kill Switch",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+  },
+  "techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it": {
+   "ts": 1797537672,
+   "status": "posted",
+   "label": "VC Focus Shifts to Fluid Lines",
+   "title": "Small pipes could be a big business—if Autofac can automate it"
   }
  }
 }
