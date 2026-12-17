@@ -4439,6 +4439,18 @@
    "status": "posted",
    "label": "Uncanny Valley Episode Overview",
    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?"
+  },
+  "huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+   "ts": 1797548467,
+   "status": "posted",
+   "label": "No New Article Content",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+  },
+  "techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": {
+   "ts": 1797548473,
+   "status": "posted",
+   "label": "Chatbot Allegedly Promoted Gambling",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
   }
  }
 }
