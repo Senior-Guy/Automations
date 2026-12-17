@@ -1,11 +1,5 @@
 {
  "items": {
-  "huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-   "ts": 1795672834,
-   "status": "posted",
-   "label": "No Article Content",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference"
-  },
   "www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": {
    "ts": 1795687228,
    "status": "posted",
@@ -4151,6 +4145,18 @@
    "status": "posted",
    "label": "Perplexity Launches Guardian 1 Decider",
    "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection"
+  },
+  "the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
+   "ts": 1797500212,
+   "status": "posted",
+   "label": "Meta Launches Muse Video 2",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models"
+  },
+  "www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support": {
+   "ts": 1797500219,
+   "status": "posted",
+   "label": "TypeSafe AI Launches Jev 1.16",
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support"
   }
  }
 }
