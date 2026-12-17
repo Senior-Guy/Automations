@@ -4121,6 +4121,18 @@
    "status": "posted",
    "label": "Researchers Question AI Safety Oversight",
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+  },
+  "techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop": {
+   "ts": 1797472833,
+   "status": "posted",
+   "label": "Meta Muse Enables Media Generation",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
+  },
+  "www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model": {
+   "ts": 1797472839,
+   "status": "posted",
+   "label": "Google Launches Gemini Decision 2",
+   "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA"
   }
  }
 }
