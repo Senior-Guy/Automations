@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error": {
-   "ts": 1795716031,
-   "status": "posted",
-   "label": "OpenAI Fixes GPT-6.2 Billing Bug",
-   "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error"
-  },
   "the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it": {
    "ts": 1795723230,
    "status": "posted",
@@ -4307,6 +4301,78 @@
    "status": "posted",
    "label": "NVIDIA Adds FP64 Emulation",
    "title": "Flexible Floating Point Precision and Analysis in CCCL"
+  },
+  "the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses": {
+   "ts": 1797534035,
+   "status": "posted",
+   "label": "Anthropic Funds AI Biology Hypotheses",
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses"
+  },
+  "techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": {
+   "ts": 1797534041,
+   "status": "posted",
+   "label": "Mistral Launches Open-Weight Models",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models"
+  },
+  "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice": {
+   "ts": 1797534048,
+   "status": "posted",
+   "label": "Claude Gains Live Translation",
+   "title": "Claude will now let you trigger tasks and write emails by voice"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
+   "ts": 1797534055,
+   "status": "posted",
+   "label": "Claude Quick Write Beta Launch",
+   "title": "You can use Claude to dictate text in other apps and websites now"
+  },
+  "www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors": {
+   "ts": 1797534067,
+   "status": "posted",
+   "label": "Trusted AI Agents Initiative",
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
+   "ts": 1797534073,
+   "status": "posted",
+   "label": "OpenAI GPT-6.3 Astra Capabilities",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine"
+  },
+  "aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": {
+   "ts": 1797534084,
+   "status": "posted",
+   "label": "GS Caltex Cuts Model Onboarding Time",
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence": {
+   "ts": 1797534096,
+   "status": "posted",
+   "label": "AWS Quick Automates Operations",
+   "title": "How operations teams use AWS Quick to achieve operational excellence"
+  },
+  "developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": {
+   "ts": 1797534113,
+   "status": "posted",
+   "label": "NVIDIA Nemotron 3.5 Decision",
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch"
+  },
+  "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps": {
+   "ts": 1797534119,
+   "status": "posted",
+   "label": "AI Builder Adds Mobile Support",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps"
+  },
+  "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
+   "ts": 1797534137,
+   "status": "posted",
+   "label": "Meta’s Muse wants to be the voice of your app",
+   "title": "Meta’s Muse wants to be the voice of your app"
+  },
+  "www.wired.com/story/mistral-nano-flash-5-ai-models-china": {
+   "ts": 1797534149,
+   "status": "posted",
+   "label": "French Lab Releases Affordable Models",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
   }
  }
 }
