@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains": {
-   "ts": 1795690827,
-   "status": "posted",
-   "label": "FCA Warns Against Agent Attack",
-   "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains"
-  },
   "the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": {
    "ts": 1795694439,
    "status": "posted",
@@ -4175,6 +4169,18 @@
    "status": "posted",
    "label": "AI Assists Relationship Counseling",
    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts"
+  },
+  "the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations": {
+   "ts": 1797508839,
+   "status": "posted",
+   "label": "Google Unveils Gemini Live Duo",
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
+  },
+  "www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks": {
+   "ts": 1797508846,
+   "status": "posted",
+   "label": "Monetizing Viral Lies",
+   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks"
   }
  }
 }
