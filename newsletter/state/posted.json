@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": {
-   "ts": 1795694439,
-   "status": "posted",
-   "label": "Microsoft Reveals ARTEX Architecture",
-   "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks"
-  },
-  "the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls": {
-   "ts": 1795694446,
-   "status": "posted",
-   "label": "Nvidia Halts SE Asia Server Shipments",
-   "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls"
-  },
-  "huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
-   "ts": 1795694452,
-   "status": "posted",
-   "label": "AI News Roundup",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
-  },
   "the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040": {
    "ts": 1795701632,
    "status": "posted",
@@ -4181,6 +4163,24 @@
    "status": "posted",
    "label": "Monetizing Viral Lies",
    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks"
+  },
+  "the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption": {
+   "ts": 1797512437,
+   "status": "posted",
+   "label": "GPT-6.3 Astra Targets ECC",
+   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
+  },
+  "the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time": {
+   "ts": 1797512443,
+   "status": "posted",
+   "label": "OpenAI Unveils Dynamic Weird Machine",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time"
+  },
+  "arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them": {
+   "ts": 1797512450,
+   "status": "posted",
+   "label": "Open Source AI Gains Traction",
+   "title": "Open models had a moment this year: Here's what you need to know about them."
   }
  }
 }
