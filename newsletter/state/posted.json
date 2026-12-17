@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040": {
-   "ts": 1795701632,
-   "status": "posted",
-   "label": "FCC Clears SpaceX Satellite AI Network",
-   "title": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040"
-  },
   "the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead": {
    "ts": 1795708831,
    "status": "posted",
@@ -4181,6 +4175,24 @@
    "status": "posted",
    "label": "Open Source AI Gains Traction",
    "title": "Open models had a moment this year: Here's what you need to know about them."
+  },
+  "blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
+   "ts": 1797519629,
+   "status": "posted",
+   "label": "Scrolling Artistic Collage",
+   "title": "What artists taught us about creative tools in 2026"
+  },
+  "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
+   "ts": 1797519635,
+   "status": "posted",
+   "label": "Commerce Secretary Testifies on Nvidia",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’"
+  },
+  "www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model": {
+   "ts": 1797519642,
+   "status": "posted",
+   "label": "Perplexity Hydra 1 Flash",
+   "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model"
   }
  }
 }
