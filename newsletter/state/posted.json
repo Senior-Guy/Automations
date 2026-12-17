@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue": {
-   "ts": 1795712430,
-   "status": "posted",
-   "label": "Anthropic IPO and Game Launch",
-   "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue"
-  },
   "the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error": {
    "ts": 1795716031,
    "status": "posted",
@@ -4241,6 +4235,18 @@
    "status": "posted",
    "label": "Physical AI Simulation Delays",
    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay"
+  },
+  "the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
+   "ts": 1797526846,
+   "status": "posted",
+   "label": "OpenAI Donut Speaker Delayed",
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
+  },
+  "techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation": {
+   "ts": 1797526860,
+   "status": "posted",
+   "label": "Pocket says it has sold 600k devices as it preps to launch an agent fo",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
   }
  }
 }
