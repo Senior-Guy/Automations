@@ -4415,6 +4415,30 @@
    "status": "posted",
    "label": "AWS Quick Enables Conversational Dashboards",
    "title": "Build and refine dashboards through conversation in AWS Quick"
+  },
+  "www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
+   "ts": 1797544857,
+   "status": "posted",
+   "label": "Lutnick Testified on Nvidia Chip Smuggling",
+   "title": "Congress found a guy they’re madder at than Jensen Huang"
+  },
+  "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
+   "ts": 1797544865,
+   "status": "posted",
+   "label": "OpenAI Delays Smart Speaker",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use"
+  },
+  "news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217": {
+   "ts": 1797544871,
+   "status": "posted",
+   "label": "MIT LARS Cuts AI Memory",
+   "title": "To adapt an AI model to a small device, keep its training notes concise"
+  },
+  "www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives": {
+   "ts": 1797544878,
+   "status": "posted",
+   "label": "Uncanny Valley Episode Overview",
+   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?"
   }
  }
 }
