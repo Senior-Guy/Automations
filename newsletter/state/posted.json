@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead": {
-   "ts": 1795708831,
-   "status": "posted",
-   "label": "Chinese AI Firms Delay Models",
-   "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead"
-  },
   "techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue": {
    "ts": 1795712430,
    "status": "posted",
@@ -4223,6 +4217,30 @@
    "status": "posted",
    "label": "Diffusion Models on RTX",
    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX"
+  },
+  "aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training": {
+   "ts": 1797524828,
+   "status": "posted",
+   "label": "Optimizing Multi-Node GPU Training",
+   "title": "Where to split large models across GPU nodes, Part 1: Training"
+  },
+  "aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference": {
+   "ts": 1797524836,
+   "status": "posted",
+   "label": "Multi-Node GPU Inference Optimization",
+   "title": "Where to split large models across GPU nodes, Part 2: Inference"
+  },
+  "aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer": {
+   "ts": 1797524843,
+   "status": "posted",
+   "label": "SageMaker AI Optimizer Overview",
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer"
+  },
+  "developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": {
+   "ts": 1797524850,
+   "status": "posted",
+   "label": "Physical AI Simulation Delays",
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay"
   }
  }
 }
