@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks": {
-   "ts": 1795647649,
-   "status": "posted",
-   "label": "Nvidia Credit Rating Downgrade",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
-  },
   "huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
    "ts": 1795672834,
    "status": "posted",
@@ -4115,6 +4109,18 @@
    "status": "posted",
    "label": "Google Deploys Frontier Cyber Model",
    "title": "Google launches Titanium, its first dedicated frontier cyber model"
+  },
+  "engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data": {
+   "ts": 1797469233,
+   "status": "posted",
+   "label": "Meta Unstructured Data Anonymization",
+   "title": "A Framework for Anonymizing Unstructured Data"
+  },
+  "techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
+   "ts": 1797469240,
+   "status": "posted",
+   "label": "Researchers Question AI Safety Oversight",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
   }
  }
 }
