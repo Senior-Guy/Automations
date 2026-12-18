@@ -4553,6 +4553,30 @@
    "status": "posted",
    "label": "Anthropic Opens Claude Conjectures Catalog",
    "title": "Anthropic wants to solve biology. It needs scientists’ help."
+  },
+  "the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents": {
+   "ts": 1797619574,
+   "status": "posted",
+   "label": "Google Launches Gemini Helium",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+  },
+  "aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": {
+   "ts": 1797619580,
+   "status": "posted",
+   "label": "SageMaker Adds Numeric Targets",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations"
+  },
+  "aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore": {
+   "ts": 1797619586,
+   "status": "posted",
+   "label": "AWS Introduces Agent Cost Tools",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+  },
+  "arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs": {
+   "ts": 1797619593,
+   "status": "posted",
+   "label": "Greyshark Drone Swarms Deploy",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs"
   }
  }
 }
