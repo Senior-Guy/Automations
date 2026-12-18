@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports": {
-   "ts": 1795805458,
-   "status": "posted",
-   "label": "Nvidia Blackwell Chips Found in Shanghai",
-   "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports"
-  },
   "the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers": {
    "ts": 1795809632,
    "status": "posted",
@@ -4577,6 +4571,24 @@
    "status": "posted",
    "label": "Greyshark Drone Swarms Deploy",
    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs"
+  },
+  "the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks": {
+   "ts": 1797624033,
+   "status": "posted",
+   "label": "Microsoft Advances Quantum-Safe Deadline",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
+  },
+  "research.google/blog/mathematical-proof-discovery-with-gemini": {
+   "ts": 1797624040,
+   "status": "posted",
+   "label": "Google Research Algorithms Theory",
+   "title": "Mathematical proof discovery with Gemini"
+  },
+  "aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": {
+   "ts": 1797624047,
+   "status": "posted",
+   "label": "GLM 5.4 Launches on Bedrock",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock"
   }
  }
 }
