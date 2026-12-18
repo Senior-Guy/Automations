@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance": {
-   "ts": 1795752026,
-   "status": "posted",
-   "label": "nexos.ai AI Governance Platform",
-   "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in"
-  },
-  "www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models": {
-   "ts": 1795752033,
-   "status": "posted",
-   "label": "Tencent Releases DFly2 Speculative Decoder",
-   "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache"
-  },
   "www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light": {
    "ts": 1795766428,
    "status": "posted",
@@ -4469,6 +4457,12 @@
    "status": "posted",
    "label": "Meta Data Center Power Plan",
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
+  },
+  "huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+   "ts": 1797570041,
+   "status": "posted",
+   "label": "No New Article Content",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
   }
  }
 }
