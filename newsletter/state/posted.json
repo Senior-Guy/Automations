@@ -4511,6 +4511,18 @@
    "status": "posted",
    "label": "Books Highlight Power Conflicts",
    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+   "ts": 1797598841,
+   "status": "posted",
+   "label": "Anthropic Offers $100M for AI Biology Grants",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+  },
+  "www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting": {
+   "ts": 1797598849,
+   "status": "posted",
+   "label": "Language App Adds Mandatory Games",
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting"
   }
  }
 }
