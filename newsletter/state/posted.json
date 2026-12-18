@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents": {
-   "ts": 1795795243,
-   "status": "posted",
-   "label": "GTA 6 PC Reverse-Engineering Surge",
-   "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?"
-  },
   "the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork": {
    "ts": 1795798831,
    "status": "posted",
@@ -4535,6 +4529,36 @@
    "status": "posted",
    "label": "GPT-Live-1.2 Feature Launch",
    "title": "OpenAI adds live video chat to ChatGPT"
+  },
+  "arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option": {
+   "ts": 1797613237,
+   "status": "posted",
+   "label": "Google Launches Gemini Helium",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+  },
+  "research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
+   "ts": 1797613243,
+   "status": "posted",
+   "label": "Google Research Health Update",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+  },
+  "news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218": {
+   "ts": 1797613251,
+   "status": "posted",
+   "label": "Concerto Biosciences Maps Microbial Interactions",
+   "title": "Concerto Biosciences is tapping into the power of microbial communities"
+  },
+  "developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": {
+   "ts": 1797613257,
+   "status": "posted",
+   "label": "GPU Token Generation Optimizations",
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+  },
+  "www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare": {
+   "ts": 1797613264,
+   "status": "posted",
+   "label": "US AI Chip Bricking Proposal",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare"
   }
  }
 }
