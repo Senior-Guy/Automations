@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light": {
-   "ts": 1795766428,
-   "status": "posted",
-   "label": "Q.ANT Pursues Light‑Based AI Efficiency",
-   "title": "A New Breed of Chip Runs AI Models Using Waves of Light"
-  },
   "the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai": {
    "ts": 1795791629,
    "status": "posted",
@@ -4463,6 +4457,18 @@
    "status": "posted",
    "label": "No New Article Content",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+  },
+  "the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": {
+   "ts": 1797584446,
+   "status": "posted",
+   "label": "Google Bans AI Ad Access",
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027"
+  },
+  "www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": {
+   "ts": 1797584453,
+   "status": "posted",
+   "label": "Mistral Unveils Flash and Nano",
+   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models"
   }
  }
 }
