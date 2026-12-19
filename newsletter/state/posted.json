@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
-   "ts": 1795899624,
-   "status": "posted",
-   "label": "Anthropic Addresses Claude Sabotage Claims",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
-  },
   "www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser": {
    "ts": 1795932039,
    "status": "posted",
@@ -4655,6 +4649,18 @@
    "status": "posted",
    "label": "Mixture of Experts Explained",
    "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters"
+  },
+  "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": {
+   "ts": 1797714039,
+   "status": "posted",
+   "label": "FAA Controller Flags AI Integration Issues",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+  },
+  "techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": {
+   "ts": 1797714047,
+   "status": "posted",
+   "label": "Anthropic Predicts Unpopular Approach",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
   }
  }
 }
