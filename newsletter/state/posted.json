@@ -4649,6 +4649,18 @@
    "status": "posted",
    "label": "GTA VI Sets US Launch Record",
    "title": "Of course AI can’t make GTA VI"
+  },
+  "the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video": {
+   "ts": 1797692439,
+   "status": "posted",
+   "label": "OpenAI Launches Skydive",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video"
+  },
+  "the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level": {
+   "ts": 1797692445,
+   "status": "posted",
+   "label": "Anthropic Releases Rattle Language",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
   }
  }
 }
