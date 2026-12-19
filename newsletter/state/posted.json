@@ -1,35 +1,5 @@
 {
  "items": {
-  "github.com/sophia89830/ai-limit-trainer-mod-menu": {
-   "ts": 1795827631,
-   "status": "posted",
-   "label": "AI Limit Cheat Trainer",
-   "title": "Sophia89830/ai-limit-trainer-mod-menu - AI Limit Cheat, Mod Menu & Trainer for PC Windows — Infinite Health, Items, Speed & ESP Overlay"
-  },
-  "github.com/andreal3928/pinokio-ai-browser-pro-patcher-installer": {
-   "ts": 1795827638,
-   "status": "posted",
-   "label": "Pinokio AI Browser Release",
-   "title": "Andreal3928/pinokio-ai-browser-pro-patcher-installer - Pinokio AI Browser for Windows 10/11 x64 — Standalone Portable GPU Package, CUDA 12.6"
-  },
-  "github.com/andrea7542/topaz-gigapixel-ai-8-pro-patcher-installer": {
-   "ts": 1795827644,
-   "status": "posted",
-   "label": "Topaz Gigapixel AI 8 Portable",
-   "title": "andrea7542/topaz-gigapixel-ai-8-pro-patcher-installer - Topaz Gigapixel AI 8 for Windows 10/11 x64 — Standalone Portable GPU Package, CUDA 1"
-  },
-  "github.com/anderson7524/topaz-photo-ai-3-pro-patcher-installer": {
-   "ts": 1795827651,
-   "status": "posted",
-   "label": "Topaz Photo AI 3 Portable",
-   "title": "Anderson7524/topaz-photo-ai-3-pro-patcher-installer - Topaz Photo AI 3 for Windows 10/11 x64 — Standalone Portable GPU Package, CUDA 12.6 / "
-  },
-  "github.com/katarzynaf91281/windsurf-ai-pro-token-trial-reset-cli": {
-   "ts": 1795827657,
-   "status": "posted",
-   "label": "Windsurf Pro Reset",
-   "title": "Katarzynaf91281/windsurf-ai-pro-token-trial-reset-cli - Windsurf Reset — Windsurf Pro Reset"
-  },
   "www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
    "ts": 1795860032,
    "status": "posted",
@@ -4625,6 +4595,12 @@
    "status": "posted",
    "label": "OpenAI Expands Skydive Voice Control",
    "title": "ChatGPT’s Skydive voice control is now on Windows"
+  },
+  "www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech": {
+   "ts": 1797645547,
+   "status": "posted",
+   "label": "Meta Releases Muse Realtime Voice",
+   "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
   }
  }
 }
