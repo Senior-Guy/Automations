@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
-   "ts": 1795888827,
-   "status": "posted",
-   "label": "OpenAI Countersues Apple",
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
-  },
-  "the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": {
-   "ts": 1795891823,
-   "status": "posted",
-   "label": "UK Institute Questions AI Monitor Tests",
-   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
-  },
   "www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
    "ts": 1795892434,
    "status": "posted",
@@ -4655,6 +4643,18 @@
    "status": "posted",
    "label": "The Verge AI Year in Review",
    "title": "The year AI got better, and the backlash got worse"
+  },
+  "the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": {
+   "ts": 1797706839,
+   "status": "posted",
+   "label": "Codex Increases Research Decisions",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track"
+  },
+  "www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text": {
+   "ts": 1797706844,
+   "status": "posted",
+   "label": "Inworld Launches Realtime STT-1.5",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
   }
  }
 }
