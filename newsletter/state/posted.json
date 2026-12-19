@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
-   "ts": 1795892434,
-   "status": "posted",
-   "label": "Samsung Recompose Photo Feature",
-   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
-  },
   "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
    "ts": 1795899624,
    "status": "posted",
@@ -4655,6 +4649,12 @@
    "status": "posted",
    "label": "Inworld Launches Realtime STT-1.5",
    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
+  },
+  "www.marktechpost.com/2026/12/19/mixture-of-experts-explained": {
+   "ts": 1797710435,
+   "status": "posted",
+   "label": "Mixture of Experts Explained",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters"
   }
  }
 }
