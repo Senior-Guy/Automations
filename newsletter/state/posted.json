@@ -4607,6 +4607,12 @@
    "status": "posted",
    "label": "OpenAI GPT-6.3 Dominates Vending-Bench",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation"
+  },
+  "www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training": {
+   "ts": 1797674435,
+   "status": "posted",
+   "label": "Liquid AI Unveils ParaTTT",
+   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall"
   }
  }
 }
