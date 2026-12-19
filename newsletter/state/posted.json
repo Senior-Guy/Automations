@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots": {
-   "ts": 1795863630,
-   "status": "posted",
-   "label": "Embo Secures $110M Seed Funding",
-   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots"
-  },
-  "the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs": {
-   "ts": 1795867228,
-   "status": "posted",
-   "label": "Deepmind Tests AI Reliability",
-   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs"
-  },
   "the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
    "ts": 1795874438,
    "status": "posted",
@@ -4613,6 +4601,18 @@
    "status": "posted",
    "label": "Meta Releases Muse Glimmer 1.5",
    "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory"
+  },
+  "the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai": {
+   "ts": 1797681652,
+   "status": "posted",
+   "label": "DeepMind Interpreter Resigns, Warns AI Loss",
+   "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI"
+  },
+  "www.wired.com/story/dune-ai-weapons-warfare": {
+   "ts": 1797681658,
+   "status": "posted",
+   "label": "Dune’s Ban on Thinking Machines",
+   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should"
   }
  }
 }
