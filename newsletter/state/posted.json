@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai": {
-   "ts": 1795860032,
-   "status": "posted",
-   "label": "Ant Group Open‑Sources LingSante",
-   "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token"
-  },
   "the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots": {
    "ts": 1795863630,
    "status": "posted",
@@ -4613,6 +4607,12 @@
    "status": "posted",
    "label": "Liquid AI Unveils ParaTTT",
    "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall"
+  },
+  "the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": {
+   "ts": 1797678043,
+   "status": "posted",
+   "label": "Meta Releases Muse Glimmer 1.5",
+   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory"
   }
  }
 }
