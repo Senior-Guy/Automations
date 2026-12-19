@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste": {
-   "ts": 1795878027,
-   "status": "posted",
-   "label": "Tao Proposes Big Math",
-   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\""
-  },
-  "techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": {
-   "ts": 1795878034,
-   "status": "posted",
-   "label": "Sakana AI Boosts Japan Industry",
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
-  },
   "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
    "ts": 1795888827,
    "status": "posted",
@@ -4661,6 +4649,12 @@
    "status": "posted",
    "label": "Anthropic Releases Rattle Language",
    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
+  },
+  "www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+   "ts": 1797696036,
+   "status": "posted",
+   "label": "The Verge AI Year in Review",
+   "title": "The year AI got better, and the backlash got worse"
   }
  }
 }
