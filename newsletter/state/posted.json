@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
-   "ts": 1795946428,
-   "status": "posted",
-   "label": "Amateurs Use OpenAI to Hunt Exoplanets",
-   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
-  },
-  "the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived": {
-   "ts": 1795950037,
-   "status": "posted",
-   "label": "GPT-6.2 Solves Historical Puzzle",
-   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived"
-  },
   "the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows": {
    "ts": 1795953634,
    "status": "posted",
@@ -4661,6 +4649,12 @@
    "status": "posted",
    "label": "Google Model Specializer Unveiled",
    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning"
+  },
+  "www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up": {
+   "ts": 1797764461,
+   "status": "posted",
+   "label": "OpenAI Desktop Agent Demo",
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
   }
  }
 }
