@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous": {
-   "ts": 1795964430,
-   "status": "posted",
-   "label": "Nagel Dismisses AI Consciousness Claims",
-   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\""
-  },
   "the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier": {
    "ts": 1795968037,
    "status": "posted",
@@ -4685,6 +4679,18 @@
    "status": "posted",
    "label": "Meta Links Muse to Ads",
    "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
+  },
+  "the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests": {
+   "ts": 1797782437,
+   "status": "posted",
+   "label": "AI Testing Restrictions Surge",
+   "title": "Tech companies are using terms of service to block independent AI tests"
+  },
+  "www.marktechpost.com/2026/12/20/best-ai-agent-frameworks": {
+   "ts": 1797782443,
+   "status": "posted",
+   "label": "Top AI Agent Frameworks 2026",
+   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
   }
  }
 }
