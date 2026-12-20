@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows": {
-   "ts": 1795953634,
-   "status": "posted",
-   "label": "AI Agents Drive Black Friday Sales",
-   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
-  },
-  "the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
-   "ts": 1795957238,
-   "status": "posted",
-   "label": "Anthropic rejects claims that Claude sabotages coding work tied to AI ",
-   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
-  },
   "the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous": {
    "ts": 1795964430,
    "status": "posted",
@@ -4679,6 +4667,24 @@
    "status": "posted",
    "label": "OpenAI Claims BSD Conjecture Solution",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+  },
+  "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
+   "ts": 1797775232,
+   "status": "posted",
+   "label": "OpenAI Models Optimize Chip Code",
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
+  },
+  "the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": {
+   "ts": 1797775238,
+   "status": "posted",
+   "label": "Single AI Agents Outperform Teams",
+   "title": "Maybe your AI setup doesn't need a whole team of agents after all"
+  },
+  "the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": {
+   "ts": 1797775243,
+   "status": "posted",
+   "label": "Meta Links Muse to Ads",
+   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
   }
  }
 }
