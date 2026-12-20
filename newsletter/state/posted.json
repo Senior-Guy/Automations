@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier": {
-   "ts": 1795968037,
-   "status": "posted",
-   "label": "AI Labs Near Cryptanalysis Breakthrough",
-   "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
-  },
-  "techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
-   "ts": 1795968044,
-   "status": "posted",
-   "label": "Rocket Funding Round Cancelled",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
-  },
   "www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
    "ts": 1795989631,
    "status": "posted",
@@ -4691,6 +4679,24 @@
    "status": "posted",
    "label": "Top AI Agent Frameworks 2026",
    "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
+  },
+  "the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
+   "ts": 1797786037,
+   "status": "posted",
+   "label": "Nadella Calls for AI Cyber Defense Access",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
+  },
+  "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
+   "ts": 1797786043,
+   "status": "posted",
+   "label": "Lenders Push Shorter Loans for OpenAI",
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+  },
+  "techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": {
+   "ts": 1797786048,
+   "status": "posted",
+   "label": "Casado Turns Home Over to AI",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
   }
  }
 }
