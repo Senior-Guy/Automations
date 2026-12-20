@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser": {
-   "ts": 1795932039,
-   "status": "posted",
-   "label": "LlamaIndex Launches OCRia-nano-1",
-   "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
-  },
   "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
    "ts": 1795946428,
    "status": "posted",
@@ -4661,6 +4655,12 @@
    "status": "posted",
    "label": "Anthropic Predicts Unpopular Approach",
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  },
+  "www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning": {
+   "ts": 1797750033,
+   "status": "posted",
+   "label": "Google Model Specializer Unveiled",
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning"
   }
  }
 }
