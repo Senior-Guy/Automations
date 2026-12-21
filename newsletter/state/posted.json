@@ -1,23 +1,5 @@
 {
  "items": {
-  "news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130": {
-   "ts": 1796018439,
-   "status": "posted",
-   "label": "Human-AI Collaboration Biases",
-   "title": "A new model helps AI and humans team up effectively"
-  },
-  "www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai": {
-   "ts": 1796025409,
-   "status": "posted",
-   "label": "AI Addiction Meets 12‑Step",
-   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI"
-  },
-  "www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview": {
-   "ts": 1796029232,
-   "status": "posted",
-   "label": "Bel-0 Introduces Homomorphic Encryption",
-   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
-  },
   "www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai": {
    "ts": 1796036432,
    "status": "posted",
@@ -4715,6 +4697,18 @@
    "status": "posted",
    "label": "Prime Intellect Launches INTELLECT-4",
    "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model"
+  },
+  "the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract": {
+   "ts": 1797850836,
+   "status": "posted",
+   "label": "Google AI Answers Undermine Search Deal",
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract"
+  },
+  "www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950": {
+   "ts": 1797850843,
+   "status": "posted",
+   "label": "Huawei Unveils Atlas 950 Model",
+   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
   }
  }
 }
