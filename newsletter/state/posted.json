@@ -4709,6 +4709,12 @@
    "status": "posted",
    "label": "OpenAI Misconfigured Internal Model EIM1",
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
+  },
+  "www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release": {
+   "ts": 1797829231,
+   "status": "posted",
+   "label": "Prime Intellect Launches INTELLECT-4",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model"
   }
  }
 }
