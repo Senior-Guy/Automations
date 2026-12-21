@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work": {
-   "ts": 1796047239,
-   "status": "posted",
-   "label": "AWS Launches AI Office Suite",
-   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work"
-  },
   "the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027": {
    "ts": 1796047246,
    "status": "posted",
@@ -4727,6 +4721,12 @@
    "status": "posted",
    "label": "Wired Critiques Altman Film",
    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers"
+  },
+  "www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
+   "ts": 1797861662,
+   "status": "posted",
+   "label": "Instinct Gains Amazon Shopping Integration",
+   "title": "Instinct is the first AI agent given access to Amazon listings"
   }
  }
 }
