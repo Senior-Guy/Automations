@@ -4703,6 +4703,12 @@
    "status": "posted",
    "label": "India Astrology App Downloads Surge",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+   "ts": 1797822055,
+   "status": "posted",
+   "label": "OpenAI Misconfigured Internal Model EIM1",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
   }
  }
 }
