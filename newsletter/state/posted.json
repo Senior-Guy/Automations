@@ -1,11 +1,5 @@
 {
  "items": {
-  "huggingface.co/blog/arm/edge-ai-in-wonderland": {
-   "ts": 1796040030,
-   "status": "posted",
-   "label": "Missing Article",
-   "title": "Edge AI in wonderland"
-  },
   "the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work": {
    "ts": 1796047239,
    "status": "posted",
@@ -4715,6 +4709,24 @@
    "status": "posted",
    "label": "Jensen Huang Defies CEO Resignation Norm",
    "title": "2026 Was the Year of ‘Too Big to Fire’"
+  },
+  "arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers": {
+   "ts": 1797858031,
+   "status": "posted",
+   "label": "Tech Industry Denies Voter AI Center Mandate",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
+   "ts": 1797858037,
+   "status": "posted",
+   "label": "Tech Leaders' AI Visions",
+   "title": "When we look at AI all we see is ourselves"
+  },
+  "www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers": {
+   "ts": 1797858046,
+   "status": "posted",
+   "label": "Wired Critiques Altman Film",
+   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers"
   }
  }
 }
