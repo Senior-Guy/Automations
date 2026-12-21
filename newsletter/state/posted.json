@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
-   "ts": 1795989631,
-   "status": "posted",
-   "label": "Nvidia CEO to Testify Before Congress",
-   "title": "Jensen Huang scheduled to testify before Congress this week"
-  },
-  "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": {
-   "ts": 1795989638,
-   "status": "posted",
-   "label": "Hedge Fund Manager Records Dates",
-   "title": "Whatever you do with AI, don’t use it to secretly record your dates"
-  },
-  "techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": {
-   "ts": 1795989645,
-   "status": "posted",
-   "label": "Startups Target Eye and Skin Wearables",
-   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
-  },
   "news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130": {
    "ts": 1796018439,
    "status": "posted",
@@ -4715,6 +4697,12 @@
    "status": "posted",
    "label": "AI Replacing Human Creativity Concern",
    "title": "‘Dune’ director says ‘there’s no AI in the film’"
+  },
+  "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": {
+   "ts": 1797815277,
+   "status": "posted",
+   "label": "India Astrology App Downloads Surge",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
   }
  }
 }
