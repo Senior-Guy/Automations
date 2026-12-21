@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027": {
-   "ts": 1796047246,
-   "status": "posted",
-   "label": "Amazon to Sell Trainium Chips",
-   "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
-  },
-  "techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google": {
-   "ts": 1796047254,
-   "status": "posted",
-   "label": "AWS Launches AI Productivity Suite",
-   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google"
-  },
-  "www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai": {
-   "ts": 1796047263,
-   "status": "posted",
-   "label": "Enact Intelligence Secures $30M",
-   "title": "Greater Zurich: A frontier lab for physical AI"
-  },
-  "huggingface.co/blog/nvidia/autofa": {
-   "ts": 1796047271,
-   "status": "posted",
-   "label": "Missing Article Summary",
-   "title": "AutoFA: Towards Targeted AI Improvement"
-  },
-  "www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
-   "ts": 1796047278,
-   "status": "posted",
-   "label": "Amazon Launches AI Office Suite",
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google"
-  },
   "the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
    "ts": 1796050836,
    "status": "posted",
@@ -4727,6 +4697,24 @@
    "status": "posted",
    "label": "Instinct Gains Amazon Shopping Integration",
    "title": "Instinct is the first AI agent given access to Amazon listings"
+  },
+  "openai.com/index/voyager": {
+   "ts": 1797865236,
+   "status": "posted",
+   "label": "OpenAI Launches Voyager Program",
+   "title": "Introducing OpenAI Voyager"
+  },
+  "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+   "ts": 1797865243,
+   "status": "posted",
+   "label": "Perplexity Tool Measures Frontier AI",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
+  },
+  "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
+   "ts": 1797865249,
+   "status": "posted",
+   "label": "Amazon Instinct Agentic Commerce Deal",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
   }
  }
 }
