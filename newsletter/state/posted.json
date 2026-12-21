@@ -1,29 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
-   "ts": 1796068842,
-   "status": "posted",
-   "label": "OpenAI Calls for Superintelligence Standards",
-   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
-  },
-  "the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers": {
-   "ts": 1796068848,
-   "status": "posted",
-   "label": "Claude Finds Post‑Quantum Flaw",
-   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
-   "ts": 1796068855,
-   "status": "posted",
-   "label": "OpenAI Countersues Apple",
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets"
-  },
-  "research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
-   "ts": 1796068863,
-   "status": "posted",
-   "label": "Google Climate Sustainability",
-   "title": "Bringing climate risk into focus with GenFocal"
-  },
   "techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": {
    "ts": 1796072455,
    "status": "posted",
@@ -4715,6 +4691,18 @@
    "status": "posted",
    "label": "AWS Audit Packet Automation",
    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift"
+  },
+  "arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage": {
+   "ts": 1797886831,
+   "status": "posted",
+   "label": "Maximo Robotics Boosts Solar Installations",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage"
+  },
+  "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+   "ts": 1797886836,
+   "status": "posted",
+   "label": "Google Cloud Post Mischaracterized",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
   }
  }
 }
