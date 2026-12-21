@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now": {
-   "ts": 1796065232,
-   "status": "posted",
-   "label": "AI Cracks Riemann Hypothesis",
-   "title": "AI has helped crack the No. 1 problem in math. What now?"
-  },
-  "aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
-   "ts": 1796065238,
-   "status": "posted",
-   "label": "SageMaker FLOPs Compliance Tracker",
-   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
-  },
-  "www.wired.com/story/anthropic-lattice-post-quantum-encryption-research": {
-   "ts": 1796065253,
-   "status": "posted",
-   "label": "Anthropic Research Targets Post‑Quantum Crypto",
-   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat"
-  },
   "the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
    "ts": 1796068842,
    "status": "posted",
@@ -4685,6 +4667,54 @@
    "status": "posted",
    "label": "Cross-App Local AI",
    "title": "Open source local AI for text, speech, and LLMs with memory on macOS"
+  },
+  "the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models": {
+   "ts": 1797883241,
+   "status": "posted",
+   "label": "OpenAI, Anthropic Discuss Exclusive AI Access",
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models"
+  },
+  "www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": {
+   "ts": 1797883247,
+   "status": "posted",
+   "label": "Anthropic AI Hypotheses Spark Debate",
+   "title": "Why biologists sense an AI reckoning ahead"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+   "ts": 1797883253,
+   "status": "posted",
+   "label": "Anthropic Launches New Claude Models",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research"
+  },
+  "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
+   "ts": 1797883259,
+   "status": "posted",
+   "label": "Pricing Unchanged for New Models",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+  },
+  "aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws": {
+   "ts": 1797883265,
+   "status": "posted",
+   "label": "Anthropic Releases Claude Opus & Sonnet 5.6",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS"
+  },
+  "aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": {
+   "ts": 1797883271,
+   "status": "posted",
+   "label": "SnapLogic AI Modernizer Cuts Migration Costs",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": {
+   "ts": 1797883281,
+   "status": "posted",
+   "label": "AWS Announces EFAv5 Networking",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro"
+  },
+  "aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": {
+   "ts": 1797883297,
+   "status": "posted",
+   "label": "AWS Audit Packet Automation",
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift"
   }
  }
 }
