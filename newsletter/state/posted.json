@@ -4667,6 +4667,24 @@
    "status": "posted",
    "label": "No Article Provided",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+  },
+  "the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": {
+   "ts": 1797879642,
+   "status": "posted",
+   "label": "GPT-Ada Builds Poker Bot",
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+  },
+  "aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
+   "ts": 1797879649,
+   "status": "posted",
+   "label": "TrendAI Custom LLM for Cybersecurity",
+   "title": "Cyber security LLM training and long-context inference at TrendAI"
+  },
+  "aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
+   "ts": 1797879655,
+   "status": "posted",
+   "label": "Cross-App Local AI",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS"
   }
  }
 }
