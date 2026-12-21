@@ -1,29 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption": {
-   "ts": 1796061630,
-   "status": "posted",
-   "label": "AI Labs Rumored Factoring Breakthrough",
-   "title": "Here’s what you need to know about AI’s potential threat to encryption"
-  },
-  "arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns": {
-   "ts": 1796061637,
-   "status": "posted",
-   "label": "Anthropic Delays Model Pretraining",
-   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
-  },
-  "techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": {
-   "ts": 1796061643,
-   "status": "posted",
-   "label": "Google, Molecule.one Discover Reaction",
-   "title": "New AI-driven chemistry discovery points the way to ‘alien science’"
-  },
-  "developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents": {
-   "ts": 1796061650,
-   "status": "posted",
-   "label": "Nemotron 3.5 Browser Training",
-   "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents"
-  },
   "www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now": {
    "ts": 1796065232,
    "status": "posted",
@@ -4673,6 +4649,24 @@
    "status": "posted",
    "label": "Earendil releases Pi Roam, an open-source agentic operating system",
    "title": "Earendil releases Pi Roam, an open-source agentic operating system"
+  },
+  "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
+   "ts": 1797879039,
+   "status": "posted",
+   "label": "OpenAI Seeks GPT‑Ada Test Partners",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+  },
+  "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
+   "ts": 1797879046,
+   "status": "posted",
+   "label": "Neel Nanda Resigns Over AI Risks",
+   "title": "Another AI employee leaves Google over frontier pacing concerns"
+  },
+  "huggingface.co/blog/liquidai/lfm3-dflash2": {
+   "ts": 1797879051,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
   }
  }
 }
