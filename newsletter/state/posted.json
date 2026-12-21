@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": {
-   "ts": 1796054451,
-   "status": "posted",
-   "label": "Gigabyte Clarifies Nvidia Server Origin",
-   "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia"
-  },
-  "www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": {
-   "ts": 1796054458,
-   "status": "posted",
-   "label": "Apple Partners with News Publishers",
-   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
-   "ts": 1796054464,
-   "status": "posted",
-   "label": "Anthropic CEO Calls AI Slowdown",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
-   "ts": 1796054472,
-   "status": "posted",
-   "label": "Nvidia Adds Compliance Leadership",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls"
-  },
-  "huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-   "ts": 1796054478,
-   "status": "posted",
-   "label": "Missing Article Content",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-  },
-  "techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful": {
-   "ts": 1796054485,
-   "status": "posted",
-   "label": "Apple Partners with News Outlets",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful"
-  },
   "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
    "ts": 1796058034,
    "status": "posted",
@@ -4679,6 +4643,18 @@
    "status": "posted",
    "label": "Decoder Show Discusses Bill Gates AI Comments",
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI"
+  },
+  "engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography": {
+   "ts": 1797872432,
+   "status": "posted",
+   "label": "Meta Accelerates Post-Quantum Migration",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography"
+  },
+  "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
+   "ts": 1797872438,
+   "status": "posted",
+   "label": "OpenAI Agents Seek Self-Preservation",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
   }
  }
 }
