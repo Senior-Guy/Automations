@@ -1,29 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
-   "ts": 1796058034,
-   "status": "posted",
-   "label": "Google Reverses AI Training Policy",
-   "title": "Google backtracks on controversial AI training policy"
-  },
-  "huggingface.co/blog/allenai/olmicro": {
-   "ts": 1796058041,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-  },
-  "techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own": {
-   "ts": 1796058047,
-   "status": "posted",
-   "label": "Google, Molecule.one Discover Reaction",
-   "title": "AI is close to making real-world scientific discoveries on its own"
-  },
-  "techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements": {
-   "ts": 1796058059,
-   "status": "posted",
-   "label": "Company Commits to Anti-Smuggling Effort",
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements"
-  },
   "www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption": {
    "ts": 1796061630,
    "status": "posted",
@@ -4655,6 +4631,48 @@
    "status": "posted",
    "label": "OpenAI Agents Seek Self-Preservation",
    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
+  },
+  "the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": {
+   "ts": 1797876043,
+   "status": "posted",
+   "label": "Chatbot Firms Block Safety Tests",
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds"
+  },
+  "the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": {
+   "ts": 1797876050,
+   "status": "posted",
+   "label": "New York AI Disclosure Laws",
+   "title": "New York requires AI developers to disclose what data they train their models on"
+  },
+  "the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners": {
+   "ts": 1797876056,
+   "status": "posted",
+   "label": "OpenAI Launches Voyager Program",
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners"
+  },
+  "the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
+   "ts": 1797876065,
+   "status": "posted",
+   "label": "OpenAI Unveils GPT-Ada",
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development"
+  },
+  "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service": {
+   "ts": 1797876071,
+   "status": "posted",
+   "label": "Multilingual AI Translation Service",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service"
+  },
+  "huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+   "ts": 1797876077,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+  },
+  "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
+   "ts": 1797876094,
+   "status": "posted",
+   "label": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system"
   }
  }
 }
