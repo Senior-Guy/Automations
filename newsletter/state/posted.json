@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai": {
-   "ts": 1796036432,
-   "status": "posted",
-   "label": "AI's Opaque Impact on Science",
-   "title": "AI learns from us. How can we learn from AI?"
-  },
   "huggingface.co/blog/arm/edge-ai-in-wonderland": {
    "ts": 1796040030,
    "status": "posted",
@@ -4709,6 +4703,18 @@
    "status": "posted",
    "label": "Huawei Unveils Atlas 950 Model",
    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+  },
+  "www.wired.com/story/expired-tired-wired-why-people-hate-data-centers": {
+   "ts": 1797854442,
+   "status": "posted",
+   "label": "AI Gods Threaten Data Centers",
+   "title": "Why People Hate Data Centers This Time Around"
+  },
+  "www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo": {
+   "ts": 1797854449,
+   "status": "posted",
+   "label": "Jensen Huang Defies CEO Resignation Norm",
+   "title": "2026 Was the Year of ‘Too Big to Fire’"
   }
  }
 }
