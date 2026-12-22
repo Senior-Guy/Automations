@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": {
-   "ts": 1796115631,
-   "status": "posted",
-   "label": "Soket AI Funding Round",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions"
-  },
-  "techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
-   "ts": 1796115638,
-   "status": "posted",
-   "label": "Aries Secures Funding for Larger Acquisitions",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
-  },
   "the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness": {
    "ts": 1796121731,
    "status": "posted",
@@ -4697,6 +4685,12 @@
    "status": "posted",
    "label": "Meta Launches Muse Network",
    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
+  },
+  "the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": {
+   "ts": 1797933640,
+   "status": "posted",
+   "label": "Anthropic Claims Software Singularity",
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived"
   }
  }
 }
