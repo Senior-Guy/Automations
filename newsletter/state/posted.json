@@ -1,41 +1,5 @@
 {
  "items": {
-  "www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": {
-   "ts": 1796126433,
-   "status": "posted",
-   "label": "Valve Cancels February Next Fest",
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop"
-  },
-  "www.wired.com/story/blade-runner-2099-behind-the-scenes": {
-   "ts": 1796126440,
-   "status": "posted",
-   "label": "Blade Runner 2099 Visual Style",
-   "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds"
-  },
-  "www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099": {
-   "ts": 1796126447,
-   "status": "posted",
-   "label": "Blade Runner 2099 Casting Announcement",
-   "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo"
-  },
-  "the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral": {
-   "ts": 1796130035,
-   "status": "posted",
-   "label": "Nvidia Unveils Kyber Galaxy",
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral"
-  },
-  "the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously": {
-   "ts": 1796130042,
-   "status": "posted",
-   "label": "OpenAI Codex Gains Desktop Control",
-   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously"
-  },
-  "www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization": {
-   "ts": 1796130048,
-   "status": "posted",
-   "label": "Enterprise Networks Strained by AI",
-   "title": "Raising the stakes for enterprise networks with AI modernization"
-  },
   "the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss": {
    "ts": 1796133632,
    "status": "posted",
@@ -4709,6 +4673,18 @@
    "status": "posted",
    "label": "2026 Box Office Hits Contrast Social Media",
    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them"
+  },
+  "www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "ts": 1797948037,
+   "status": "posted",
+   "label": "Google AI Search Cuts Publisher Traffic",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites"
+  },
+  "techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed": {
+   "ts": 1797948046,
+   "status": "posted",
+   "label": "Meta Muse Antitrust Challenge",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
   }
  }
 }
