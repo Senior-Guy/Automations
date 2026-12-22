@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss": {
-   "ts": 1796133632,
-   "status": "posted",
-   "label": "OpenAI Funding Round Stalls",
-   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss"
-  },
-  "www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response": {
-   "ts": 1796133639,
-   "status": "posted",
-   "label": "AI Agents Raise New Security Risks",
-   "title": "Securing the enterprise with AI detection and response"
-  },
   "techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
    "ts": 1796137236,
    "status": "posted",
@@ -4685,6 +4673,36 @@
    "status": "posted",
    "label": "Meta Muse Antitrust Challenge",
    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+  },
+  "deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+   "ts": 1797951641,
+   "status": "posted",
+   "label": "DeepMind Security Agent Assessment",
+   "title": "Bringing real-time security oversight to AI agents"
+  },
+  "the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company": {
+   "ts": 1797951647,
+   "status": "posted",
+   "label": "Anthropic Filters Data Against Claude",
+   "title": "Anthropic filters out select training data that could turn Claude against the company"
+  },
+  "the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct": {
+   "ts": 1797951653,
+   "status": "posted",
+   "label": "Instinct Brings Alexa Shopping to Chat",
+   "title": "Amazon opens its product catalog to AI assistant Instinct"
+  },
+  "techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": {
+   "ts": 1797951659,
+   "status": "posted",
+   "label": "AI Labs Restrict Cryptanalysis",
+   "title": "Are we in the middle of the next crypto war?"
+  },
+  "the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens": {
+   "ts": 1797951665,
+   "status": "posted",
+   "label": "Moonshot Kimi K3.2 Flash Pricing",
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens"
   }
  }
 }
