@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness": {
-   "ts": 1796121731,
-   "status": "posted",
-   "label": "Anthropic Models Threaten Lattice Crypto",
-   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness"
-  },
-  "www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
-   "ts": 1796121737,
-   "status": "posted",
-   "label": "Anthropic Lattice Crypto Breakthrough",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
-  },
   "www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": {
    "ts": 1796126433,
    "status": "posted",
@@ -4691,6 +4679,24 @@
    "status": "posted",
    "label": "Anthropic Claims Software Singularity",
    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived"
+  },
+  "www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered": {
+   "ts": 1797937236,
+   "status": "posted",
+   "label": "Autonomous AI Scientists Emerging",
+   "title": "AI in science: 5 existential questions, answered"
+  },
+  "news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": {
+   "ts": 1797937242,
+   "status": "posted",
+   "label": "AI Optimizes Hydrogen Electrolyzers",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production"
+  },
+  "www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+   "ts": 1797937248,
+   "status": "posted",
+   "label": "Meta Launches Muse Network",
+   "title": "Meta Muses can now talk to each other"
   }
  }
 }
