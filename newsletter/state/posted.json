@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses": {
-   "ts": 1796151639,
-   "status": "posted",
-   "label": "Google Plans Personal AI Search Agent",
-   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
-  },
-  "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": {
-   "ts": 1796151646,
-   "status": "posted",
-   "label": "OpenAI, Anthropic Show Lower Cheating",
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
-  },
-  "developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": {
-   "ts": 1796151654,
-   "status": "posted",
-   "label": "AI Agents Strain Enterprise Data",
-   "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture"
-  },
-  "developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": {
-   "ts": 1796151661,
-   "status": "posted",
-   "label": "Integrated Sensing Boosts 5G",
-   "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks"
-  },
-  "the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards": {
-   "ts": 1796155226,
-   "status": "posted",
-   "label": "UK AI Institute Issues Warning",
-   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
-  },
   "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
    "ts": 1796155232,
    "status": "posted",
@@ -4613,6 +4583,48 @@
    "status": "posted",
    "label": "Claude Improves Patch Writing",
    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report"
+  },
+  "openai.com/index/chatgpt-financial-services-updates": {
+   "ts": 1797969644,
+   "status": "posted",
+   "label": "ChatGPT Financial Services GPT-6.3 Astra",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+  },
+  "the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": {
+   "ts": 1797969650,
+   "status": "posted",
+   "label": "Anthropic AI Agents Handle Half Research",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work"
+  },
+  "the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+   "ts": 1797969656,
+   "status": "posted",
+   "label": "OpenAI Launches GPT-6.2 Cyber",
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "ts": 1797969661,
+   "status": "posted",
+   "label": "OpenAI, Anthropic Claim Math Breakthroughs",
+   "title": "Mathematicians challenge OpenAI to show its receipts"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge": {
+   "ts": 1797969670,
+   "status": "posted",
+   "label": "AWS-SAP Low-Resource Code Gains",
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge"
+  },
+  "aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": {
+   "ts": 1797969681,
+   "status": "posted",
+   "label": "Harvey Legal AI Connector",
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+  },
+  "the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports": {
+   "ts": 1797969697,
+   "status": "posted",
+   "label": "ECB Calls for EU Cyber Agency",
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
   }
  }
 }
