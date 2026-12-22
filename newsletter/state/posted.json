@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
-   "ts": 1796083241,
-   "status": "posted",
-   "label": "Anthropic Cryptography Incident Alert",
-   "title": "A mystery cybersecurity paper is sowing panic in the AI world"
-  },
-  "www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code": {
-   "ts": 1796108441,
-   "status": "posted",
-   "label": "Claude-BugHunter Skill Bundle Released",
-   "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code"
-  },
   "techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": {
    "ts": 1796115631,
    "status": "posted",
@@ -4697,6 +4685,18 @@
    "status": "posted",
    "label": "Congress Advances Chip Export Bills",
    "title": "Nvidia scandal propels Congress to crack down on chip exports"
+  },
+  "the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware": {
+   "ts": 1797930041,
+   "status": "posted",
+   "label": "Malware Infiltrates AI Skills Directory",
+   "title": "Around 9,100 malicious skills trick AI agents into installing malware"
+  },
+  "the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans": {
+   "ts": 1797930047,
+   "status": "posted",
+   "label": "Meta Launches Muse Network",
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans"
   }
  }
 }
