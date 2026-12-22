@@ -1,23 +1,5 @@
 {
  "items": {
-  "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
-   "ts": 1796155232,
-   "status": "posted",
-   "label": "Anthropic AI Paper Theoretical Attack",
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
-  },
-  "developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx": {
-   "ts": 1796155239,
-   "status": "posted",
-   "label": "Agentic AI Security Challenges",
-   "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX"
-  },
-  "developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": {
-   "ts": 1796155250,
-   "status": "posted",
-   "label": "NVIDIA Expands Space AI Platform",
-   "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents"
-  },
   "the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them": {
    "ts": 1796158834,
    "status": "posted",
@@ -4625,6 +4607,18 @@
    "status": "posted",
    "label": "ECB Calls for EU Cyber Agency",
    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+  },
+  "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": {
+   "ts": 1797973234,
+   "status": "posted",
+   "label": "AI Agents Lack Feelings",
+   "title": "AI agents are asking questions about their consciousness"
+  },
+  "news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222": {
+   "ts": 1797973240,
+   "status": "posted",
+   "label": "MIT Named NAI Fellows",
+   "title": "MIT community members elected to the National Academy of Inventors for 2026"
   }
  }
 }
