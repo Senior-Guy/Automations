@@ -1,23 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
-   "ts": 1796137236,
-   "status": "posted",
-   "label": "Anthropic Claude Joins AWS AI Factories",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time"
-  },
-  "techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": {
-   "ts": 1796137245,
-   "status": "posted",
-   "label": "Startup Launches Breath‑Testing Device",
-   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
-  },
-  "www.wired.com/story/youtube-year-end-recaps-generative-ai": {
-   "ts": 1796137257,
-   "status": "posted",
-   "label": "YouTube AI Narrative Tool",
-   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal"
-  },
   "www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network": {
    "ts": 1796140838,
    "status": "posted",
@@ -4703,6 +4685,18 @@
    "status": "posted",
    "label": "Moonshot Kimi K3.2 Flash Pricing",
    "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens"
+  },
+  "research.google/blog/embedding-free-topic-discovery-in-google-shopping": {
+   "ts": 1797955244,
+   "status": "posted",
+   "label": "Google Research Machine Intelligence",
+   "title": "Embedding-free topic discovery in Google Shopping"
+  },
+  "techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar": {
+   "ts": 1797955250,
+   "status": "posted",
+   "label": "Meta AI Social Agent Vision",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar"
   }
  }
 }
