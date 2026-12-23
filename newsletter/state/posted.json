@@ -1,29 +1,5 @@
 {
  "items": {
-  "openai.com/index/the-demand-for-frontier-intelligence": {
-   "ts": 1796245249,
-   "status": "posted",
-   "label": "OpenAI Studies Business Model Adoption",
-   "title": "The demand for frontier intelligence"
-  },
-  "the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake": {
-   "ts": 1796245256,
-   "status": "posted",
-   "label": "George Hotz Says AI Outcodes Him",
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake"
-  },
-  "techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity": {
-   "ts": 1796245267,
-   "status": "posted",
-   "label": "Senator Warns as Huang Testifies",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
-  },
-  "www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026": {
-   "ts": 1796245273,
-   "status": "posted",
-   "label": "Generative Recommender Systems 2026",
-   "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving"
-  },
   "www.wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
    "ts": 1796259641,
    "status": "posted",
@@ -4475,6 +4451,12 @@
    "status": "posted",
    "label": "Anthropic's Shadow Company of AI Agents",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
+  },
+  "aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
+   "ts": 1798063243,
+   "status": "posted",
+   "label": "Seattle AWS Quick Meetup Highlights",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
   }
  }
 }
