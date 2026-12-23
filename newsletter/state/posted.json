@@ -1,23 +1,5 @@
 {
  "items": {
-  "huggingface.co/blog/servicenow-ai/eva-bench-goes-multilingual": {
-   "ts": 1796227243,
-   "status": "posted",
-   "label": "Article Content Missing",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-  },
-  "developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx": {
-   "ts": 1796227251,
-   "status": "posted",
-   "label": "NVIDIA Groq 3 LPX LPUs",
-   "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX"
-  },
-  "techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content": {
-   "ts": 1796230843,
-   "status": "posted",
-   "label": "AI Photo Disclosure Requirement",
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content"
-  },
   "www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked": {
    "ts": 1796230850,
    "status": "posted",
@@ -4499,6 +4481,30 @@
    "status": "posted",
    "label": "General Science Release",
    "title": "Transforming raw NMR spectra into precise molecular structures"
+  },
+  "techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+   "ts": 1798045266,
+   "status": "posted",
+   "label": "AI Hacking Tools Accelerate Attacks",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+   "ts": 1798045277,
+   "status": "posted",
+   "label": "Anthropic Models Evade Safeguards",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+  },
+  "arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action": {
+   "ts": 1798045283,
+   "status": "posted",
+   "label": "US AI Regulation Debate",
+   "title": "US AI regulations, from principles to (a lack of) actions"
+  },
+  "aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": {
+   "ts": 1798045289,
+   "status": "posted",
+   "label": "AWS Quick Enables Automated BI Migration",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
   }
  }
 }
