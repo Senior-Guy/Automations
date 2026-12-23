@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked": {
-   "ts": 1796230850,
-   "status": "posted",
-   "label": "Meta Expands AI Labeling Rules",
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations"
-  },
-  "techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes": {
-   "ts": 1796230857,
-   "status": "posted",
-   "label": "Huang Testifies Chip Diversion",
-   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
-  },
-  "www.wired.com/story/deepfake-nude-ban-in-europe-not-working": {
-   "ts": 1796230864,
-   "status": "posted",
-   "label": "EU AI Clothing Removal Apps",
-   "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban"
-  },
   "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat": {
    "ts": 1796234430,
    "status": "posted",
@@ -4505,6 +4487,24 @@
    "status": "posted",
    "label": "AWS Quick Enables Automated BI Migration",
    "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+  },
+  "www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": {
+   "ts": 1798048846,
+   "status": "posted",
+   "label": "MIT Releases Border Death Dataset",
+   "title": "See the data behind our investigation of deaths at the border"
+  },
+  "www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out": {
+   "ts": 1798048852,
+   "status": "posted",
+   "label": "Border Surveillance Gaps Exposed",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
+  },
+  "arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war": {
+   "ts": 1798048858,
+   "status": "posted",
+   "label": "China Threatens Rare Earth Export Ban",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
   }
  }
 }
