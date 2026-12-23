@@ -1,47 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers": {
-   "ts": 1796223632,
-   "status": "posted",
-   "label": "OpenAI Dots Agents Launch Europe",
-   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
-  },
-  "techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus": {
-   "ts": 1796223639,
-   "status": "posted",
-   "label": "OpenAI Updates ChatGPT App",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus"
-  },
-  "techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
-   "ts": 1796223651,
-   "status": "posted",
-   "label": "Anthropic Claude Joins AWS AI Factories",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": {
-   "ts": 1796223659,
-   "status": "posted",
-   "label": "OpenAI Dots Now on Plus",
-   "title": "OpenAI just dropped the cost of Dots by $80 a month"
-  },
-  "www.marktechpost.com/2026/12/02/cheaper-aws-alternatives": {
-   "ts": 1796223666,
-   "status": "posted",
-   "label": "Cheapest AWS Alternatives 2026",
-   "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost"
-  },
-  "the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon": {
-   "ts": 1796227231,
-   "status": "posted",
-   "label": "George Hotz Declares AI Superior",
-   "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon"
-  },
-  "huggingface.co/blog/allenai/molmoweb2": {
-   "ts": 1796227237,
-   "status": "posted",
-   "label": "Article Content Missing",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-  },
   "huggingface.co/blog/servicenow-ai/eva-bench-goes-multilingual": {
    "ts": 1796227243,
    "status": "posted",
@@ -4517,6 +4475,30 @@
    "status": "posted",
    "label": "Friend AI Pendant Premium Pricing",
    "title": "Friend’s AI pendant is now $999 per month"
+  },
+  "the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio": {
+   "ts": 1798041653,
+   "status": "posted",
+   "label": "Google Open-Sources GemJam Music Skills",
+   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+   "ts": 1798041671,
+   "status": "posted",
+   "label": "Anthropic Releases Claude Opus and Sonnet 5.6",
+   "title": "Claude is refusing to do a ton of math now"
+  },
+  "the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": {
+   "ts": 1798041686,
+   "status": "posted",
+   "label": "Boxbox AI Rewrites Its Harness",
+   "title": "Coding agents can pause their own work to rewrite the software that runs them"
+  },
+  "research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": {
+   "ts": 1798041694,
+   "status": "posted",
+   "label": "General Science Release",
+   "title": "Transforming raw NMR spectra into precise molecular structures"
   }
  }
 }
