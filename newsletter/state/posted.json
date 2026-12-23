@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all": {
-   "ts": 1796212832,
-   "status": "posted",
-   "label": "Run AI Models Locally",
-   "title": "AI Has So Many Problems. Local AI Might Solve Them All"
-  },
   "the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior": {
    "ts": 1796216431,
    "status": "posted",
@@ -4565,6 +4559,18 @@
    "status": "posted",
    "label": "Alpha School Launches Timeback Platform",
    "title": "No human in the loop"
+  },
+  "the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses": {
+   "ts": 1798030846,
+   "status": "posted",
+   "label": "Shanghai Subsidizes AI Tokens",
+   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+  },
+  "www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
+   "ts": 1798030851,
+   "status": "posted",
+   "label": "Meta Smart Glasses Privacy Feature",
+   "title": "Meta is glasslighting me on smart glasses privacy"
   }
  }
 }
