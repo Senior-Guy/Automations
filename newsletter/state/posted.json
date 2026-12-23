@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1048416/google-ai-training-settings-search-history": {
-   "ts": 1796166029,
-   "status": "posted",
-   "label": "Google Adds AI Training Opt‑Out",
-   "title": "Google will allow you to opt out of AI training without losing your search history"
-  },
-  "news.mit.edu/2026/children-ai-and-chatbots-1201": {
-   "ts": 1796166035,
-   "status": "posted",
-   "label": "AI Toys and Childhood Ethics",
-   "title": "Children, AI, and chatbots"
-  },
   "techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
    "ts": 1796169643,
    "status": "posted",
@@ -4559,6 +4547,24 @@
    "status": "posted",
    "label": "Self-Correcting Text-to-SQL Agent",
    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock"
+  },
+  "aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+   "ts": 1797984045,
+   "status": "posted",
+   "label": "Zuora Boosts AI Incident Recall",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+  },
+  "aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
+   "ts": 1797984051,
+   "status": "posted",
+   "label": "Nice One Adopts Semantic Search",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
+   "ts": 1797984057,
+   "status": "posted",
+   "label": "Superhuman Settles Expert Review Lawsuit",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
   }
  }
 }
