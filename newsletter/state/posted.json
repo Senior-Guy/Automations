@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat": {
-   "ts": 1796234430,
-   "status": "posted",
-   "label": "Human Role in Coding Agents",
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
-  },
-  "developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b": {
-   "ts": 1796234436,
-   "status": "posted",
-   "label": "NVIDIA Releases New CodonFM Models",
-   "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B"
-  },
   "the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof": {
    "ts": 1796238038,
    "status": "posted",
@@ -4505,6 +4493,18 @@
    "status": "posted",
    "label": "China Threatens Rare Earth Export Ban",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+  },
+  "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
+   "ts": 1798052434,
+   "status": "posted",
+   "label": "Anthropic Operates Tens of Thousands",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+  },
+  "arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts": {
+   "ts": 1798052440,
+   "status": "posted",
+   "label": "AI-Generated Tribunal Complaints Surge",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
   }
  }
 }
