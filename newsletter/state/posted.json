@@ -1,35 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
-   "ts": 1796169643,
-   "status": "posted",
-   "label": "Nvidia CEO Jensen Huang Resigns",
-   "title": "The unfolding Jensen Huang scandal: a timeline"
-  },
-  "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
-   "ts": 1796169650,
-   "status": "posted",
-   "label": "Claude App for Apple Watch",
-   "title": "You can now use Claude by talking to your Apple Watch"
-  },
-  "www.marktechpost.com/2026/12/01/10-best-ai-gateways": {
-   "ts": 1796187637,
-   "status": "posted",
-   "label": "Top AI Gateways 2026",
-   "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked"
-  },
-  "www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model": {
-   "ts": 1796194830,
-   "status": "posted",
-   "label": "Amazon Releases Ergo Model",
-   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding"
-  },
-  "www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response": {
-   "ts": 1796194836,
-   "status": "posted",
-   "label": "Google DeepMind Launches CellGemma",
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response"
-  },
   "www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows": {
    "ts": 1796201292,
    "status": "posted",
@@ -4565,6 +4535,12 @@
    "status": "posted",
    "label": "Superhuman Settles Expert Review Lawsuit",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
+  },
+  "www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place": {
+   "ts": 1798012857,
+   "status": "posted",
+   "label": "Estonia Plans 2027 Anti-Russia Measures",
+   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place"
   }
  }
 }
