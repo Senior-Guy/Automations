@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows": {
-   "ts": 1796201292,
-   "status": "posted",
-   "label": "Prior Labs Unveils TabPFN-4",
-   "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass"
-  },
   "www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all": {
    "ts": 1796212832,
    "status": "posted",
@@ -4541,6 +4535,12 @@
    "status": "posted",
    "label": "Estonia Plans 2027 Anti-Russia Measures",
    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place"
+  },
+  "the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses": {
+   "ts": 1798019284,
+   "status": "posted",
+   "label": "Stanford Verifies Claude Conjecture",
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses"
   }
  }
 }
