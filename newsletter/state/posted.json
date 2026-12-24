@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
-   "ts": 1796259641,
-   "status": "posted",
-   "label": "UN Complaint Targets OpenAI Emissions",
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions"
-  },
   "techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": {
    "ts": 1796266841,
    "status": "posted",
@@ -4469,6 +4463,12 @@
    "status": "posted",
    "label": "HPE Deploys AI Semantic Layer on AWS Quick",
    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
+  },
+  "aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": {
+   "ts": 1798077641,
+   "status": "posted",
+   "label": "Amazon Bedrock Adds Third-Party Guardrails",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
   }
  }
 }
