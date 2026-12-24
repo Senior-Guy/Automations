@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents": {
-   "ts": 1796313649,
-   "status": "posted",
-   "label": "Dew Launches AI Browser",
-   "title": "Dew’s new web browser is an Arc alternative with AI agents"
-  },
-  "www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": {
-   "ts": 1796313656,
-   "status": "posted",
-   "label": "Bitcoin Drops After PQC Shift",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks"
-  },
-  "huggingface.co/blog/allenai/molmo3": {
-   "ts": 1796313664,
-   "status": "posted",
-   "label": "No Article Content",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
-  },
-  "www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps": {
-   "ts": 1796313672,
-   "status": "posted",
-   "label": "Zocdoc Embraces AI Agents",
-   "title": "The head of Zocdoc is preparing for a world without websites"
-  },
-  "techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties": {
-   "ts": 1796313678,
-   "status": "posted",
-   "label": "Warren Criticizes Nvidia CEO",
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
-  },
-  "developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo": {
-   "ts": 1796313685,
-   "status": "posted",
-   "label": "NVIDIA Extends Alpamayo Robotics",
-   "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo"
-  },
   "techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025": {
    "ts": 1796317230,
    "status": "posted",
@@ -4475,6 +4439,18 @@
    "status": "posted",
    "label": "AI Assistants Integrated with Things",
    "title": "Popular to-do app Things now works with ChatGPT and Claude"
+  },
+  "news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224": {
+   "ts": 1798131629,
+   "status": "posted",
+   "label": "COP31 Attendance Hits Record",
+   "title": "MIT at COP31: Progress beyond the negotiating table"
+  },
+  "techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
+   "ts": 1798131634,
+   "status": "posted",
+   "label": "Tech Industry Eccentricities Diminish",
+   "title": "Why tech made us feel insane this year"
   }
  }
 }
