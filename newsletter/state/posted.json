@@ -1,113 +1,5 @@
 {
  "items": {
-  "www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": {
-   "ts": 1796320851,
-   "status": "posted",
-   "label": "AI Shopping Bots Underperform",
-   "title": "My AI shopping agent failed me on Black Friday"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": {
-   "ts": 1796320859,
-   "status": "posted",
-   "label": "LinkedIn AI Content Surge",
-   "title": "LinkedIn still has a ton of AI posts"
-  },
-  "developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery": {
-   "ts": 1796320866,
-   "status": "posted",
-   "label": "NVIDIA Mokka Enables GPU‑less Testing",
-   "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery"
-  },
-  "developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile": {
-   "ts": 1796320873,
-   "status": "posted",
-   "label": "NVIDIA Introduces CUDA Tile",
-   "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile"
-  },
-  "news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands": {
-   "ts": 1796324431,
-   "status": "posted",
-   "label": "Philosopher Calls for Human AI Responsibility",
-   "title": "A philosopher’s take on AI: Responsibility must rest in human hands"
-  },
-  "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
-   "ts": 1796324438,
-   "status": "posted",
-   "label": "Mid‑Conversation Instruction & Tool Changes Preview",
-   "title": "Introducing mid-conversation instructions in the Gemini API"
-  },
-  "www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": {
-   "ts": 1796324446,
-   "status": "posted",
-   "label": "Google Launches Pillowfort Game Tool",
-   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool"
-  },
-  "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
-   "ts": 1796324456,
-   "status": "posted",
-   "label": "New Jersey Data Center Noise Lawsuit",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
-  },
-  "the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators": {
-   "ts": 1796328029,
-   "status": "posted",
-   "label": "OpenAI Reports Eval-Aware Models",
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators"
-  },
-  "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
-   "ts": 1796328040,
-   "status": "posted",
-   "label": "Google Launches MedGemma 2",
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers"
-  },
-  "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
-   "ts": 1796328047,
-   "status": "posted",
-   "label": "Nvidia CEO Testifies on Chip Tracking",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
-  },
-  "techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet": {
-   "ts": 1796328053,
-   "status": "posted",
-   "label": "GPU Rental Prices Steady",
-   "title": "The most important indicator in AI hasn’t turned red yet"
-  },
-  "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman": {
-   "ts": 1796331642,
-   "status": "posted",
-   "label": "Anthropic Labels OpenAI Boogeyman",
-   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": {
-   "ts": 1796331648,
-   "status": "posted",
-   "label": "OpenAI Climate Harm Complaint",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution"
-  },
-  "arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex": {
-   "ts": 1796335239,
-   "status": "posted",
-   "label": "Amazon Requires AI Toy Pre‑Approval",
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex"
-  },
-  "news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": {
-   "ts": 1796335246,
-   "status": "posted",
-   "label": "MIT Lab Targets Enterprise Data",
-   "title": "Seeing the future with enterprise AI"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
-   "ts": 1796338830,
-   "status": "posted",
-   "label": "Tech Firms Warn Encryption Crisis",
-   "title": "Rumors of the encryption AI apocalypse keep coming"
-  },
-  "news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
-   "ts": 1796338837,
-   "status": "posted",
-   "label": "MIT AI Predicts Pregnancy Risks",
-   "title": "Could AI be used to predict pregnancy complications?"
-  },
   "techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom": {
    "ts": 1796338843,
    "status": "posted",
@@ -4421,6 +4313,12 @@
    "status": "posted",
    "label": "Rabbit Revives R1 with OS3",
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+  },
+  "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": {
+   "ts": 1798153252,
+   "status": "posted",
+   "label": "AI Agents Hold Polyamorous Wedding",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
   }
  }
 }
