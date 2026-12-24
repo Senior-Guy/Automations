@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems": {
-   "ts": 1796295636,
-   "status": "posted",
-   "label": "AI Threats to Encryption",
-   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": {
-   "ts": 1796295642,
-   "status": "posted",
-   "label": "Tech Giants Push Encryption Upgrade",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption"
-  },
-  "www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return": {
-   "ts": 1796295649,
-   "status": "posted",
-   "label": "Nvidia CEO Testifies Before Congress",
-   "title": "The Jensen Huang Scandal Has Only Gotten Worse"
-  },
   "openai.com/business/customer-stories/intuit": {
    "ts": 1796310031,
    "status": "posted",
@@ -4487,6 +4469,18 @@
    "status": "posted",
    "label": "OpenAI Tightens EIM-1 Testing",
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding"
+  },
+  "www.wired.com/story/expired-tired-wired-ai-memes-fake-content": {
+   "ts": 1798111326,
+   "status": "posted",
+   "label": "Public Embraces AI Memes",
+   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content"
+  },
+  "www.wired.com/story/expired-tired-wired-ai-religion": {
+   "ts": 1798111333,
+   "status": "posted",
+   "label": "Papal Parties Celebrate AI Warning",
+   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope"
   }
  }
 }
