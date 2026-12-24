@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025": {
-   "ts": 1796317230,
-   "status": "posted",
-   "label": "Nvidia Halts Megaspeed Chip Supply",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025"
-  },
-  "www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
-   "ts": 1796317238,
-   "status": "posted",
-   "label": "Amazon Restricts AI Toy Sales",
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives"
-  },
-  "techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup": {
-   "ts": 1796317245,
-   "status": "posted",
-   "label": "Aikido Revenue Surges 400%",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
-  },
-  "www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model": {
-   "ts": 1796317251,
-   "status": "posted",
-   "label": "NVIDIA Releases CodonFM 5B Models",
-   "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model"
-  },
-  "research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": {
-   "ts": 1796320836,
-   "status": "posted",
-   "label": "Google Research Generative AI",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers"
-  },
-  "techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says": {
-   "ts": 1796320843,
-   "status": "posted",
-   "label": "Nvidia CEO Resignation Testimony",
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says"
-  },
   "www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": {
    "ts": 1796320851,
    "status": "posted",
@@ -4451,6 +4415,12 @@
    "status": "posted",
    "label": "Tech Industry Eccentricities Diminish",
    "title": "Why tech made us feel insane this year"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+   "ts": 1798135263,
+   "status": "posted",
+   "label": "Rabbit Revives R1 with OS3",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
   }
  }
 }
