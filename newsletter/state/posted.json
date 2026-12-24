@@ -4475,6 +4475,18 @@
    "status": "posted",
    "label": "Mathematicians Boycott Anthropic Researcher",
    "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\""
+  },
+  "www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock": {
+   "ts": 1798110035,
+   "status": "posted",
+   "label": "Claude Organizes AI History Conference",
+   "title": "AI is giving people an extreme case of future shock"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "ts": 1798110041,
+   "status": "posted",
+   "label": "OpenAI Tightens EIM-1 Testing",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding"
   }
  }
 }
