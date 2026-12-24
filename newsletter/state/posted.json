@@ -4499,6 +4499,18 @@
    "status": "posted",
    "label": "SpaceX Orbital Data Center Plan",
    "title": "The night sky is not your server farm"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+   "ts": 1798120836,
+   "status": "posted",
+   "label": "Meta Employees Admit Content Disintermediation",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+  },
+  "www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness": {
+   "ts": 1798120841,
+   "status": "posted",
+   "label": "Microsoft Releases Agensh 1.5",
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost"
   }
  }
 }
