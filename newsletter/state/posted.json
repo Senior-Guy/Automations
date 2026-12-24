@@ -1,23 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": {
-   "ts": 1796266841,
-   "status": "posted",
-   "label": "OpenAI Retains Cursor",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX"
-  },
-  "huggingface.co/blog/qvac/visionpsy2-blog": {
-   "ts": 1796277637,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-  },
-  "www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent": {
-   "ts": 1796281230,
-   "status": "posted",
-   "label": "Ai2 Releases MolmoWeb 2",
-   "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL"
-  },
   "www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning": {
    "ts": 1796288431,
    "status": "posted",
@@ -4469,6 +4451,18 @@
    "status": "posted",
    "label": "Amazon Bedrock Adds Third-Party Guardrails",
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+  },
+  "www.marktechpost.com/2026/12/23/google-gemini-helium-release": {
+   "ts": 1798095642,
+   "status": "posted",
+   "label": "Google DeepMind Launches Gemini Helium",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50"
+  },
+  "www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release": {
+   "ts": 1798095648,
+   "status": "posted",
+   "label": "OpenAI Unveils GPT-6.2 Cyber",
+   "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus"
   }
  }
 }
