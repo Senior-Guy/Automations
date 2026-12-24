@@ -4463,6 +4463,12 @@
    "status": "posted",
    "label": "Altman Says AI Models Surpass Humans",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
+   "ts": 1798070449,
+   "status": "posted",
+   "label": "HPE Deploys AI Semantic Layer on AWS Quick",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
   }
  }
 }
