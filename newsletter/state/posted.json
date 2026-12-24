@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning": {
-   "ts": 1796288431,
-   "status": "posted",
-   "label": "NVIDIA Open‑Sources Kumo Engine",
-   "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases"
-  },
   "the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems": {
    "ts": 1796295636,
    "status": "posted",
@@ -4469,6 +4463,18 @@
    "status": "posted",
    "label": "ChatGPT and Codex Generate Stereo Audio",
    "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
+  },
+  "the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
+   "ts": 1798106443,
+   "status": "posted",
+   "label": "Altman Calls for AI Oversight Agency",
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI"
+  },
+  "the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop": {
+   "ts": 1798106449,
+   "status": "posted",
+   "label": "Mathematicians Boycott Anthropic Researcher",
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\""
   }
  }
 }
