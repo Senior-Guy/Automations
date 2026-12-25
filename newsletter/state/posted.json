@@ -1,17 +1,5 @@
 {
  "items": {
-  "engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
-   "ts": 1796410826,
-   "status": "posted",
-   "label": "Meta Long Memory Search",
-   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
-  },
-  "www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
-   "ts": 1796410832,
-   "status": "posted",
-   "label": "Trump Meets Nvidia CEO",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?"
-  },
   "the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets": {
    "ts": 1796414427,
    "status": "posted",
@@ -4181,6 +4169,12 @@
    "status": "posted",
    "label": "Nvidia Open-Sources nano-code2video",
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
+  },
+  "the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": {
+   "ts": 1798228829,
+   "status": "posted",
+   "label": "FlashCUA Toolkit Unveiled",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
   }
  }
 }
