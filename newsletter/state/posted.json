@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model": {
-   "ts": 1796374833,
-   "status": "posted",
-   "label": "Google Launches MedGemma 2",
-   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling"
-  },
   "the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor": {
    "ts": 1796382042,
    "status": "posted",
@@ -4289,6 +4283,12 @@
    "status": "posted",
    "label": "Google DeepMind MultiVerse Benchmark",
    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+  },
+  "the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows": {
+   "ts": 1798196438,
+   "status": "posted",
+   "label": "Alibaba Tests AI Meeting Editing",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows"
   }
  }
 }
