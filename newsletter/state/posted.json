@@ -1,71 +1,5 @@
 {
  "items": {
-  "the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them": {
-   "ts": 1796400049,
-   "status": "posted",
-   "label": "Gates Predicts AI Cyberattack Surge",
-   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
-  },
-  "huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model": {
-   "ts": 1796400055,
-   "status": "posted",
-   "label": "No Article Content",
-   "title": "Ash: a leading Physical AI model built for the edge"
-  },
-  "aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": {
-   "ts": 1796400061,
-   "status": "posted",
-   "label": "AWS Quick Usage Data Setup",
-   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
-  },
-  "openai.com/index/expanding-ai-access-california-government": {
-   "ts": 1796403214,
-   "status": "posted",
-   "label": "California Agencies Get Discounted ChatGPT",
-   "title": "Expanding AI access for California’s public servants"
-  },
-  "research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
-   "ts": 1796403226,
-   "status": "posted",
-   "label": "Google Research General Science",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales"
-  },
-  "developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
-   "ts": 1796403235,
-   "status": "posted",
-   "label": "Introducing Tensor Flop Utilization",
-   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization"
-  },
-  "www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model": {
-   "ts": 1796403633,
-   "status": "posted",
-   "label": "Mistral Launches Crashtral Model",
-   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model"
-  },
-  "the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": {
-   "ts": 1796407232,
-   "status": "posted",
-   "label": "EU and Companies Launch AI Chip Initiative",
-   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China"
-  },
-  "the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": {
-   "ts": 1796407250,
-   "status": "posted",
-   "label": "Black Forest Labs Launches FLUX 3.1",
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015"
-  },
-  "the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model": {
-   "ts": 1796407258,
-   "status": "posted",
-   "label": "Hugging Face Fall Report",
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model"
-  },
-  "developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
-   "ts": 1796407265,
-   "status": "posted",
-   "label": "Rapid Deployment of Open Models",
-   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models"
-  },
   "engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
    "ts": 1796410826,
    "status": "posted",
@@ -4241,6 +4175,12 @@
    "status": "posted",
    "label": "ChatGPT Personalizes Search Results",
    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
+  },
+  "the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": {
+   "ts": 1798225239,
+   "status": "posted",
+   "label": "Nvidia Open-Sources nano-code2video",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
   }
  }
 }
