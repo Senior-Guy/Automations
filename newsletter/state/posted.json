@@ -1,41 +1,5 @@
 {
  "items": {
-  "the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets": {
-   "ts": 1796414427,
-   "status": "posted",
-   "label": "Billionaires Boost AI Investments",
-   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets"
-  },
-  "arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society": {
-   "ts": 1796414433,
-   "status": "posted",
-   "label": "AI Regulation Debate Intensifies",
-   "title": "Ars Live: How to make sure AI benefits society"
-  },
-  "techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": {
-   "ts": 1796414440,
-   "status": "posted",
-   "label": "Huang's Capitol Hill Chip Smuggling Attempt",
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
-  },
-  "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls": {
-   "ts": 1796418035,
-   "status": "posted",
-   "label": "Foundation Future Faces Crisis",
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls"
-  },
-  "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
-   "ts": 1796421638,
-   "status": "posted",
-   "label": "OpenAI Evaluator Pilot Faces Complaints",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
-  },
-  "techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": {
-   "ts": 1796425233,
-   "status": "posted",
-   "label": "TSMC Invests $100B in Arizona",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
-  },
   "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
    "ts": 1796432438,
    "status": "posted",
@@ -4175,6 +4139,12 @@
    "status": "posted",
    "label": "FlashCUA Toolkit Unveiled",
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
+  },
+  "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": {
+   "ts": 1798242724,
+   "status": "posted",
+   "label": "AI Researchers Pace-Quitting",
+   "title": "2026 was the year AI pace-quitting became a thing"
   }
  }
 }
