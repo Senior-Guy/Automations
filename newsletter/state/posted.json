@@ -1,47 +1,5 @@
 {
  "items": {
-  "the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor": {
-   "ts": 1796382042,
-   "status": "posted",
-   "label": "Qwen4-35B-A3B Model Released",
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor"
-  },
-  "www.wired.com/story/ai-generated-math-problems-humans-fix-it": {
-   "ts": 1796382048,
-   "status": "posted",
-   "label": "HumanLean AI Math Fact-Checker",
-   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI"
-  },
-  "www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context": {
-   "ts": 1796382055,
-   "status": "posted",
-   "label": "Alibaba Releases Qwen4-35B-A3B",
-   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context"
-  },
-  "the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": {
-   "ts": 1796385625,
-   "status": "posted",
-   "label": "Meta Blocks Unlabeled AI Images",
-   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform"
-  },
-  "the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
-   "ts": 1796385631,
-   "status": "posted",
-   "label": "OpenAI Anthropic Encryption Warning",
-   "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
-  },
-  "the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says": {
-   "ts": 1796385638,
-   "status": "posted",
-   "label": "OpenAI Misses Revenue Forecast",
-   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says"
-  },
-  "www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas": {
-   "ts": 1796385645,
-   "status": "posted",
-   "label": "AI Toy Makers Face Bans",
-   "title": "AI Kids Toys Are Close to Extinction This Christmas"
-  },
   "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
    "ts": 1796389230,
    "status": "posted",
@@ -4289,6 +4247,12 @@
    "status": "posted",
    "label": "Alibaba Tests AI Meeting Editing",
    "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+   "ts": 1798203639,
+   "status": "posted",
+   "label": "Jensen Huang Returns to Nvidia",
+   "title": "Jensen Huang and the dark side of the founder myth"
   }
  }
 }
