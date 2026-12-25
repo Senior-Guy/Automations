@@ -1,29 +1,5 @@
 {
  "items": {
-  "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
-   "ts": 1796389230,
-   "status": "posted",
-   "label": "Chrome to Ban ECDSA P-256",
-   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
-  },
-  "www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
-   "ts": 1796389236,
-   "status": "posted",
-   "label": "AI Video Generates Fake Angles",
-   "title": "Reframing reality"
-  },
-  "www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
-   "ts": 1796392826,
-   "status": "posted",
-   "label": "DoorDash Data Breach Exposes User Info",
-   "title": "DoorDash systems were hacked using ‘automated AI tools’"
-  },
-  "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute": {
-   "ts": 1796392834,
-   "status": "posted",
-   "label": "AI Agents Face Compute Cost",
-   "title": "The biggest obstacle to runaway AI is paying for compute"
-  },
   "the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them": {
    "ts": 1796400049,
    "status": "posted",
@@ -4253,6 +4229,18 @@
    "status": "posted",
    "label": "Jensen Huang Returns to Nvidia",
    "title": "Jensen Huang and the dark side of the founder myth"
+  },
+  "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
+   "ts": 1798210835,
+   "status": "posted",
+   "label": "Dutch Court Bars Meta Glasses",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately"
+  },
+  "the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
+   "ts": 1798210841,
+   "status": "posted",
+   "label": "ChatGPT Personalizes Search Results",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
   }
  }
 }
