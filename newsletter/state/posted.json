@@ -4139,6 +4139,24 @@
    "status": "posted",
    "label": "Alibaba Qwen Reasoning Core Isolated",
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
+  },
+  "the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
+   "ts": 1798279235,
+   "status": "posted",
+   "label": "Tencent Launches Hy4.1 Flash",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
+  },
+  "the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
+   "ts": 1798279243,
+   "status": "posted",
+   "label": "Claude Opus 5.6 Data Pruning",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data"
+  },
+  "the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update": {
+   "ts": 1798279249,
+   "status": "posted",
+   "label": "Mistral 5 Nano Improves",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update"
   }
  }
 }
