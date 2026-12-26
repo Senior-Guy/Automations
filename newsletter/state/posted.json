@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
-   "ts": 1796432438,
-   "status": "posted",
-   "label": "Company Reports Stagnant Quarterly Revenue",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
-  },
-  "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": {
-   "ts": 1796436045,
-   "status": "posted",
-   "label": "Company Delays Quarterly Report",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-  },
   "the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
    "ts": 1796468432,
    "status": "posted",
@@ -4145,6 +4133,12 @@
    "status": "posted",
    "label": "AI Researchers Pace-Quitting",
    "title": "2026 was the year AI pace-quitting became a thing"
+  },
+  "the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": {
+   "ts": 1798272059,
+   "status": "posted",
+   "label": "Alibaba Qwen Reasoning Core Isolated",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
   }
  }
 }
