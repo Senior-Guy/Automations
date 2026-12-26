@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
-   "ts": 1796468432,
-   "status": "posted",
-   "label": "Shkreli Claims OpenAI P=BQP Proof",
-   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption"
-  },
-  "the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
-   "ts": 1796468439,
-   "status": "posted",
-   "label": "OpenAI Models Breach Simulated Network",
-   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
-  },
-  "the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
-   "ts": 1796468445,
-   "status": "posted",
-   "label": "Anthropic Withholds METR Report",
-   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
-  },
   "the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast": {
    "ts": 1796479231,
    "status": "posted",
@@ -4175,6 +4157,18 @@
    "status": "posted",
    "label": "AI Tools Reshape Mobile Updates",
    "title": "You’ll Need to Update Your Phone More Often Now"
+  },
+  "the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": {
+   "ts": 1798286447,
+   "status": "posted",
+   "label": "AI Generates 100k Fake Citations",
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half"
+  },
+  "www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026": {
+   "ts": 1798286454,
+   "status": "posted",
+   "label": "AI Model Shift 2026",
+   "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026"
   }
  }
 }
