@@ -4127,6 +4127,12 @@
    "status": "posted",
    "label": "Study Shows Chatbots Drop Medical Advice",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+  },
+  "the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": {
+   "ts": 1798315237,
+   "status": "posted",
+   "label": "Anthropic Model 7 Capabilities",
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
   }
  }
 }
