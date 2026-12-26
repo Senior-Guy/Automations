@@ -1,59 +1,5 @@
 {
  "items": {
-  "the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast": {
-   "ts": 1796479231,
-   "status": "posted",
-   "label": "Anthropic and OpenAI Model Limits",
-   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
-  },
-  "the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half": {
-   "ts": 1796479238,
-   "status": "posted",
-   "label": "Minimax M4 Matches Kimi",
-   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
-  },
-  "www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic": {
-   "ts": 1796479245,
-   "status": "posted",
-   "label": "Encryption Rumors Debunked",
-   "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
-  },
-  "the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
-   "ts": 1796482828,
-   "status": "posted",
-   "label": "YouTube Cuts AI Song Payouts",
-   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists"
-  },
-  "the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries": {
-   "ts": 1796486435,
-   "status": "posted",
-   "label": "DoorDash AI-Driven Data Breach",
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries"
-  },
-  "www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": {
-   "ts": 1796486441,
-   "status": "posted",
-   "label": "Odyssey CEO Discusses World-Model Robots",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron"
-  },
-  "the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": {
-   "ts": 1796490030,
-   "status": "posted",
-   "label": "Chinese Developers Target Gemini 4",
-   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
-  },
-  "techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
-   "ts": 1796490037,
-   "status": "posted",
-   "label": "Huang Repeats 'I Don't Recall'",
-   "title": "Jensen Huang does not recall"
-  },
-  "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
-   "ts": 1796497225,
-   "status": "posted",
-   "label": "YouTube Limits AI Music Monetization",
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
-  },
   "www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
    "ts": 1796500827,
    "status": "posted",
@@ -4175,6 +4121,12 @@
    "status": "posted",
    "label": "Chatbots Falter on Medical Advice",
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
+  },
+  "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
+   "ts": 1798311636,
+   "status": "posted",
+   "label": "Study Shows Chatbots Drop Medical Advice",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back"
   }
  }
 }
