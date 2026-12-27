@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should": {
-   "ts": 1796558432,
-   "status": "posted",
-   "label": "Pangram AI Detector Accuracy",
-   "title": "Pangram's own CEO says people trust the AI detector more than they should"
-  },
-  "the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world": {
-   "ts": 1796558439,
-   "status": "posted",
-   "label": "Stanford Finds Shared Knowledge Space",
-   "title": "AI models may be building Plato's vision of one shared factual world"
-  },
-  "the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it": {
-   "ts": 1796562028,
-   "status": "posted",
-   "label": "Clay Institute Delays Riemann Prize",
-   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it"
-  },
-  "www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop": {
-   "ts": 1796562035,
-   "status": "posted",
-   "label": "Tidal Removes AI-Generated Songs",
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop"
-  },
-  "the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance": {
-   "ts": 1796569228,
-   "status": "posted",
-   "label": "Claude AI Election Day Politics",
-   "title": "Less news coverage pushed Claude users to seek more voting guidance"
-  },
   "www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
    "ts": 1796576334,
    "status": "posted",
@@ -4139,6 +4109,18 @@
    "status": "posted",
    "label": "Home‑Made AI‑Driven Manufacturing",
    "title": "Vibe Printing Is the Future of Manufacturing"
+  },
+  "the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": {
+   "ts": 1798383653,
+   "status": "posted",
+   "label": "Poisonless Backdoor in Llama-3.1",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+  },
+  "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+   "ts": 1798383666,
+   "status": "posted",
+   "label": "No Article Provided",
+   "title": "Dedicated cryptanalysis safeguards for Gemini"
   }
  }
 }
