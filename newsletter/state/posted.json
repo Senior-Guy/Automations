@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": {
-   "ts": 1796576334,
-   "status": "posted",
-   "label": "YouTube Demonizes AI Music",
-   "title": "YouTube is demonetizing AI music"
-  },
-  "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
-   "ts": 1796576344,
-   "status": "posted",
-   "label": "Pangram CEO Warns Overconfidence",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
-  },
   "the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley": {
    "ts": 1796580031,
    "status": "posted",
@@ -4127,6 +4115,12 @@
    "status": "posted",
    "label": "GPT-6.2 Astra Falls Short",
    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't"
+  },
+  "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
+   "ts": 1798394442,
+   "status": "posted",
+   "label": "AI-Assisted Attack Hits China Payments",
+   "title": "Asia-Pacific ends 2026 on high cyber alert"
   }
  }
 }
