@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley": {
-   "ts": 1796580031,
-   "status": "posted",
-   "label": "Hinton's Radiology Prediction Critiqued",
-   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley"
-  },
   "www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
    "ts": 1796587229,
    "status": "posted",
@@ -4121,6 +4115,12 @@
    "status": "posted",
    "label": "AI-Assisted Attack Hits China Payments",
    "title": "Asia-Pacific ends 2026 on high cyber alert"
+  },
+  "the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": {
+   "ts": 1798398041,
+   "status": "posted",
+   "label": "Google DeepMind Adds Gemini Safeguards",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
   }
  }
 }
