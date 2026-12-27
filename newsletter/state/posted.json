@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
-   "ts": 1796551228,
-   "status": "posted",
-   "label": "OpenAI Model Challenges Poincaré Conjecture",
-   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up"
-  },
-  "the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": {
-   "ts": 1796551236,
-   "status": "posted",
-   "label": "Ai2 Trains Agent on $17 Mini-Internet",
-   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
-  },
   "the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should": {
    "ts": 1796558432,
    "status": "posted",
@@ -4121,6 +4109,30 @@
    "status": "posted",
    "label": "Pangram AI Detector Tested",
    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+  },
+  "the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
+   "ts": 1798369239,
+   "status": "posted",
+   "label": "OpenAI AI Solves BSD Conjecture",
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem"
+  },
+  "the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": {
+   "ts": 1798369245,
+   "status": "posted",
+   "label": "Tencent Hy World 3 Launch",
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds"
+  },
+  "www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release": {
+   "ts": 1798369253,
+   "status": "posted",
+   "label": "CyberTofue Releases Superintelligence 1",
+   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model"
+  },
+  "www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude": {
+   "ts": 1798369269,
+   "status": "posted",
+   "label": "It’s Official. I’m a Widget Guy Now",
+   "title": "It’s Official. I’m a Widget Guy Now"
   }
  }
 }
