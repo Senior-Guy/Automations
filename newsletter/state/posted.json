@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
-   "ts": 1796511632,
-   "status": "posted",
-   "label": "Pioneer Works Faces Palantir Backlash",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
-  },
-  "www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model": {
-   "ts": 1796533225,
-   "status": "posted",
-   "label": "Amazon Launches Chronos-3 Forecasting Model",
-   "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text"
-  },
   "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
    "ts": 1796551228,
    "status": "posted",
@@ -4115,6 +4103,12 @@
    "status": "posted",
    "label": "North Korean Hack Targets Binance",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+  },
+  "www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel": {
+   "ts": 1798351239,
+   "status": "posted",
+   "label": "Orion Optimization Solver Launched",
+   "title": "Meet Orion: A New Superhuman Optimization Software"
   }
  }
 }
