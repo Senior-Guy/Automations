@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
-   "ts": 1796594433,
-   "status": "posted",
-   "label": "Anything Advises Migration to Replit",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
-  },
-  "techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
-   "ts": 1796594440,
-   "status": "posted",
-   "label": "Inevitable Event Noted",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
-  },
   "the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
    "ts": 1796637641,
    "status": "posted",
@@ -4121,6 +4109,12 @@
    "status": "posted",
    "label": "Voice AI Advances 2026",
    "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026"
+  },
+  "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
+   "ts": 1798412441,
+   "status": "posted",
+   "label": "Trump Warns Chip Controls",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
   }
  }
 }
