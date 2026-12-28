@@ -4115,6 +4115,12 @@
    "status": "posted",
    "label": "Trump Warns Chip Controls",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+  },
+  "github.com/albiondevteam/albion-security-disclosure": {
+   "ts": 1798419278,
+   "status": "posted",
+   "label": "Albion Online Vulnerability Reporting Guidelines",
+   "title": "AlbionDevTeam/albion-security-disclosure - Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, "
   }
  }
 }
