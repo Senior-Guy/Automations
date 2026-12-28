@@ -1,29 +1,5 @@
 {
  "items": {
-  "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service": {
-   "ts": 1796655648,
-   "status": "posted",
-   "label": "Tidal Removes AI-Generated Songs",
-   "title": "Tidal is getting rid of 29 million AI songs nobody asked for"
-  },
-  "news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": {
-   "ts": 1796655655,
-   "status": "posted",
-   "label": "MIT DeepMind AI Future Talk",
-   "title": "What does it mean to be a scientist in a world with AI?"
-  },
-  "techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": {
-   "ts": 1796655664,
-   "status": "posted",
-   "label": "Tesla Dissolves Merger Committee",
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation"
-  },
-  "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
-   "ts": 1796655671,
-   "status": "posted",
-   "label": "Cohere Adds Speech-Cleaning Mode",
-   "title": "Cohere updates its open-source transcription model, launches a nano version"
-  },
   "the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check": {
    "ts": 1796659233,
    "status": "posted",
@@ -4145,6 +4121,24 @@
    "status": "posted",
    "label": "AI Security Failures Spotlighted",
    "title": "2026 was the year that AI changed security forever"
+  },
+  "the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps": {
+   "ts": 1798473635,
+   "status": "posted",
+   "label": "Anthropic Halts Claude Verification Test",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps"
+  },
+  "the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them": {
+   "ts": 1798473641,
+   "status": "posted",
+   "label": "Shadow Principals Raise Liability Concerns",
+   "title": "Users could be liable for what AI agents do, even when they have little control over them"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+   "ts": 1798473647,
+   "status": "posted",
+   "label": "Trump Rejects AI Chip Export Bill",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
   }
  }
 }
