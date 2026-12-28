@@ -1,29 +1,5 @@
 {
  "items": {
-  "engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation": {
-   "ts": 1796666433,
-   "status": "posted",
-   "label": "Meta Velox Joins Linux Foundation",
-   "title": "Meta Is Contributing Velox to the Linux Foundation"
-  },
-  "engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": {
-   "ts": 1796666439,
-   "status": "posted",
-   "label": "Meta Launches Ads Efficiency Agent",
-   "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
-  },
-  "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing": {
-   "ts": 1796666446,
-   "status": "posted",
-   "label": "Paradox Admits AI-Assisted DLC Writing",
-   "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing"
-  },
-  "aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
-   "ts": 1796666454,
-   "status": "posted",
-   "label": "Bedrock AgentCore Caching Cuts Latency",
-   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
-  },
   "the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
    "ts": 1796670036,
    "status": "posted",
@@ -4025,6 +4001,18 @@
    "status": "posted",
    "label": "Amazon Bedrock Managed Agents",
    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+  },
+  "the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows": {
+   "ts": 1798484017,
+   "status": "posted",
+   "label": "Senior SWE-bench Benchmark Released",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+   "ts": 1798484023,
+   "status": "posted",
+   "label": "WEX Deploys Bedrock AgentCore Identity Governance",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
   }
  }
 }
