@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
-   "ts": 1796670036,
-   "status": "posted",
-   "label": "US Firms Cite AI Layoffs",
-   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
-  },
-  "www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away": {
-   "ts": 1796670045,
-   "status": "posted",
-   "label": "AI Threatens Cryptography Standards",
-   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
-   "ts": 1796670053,
-   "status": "posted",
-   "label": "AI Agents Interoperability Initiative",
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
-  },
-  "the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": {
-   "ts": 1796670060,
-   "status": "posted",
-   "label": "Cohere Launches Transcribe 2 Models",
-   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks"
-  },
-  "arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz": {
-   "ts": 1796673636,
-   "status": "posted",
-   "label": "US Drone Boat Rescue Contested",
-   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz"
-  },
   "the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots": {
    "ts": 1796677236,
    "status": "posted",
@@ -4013,6 +3983,12 @@
    "status": "posted",
    "label": "WEX Deploys Bedrock AgentCore Identity Governance",
    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
+  },
+  "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+   "ts": 1798491638,
+   "status": "posted",
+   "label": "AI Startup Lessons for 2027",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
   }
  }
 }
