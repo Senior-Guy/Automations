@@ -1,29 +1,5 @@
 {
  "items": {
-  "the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots": {
-   "ts": 1796677236,
-   "status": "posted",
-   "label": "RMIT Unveils Sans AI Font",
-   "title": "Sans AI font turns scraped web text into gibberish for AI bots"
-  },
-  "techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label": {
-   "ts": 1796677243,
-   "status": "posted",
-   "label": "New AI Usage Label",
-   "title": "Suno wants to redefine what counts as AI-generated music with new label"
-  },
-  "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
-   "ts": 1796679867,
-   "status": "posted",
-   "label": "DeepSeek Uses Secret Nvidia Tech",
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
-  },
-  "aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
-   "ts": 1796679873,
-   "status": "posted",
-   "label": "SageMaker Studio HyperPod Enhancements",
-   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio"
-  },
   "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": {
    "ts": 1796688037,
    "status": "posted",
@@ -3989,6 +3965,18 @@
    "status": "posted",
    "label": "AI Startup Lessons for 2027",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+  },
+  "techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+   "ts": 1798495243,
+   "status": "posted",
+   "label": "Perplexity Measures Frontier AI",
+   "title": "Can a word-guessing game keep AI under control?"
+  },
+  "www.marktechpost.com/2026/12/28/what-is-a-token-factory": {
+   "ts": 1798495250,
+   "status": "posted",
+   "label": "Understanding AI Token Factories",
+   "title": "What Is a Token Factory? How It Works, Costs and Limits"
   }
  }
 }
