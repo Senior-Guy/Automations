@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
-   "ts": 1796644832,
-   "status": "posted",
-   "label": "OpenAI Chief Warns AI Arms Race",
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
-  },
-  "the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out": {
-   "ts": 1796644840,
-   "status": "posted",
-   "label": "Ganzi Warns AI Power Shortage",
-   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out"
-  },
   "the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident": {
    "ts": 1796648434,
    "status": "posted",
@@ -4151,6 +4139,24 @@
    "status": "posted",
    "label": "AI Targets Mathematicians 2026",
    "title": "Math Drama Is Officially the Sexiest Drama"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": {
+   "ts": 1798462844,
+   "status": "posted",
+   "label": "AI Handles Email Overload",
+   "title": "I’m ready to hand my inbox over to AI"
+  },
+  "www.theverge.com/tech/1062023/pangram-ai-writing-2026": {
+   "ts": 1798462850,
+   "status": "posted",
+   "label": "Pangram AI Detection Startup Under Scrutiny",
+   "title": "The year AI broke our faith in the written world"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": {
+   "ts": 1798462856,
+   "status": "posted",
+   "label": "AI Race Under Scrutiny",
+   "title": "The AI race to where?"
   }
  }
 }
