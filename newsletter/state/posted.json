@@ -1,11 +1,5 @@
 {
  "items": {
-  "the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
-   "ts": 1796637641,
-   "status": "posted",
-   "label": "NSA Mulls AI Crypto Limits",
-   "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption"
-  },
   "www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "ts": 1796644832,
    "status": "posted",
@@ -4133,6 +4127,18 @@
    "status": "posted",
    "label": "Rise of AI Decision Models",
    "title": "What Is a Decision Model? How It Works, Best Models and Limits"
+  },
+  "the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science": {
+   "ts": 1798455638,
+   "status": "posted",
+   "label": "AI Agents Standardize Statistics",
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+  },
+  "www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026": {
+   "ts": 1798455644,
+   "status": "posted",
+   "label": "Figures Driving Online Fear",
+   "title": "The Most Dangerous People on the Internet in 2026"
   }
  }
 }
