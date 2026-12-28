@@ -1,29 +1,5 @@
 {
  "items": {
-  "the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check": {
-   "ts": 1796659233,
-   "status": "posted",
-   "label": "Emaar Founder Threatens AI Lawsuits",
-   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check"
-  },
-  "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": {
-   "ts": 1796659240,
-   "status": "posted",
-   "label": "OpenAI Seeks Dismissal of Lawsuits",
-   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations"
-  },
-  "aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore": {
-   "ts": 1796659247,
-   "status": "posted",
-   "label": "AWS Launches IDP Evaluation Framework",
-   "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore"
-  },
-  "aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks": {
-   "ts": 1796659254,
-   "status": "posted",
-   "label": "AWS Introduces Policy-as-Code for Payroll",
-   "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks"
-  },
   "the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules": {
    "ts": 1796662840,
    "status": "posted",
@@ -4139,6 +4115,30 @@
    "status": "posted",
    "label": "Trump Rejects AI Chip Export Bill",
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+  },
+  "engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": {
+   "ts": 1798477243,
+   "status": "posted",
+   "label": "Meta Opens Astryx Design System",
+   "title": "Astryx: Building a Design System With the Community"
+  },
+  "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+   "ts": 1798477250,
+   "status": "posted",
+   "label": "Google AI 2027 Product Animation",
+   "title": "6 ways to stick to your 2027 resolutions with Search"
+  },
+  "aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": {
+   "ts": 1798477255,
+   "status": "posted",
+   "label": "Managing Bedrock Model Lifecycle",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+  },
+  "www.marktechpost.com/2026/12/28/what-is-mcp": {
+   "ts": 1798477261,
+   "status": "posted",
+   "label": "Model Context Protocol Overview",
+   "title": "What Is MCP? How It Works, What It Costs and Where It Fails"
   }
  }
 }
