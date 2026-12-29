@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
-   "ts": 1796720433,
-   "status": "posted",
-   "label": "Suno Announces AI Music Labeling",
-   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity"
-  },
-  "www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing": {
-   "ts": 1796720441,
-   "status": "posted",
-   "label": "White Circle Offers Security Alternative",
-   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
-  },
   "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
    "ts": 1796727633,
    "status": "posted",
@@ -3983,6 +3971,12 @@
    "status": "posted",
    "label": "Gemini Cryptanalysis Safeguards Rollout",
    "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
+  },
+  "the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser": {
+   "ts": 1798538448,
+   "status": "posted",
+   "label": "Codex Cloud Enables Browser App Testing",
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
   }
  }
 }
