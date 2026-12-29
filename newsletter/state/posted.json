@@ -1,77 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
-   "ts": 1796760037,
-   "status": "posted",
-   "label": "Anthropic Adds Encryption Guardrails",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
-  },
-  "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
-   "ts": 1796760045,
-   "status": "posted",
-   "label": "Google Releases Nano Banana 3",
-   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model"
-  },
-  "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": {
-   "ts": 1796760052,
-   "status": "posted",
-   "label": "Brad Smith Warns AI Risks",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
-  },
-  "www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": {
-   "ts": 1796760059,
-   "status": "posted",
-   "label": "DOJ Indicts Exec Over Nvidia Chips",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
-  },
-  "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories": {
-   "ts": 1796760065,
-   "status": "posted",
-   "label": "NYT Sues SpaceX Over Grok",
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time"
-  },
-  "news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208": {
-   "ts": 1796760072,
-   "status": "posted",
-   "label": "Satellites Detect AI Data Center Pollution",
-   "title": "Data centers can produce pollution that is detectable from space, MIT study finds"
-  },
-  "aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": {
-   "ts": 1796760079,
-   "status": "posted",
-   "label": "CentralSquare AI Development Workshops",
-   "title": "How CentralSquare builds and tests software with AI-driven development"
-  },
-  "aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
-   "ts": 1796760095,
-   "status": "posted",
-   "label": "Strands Box Deploys on AgentCore",
-   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"
-  },
-  "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers": {
-   "ts": 1796760107,
-   "status": "posted",
-   "label": "Amazon Tests New Delivery Robots",
-   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers"
-  },
-  "huggingface.co/blog/allenai/specter3": {
-   "ts": 1796760940,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval"
-  },
-  "techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": {
-   "ts": 1796760947,
-   "status": "posted",
-   "label": "Nvidia-Enron Scandal Comparison",
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500"
-  },
-  "techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": {
-   "ts": 1796763628,
-   "status": "posted",
-   "label": "Agent Mission Alignment Gap",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers"
-  },
   "the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory": {
    "ts": 1796767236,
    "status": "posted",
@@ -3899,6 +3827,12 @@
    "status": "posted",
    "label": "AI-Assisted Langlands Proof Posted",
    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+  },
+  "techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
+   "ts": 1798578046,
+   "status": "posted",
+   "label": "XPeng Robotics to Outpace Cars",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
   }
  }
 }
