@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
-   "ts": 1796749248,
-   "status": "posted",
-   "label": "SuperNori Launches Multifunctional Assistant",
-   "title": "Nori launches an AI agent to help families manage their everyday lives"
-  },
   "blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
    "ts": 1796752833,
    "status": "posted",
@@ -3983,6 +3977,12 @@
    "status": "posted",
    "label": "Unattended Coding Agents Identity",
    "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore"
+  },
+  "the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models": {
+   "ts": 1798567243,
+   "status": "posted",
+   "label": "Google Gemini Code Breach",
+   "title": "Hacker steals code from two of Google's Gemini AI models"
   }
  }
 }
