@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
-   "ts": 1796731231,
-   "status": "posted",
-   "label": "NYT Sues SpaceX Over Grok",
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
-  },
   "the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive": {
    "ts": 1796734836,
    "status": "posted",
@@ -4007,6 +4001,12 @@
    "status": "posted",
    "label": "Merging Minds via BCIs",
    "title": "Get Ready for AI in Your Brain"
+  },
+  "www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+   "ts": 1798549240,
+   "status": "posted",
+   "label": "Democrats Gain AI Regulatory Power",
+   "title": "A guide to Congress’ big plans for Big Tech"
   }
  }
 }
