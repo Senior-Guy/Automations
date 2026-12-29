@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent": {
-   "ts": 1796738433,
-   "status": "posted",
-   "label": "Anthropic Guides AI Agent Production",
-   "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
-  },
-  "www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": {
-   "ts": 1796738443,
-   "status": "posted",
-   "label": "The Verge 2026 Year in Review",
-   "title": "The Verge’s 2026 in review"
-  },
   "techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": {
    "ts": 1796742047,
    "status": "posted",
@@ -4001,6 +3989,12 @@
    "status": "posted",
    "label": "Claude Adds Office Suite",
    "title": "Claude’s office suite is a logical step toward workplace slopification"
+  },
+  "the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it": {
+   "ts": 1798556438,
+   "status": "posted",
+   "label": "Anthropic Deletes Hidden Test Data",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it"
   }
  }
 }
