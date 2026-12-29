@@ -1,41 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": {
-   "ts": 1796742047,
-   "status": "posted",
-   "label": "Bites Targets Direct Food Ordering",
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
-  },
-  "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
-   "ts": 1796745639,
-   "status": "posted",
-   "label": "NYT Sues Multiple AI Firms",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
-  },
-  "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": {
-   "ts": 1796745646,
-   "status": "posted",
-   "label": "Executives Learn Megaspeed Issues",
-   "title": "Nvidia keeps finding out about chip diversion from journalists"
-  },
-  "techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": {
-   "ts": 1796745653,
-   "status": "posted",
-   "label": "Roblox Build Reaches Milestones",
-   "title": "Roblox brings its AI game creation tool Build to the US"
-  },
-  "www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": {
-   "ts": 1796749234,
-   "status": "posted",
-   "label": "Nothing Ear Note Headphones",
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones"
-  },
-  "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity": {
-   "ts": 1796749241,
-   "status": "posted",
-   "label": "Nothing Ear Note Earbuds",
-   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity"
-  },
   "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
    "ts": 1796749248,
    "status": "posted",
@@ -3995,6 +3959,30 @@
    "status": "posted",
    "label": "Anthropic Deletes Hidden Test Data",
    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it"
+  },
+  "techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+   "ts": 1798563661,
+   "status": "posted",
+   "label": "Nvidia's Massive AI Startup Investments",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+  },
+  "techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": {
+   "ts": 1798563667,
+   "status": "posted",
+   "label": "AI 2027 Market Forecast",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027"
+  },
+  "aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
+   "ts": 1798563673,
+   "status": "posted",
+   "label": "Building a Reuse Layer",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room"
+  },
+  "aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": {
+   "ts": 1798563679,
+   "status": "posted",
+   "label": "Unattended Coding Agents Identity",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore"
   }
  }
 }
