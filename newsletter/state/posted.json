@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
-   "ts": 1796727633,
-   "status": "posted",
-   "label": "Inco Raises $45M for AI Acceleration",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
-  },
   "www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
    "ts": 1796731231,
    "status": "posted",
@@ -4001,6 +3995,18 @@
    "status": "posted",
    "label": "OpenAI Prioritizes Revenue Over Growth",
    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+   "ts": 1798545642,
+   "status": "posted",
+   "label": "Anthropic Removes Spyware Module",
+   "title": "Anthropic removes Claude feature that silently scanned your devices"
+  },
+  "www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai": {
+   "ts": 1798545649,
+   "status": "posted",
+   "label": "Merging Minds via BCIs",
+   "title": "Get Ready for AI in Your Brain"
   }
  }
 }
