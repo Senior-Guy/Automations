@@ -1,29 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory": {
-   "ts": 1796767236,
-   "status": "posted",
-   "label": "Anthropic Blocks Claude Cryptanalysis",
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
-  },
-  "news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208": {
-   "ts": 1796767242,
-   "status": "posted",
-   "label": "Leinweber Fellows Meet at MIT",
-   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows"
-  },
-  "aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
-   "ts": 1796767250,
-   "status": "posted",
-   "label": "Odyssey Optimizes World Model Performance",
-   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
-  },
-  "aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
-   "ts": 1796767257,
-   "status": "posted",
-   "label": "Amazon Transcribe Synchronous API",
-   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
-  },
   "www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
    "ts": 1796770826,
    "status": "posted",
@@ -3833,6 +3809,18 @@
    "status": "posted",
    "label": "XPeng Robotics to Outpace Cars",
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+   "ts": 1798585238,
+   "status": "posted",
+   "label": "Meta AI Chief Predicts Superiority",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+  },
+  "www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition": {
+   "ts": 1798585244,
+   "status": "posted",
+   "label": "Telegram Open‑Sources TinyASR",
+   "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
   }
  }
 }
