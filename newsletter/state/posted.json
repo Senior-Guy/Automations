@@ -1,11 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": {
-   "ts": 1796688037,
-   "status": "posted",
-   "label": "Instinct‑DoorDash AI Ordering Partnership",
-   "title": "Instinct and DoorDash team up for agent-led deliveries"
-  },
   "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
    "ts": 1796720433,
    "status": "posted",
@@ -3983,6 +3977,12 @@
    "status": "posted",
    "label": "AI Labor Market Shift",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch"
+  },
+  "www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards": {
+   "ts": 1798516840,
+   "status": "posted",
+   "label": "Gemini Cryptanalysis Safeguards Rollout",
+   "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
   }
  }
 }
