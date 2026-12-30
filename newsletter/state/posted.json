@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
-   "ts": 1796774452,
-   "status": "posted",
-   "label": "Microsoft Calls for AI Regulation",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
-  },
-  "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
-   "ts": 1796774459,
-   "status": "posted",
-   "label": "Merger Called Off, Companies Stay Close",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
-  },
   "news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209": {
    "ts": 1796794392,
    "status": "posted",
@@ -3815,6 +3803,12 @@
    "status": "posted",
    "label": "TechCrunch Curated Favorites",
    "title": "We dug, we pestered, we published: our favorite scoops of 2026"
+  },
+  "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+   "ts": 1798590248,
+   "status": "posted",
+   "label": "Privacy Questioned by Wang",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
   }
  }
 }
