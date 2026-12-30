@@ -1,29 +1,5 @@
 {
  "items": {
-  "openai.com/index/mazda-openai-automotive-design-astra": {
-   "ts": 1796835628,
-   "status": "posted",
-   "label": "Mazda Partners with OpenAI",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
-  },
-  "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
-   "ts": 1796835638,
-   "status": "posted",
-   "label": "Google Co-Designs Policy Compass",
-   "title": "We’re co-designing an AI research assistant for policymakers."
-  },
-  "techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot": {
-   "ts": 1796835646,
-   "status": "posted",
-   "label": "Palihapitiya Bets on Arizona AI Hub",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
-  },
-  "news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209": {
-   "ts": 1796835652,
-   "status": "posted",
-   "label": "AI Detects Antidepressant Use via Breathing",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant"
-  },
   "the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates": {
    "ts": 1796839234,
    "status": "posted",
@@ -3815,6 +3791,12 @@
    "status": "posted",
    "label": "AWS Quick User Group Launches in Bengaluru",
    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru"
+  },
+  "the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": {
+   "ts": 1798653643,
+   "status": "posted",
+   "label": "SpaceX Trains Grok with Anthropic Models",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
   }
  }
 }
