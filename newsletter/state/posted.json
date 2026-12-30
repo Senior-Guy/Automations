@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
-   "ts": 1796832044,
-   "status": "posted",
-   "label": "Startup Enables AI Agents Messaging",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
-  },
-  "www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track": {
-   "ts": 1796832051,
-   "status": "posted",
-   "label": "AI 2027 Report Review",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
-  },
   "openai.com/index/mazda-openai-automotive-design-astra": {
    "ts": 1796835628,
    "status": "posted",
@@ -3809,6 +3797,24 @@
    "status": "posted",
    "label": "Disabling Gemini Write Pop-ups",
    "title": "How to get the AI pop-ups in your Google Docs to go away"
+  },
+  "the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up": {
+   "ts": 1798650042,
+   "status": "posted",
+   "label": "South Korea Allows Hang‑ups",
+   "title": "When AI agents call, South Korea says it's OK to hang up"
+  },
+  "aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": {
+   "ts": 1798650050,
+   "status": "posted",
+   "label": "Dropbox Automates Launch Readiness",
+   "title": "Dropbox transforms product launch process with AWS Quick"
+  },
+  "aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": {
+   "ts": 1798650056,
+   "status": "posted",
+   "label": "AWS Quick User Group Launches in Bengaluru",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru"
   }
  }
 }
