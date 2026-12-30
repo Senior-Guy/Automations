@@ -1,23 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth": {
-   "ts": 1796828436,
-   "status": "posted",
-   "label": "Fundwell Boosts Onboarding with Verified Data",
-   "title": "Fraud prevention as a catalyst for growth"
-  },
-  "www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
-   "ts": 1796828445,
-   "status": "posted",
-   "label": "Google Rolls Out Gemini Agent",
-   "title": "Google is rolling out its Gemini AI agent for work"
-  },
-  "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work": {
-   "ts": 1796828452,
-   "status": "posted",
-   "label": "Google Launches Cute AI Helpers",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
-  },
   "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
    "ts": 1796832044,
    "status": "posted",
@@ -3815,6 +3797,18 @@
    "status": "posted",
    "label": "ByteDance Launches SeedWorld Platform",
    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds"
+  },
+  "www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+   "ts": 1798646323,
+   "status": "posted",
+   "label": "FBI Probes Google Gemini Hack",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+  },
+  "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs": {
+   "ts": 1798646328,
+   "status": "posted",
+   "label": "Disabling Gemini Write Pop-ups",
+   "title": "How to get the AI pop-ups in your Google Docs to go away"
   }
  }
 }
