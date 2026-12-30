@@ -1,47 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": {
-   "ts": 1796842831,
-   "status": "posted",
-   "label": "OpenAI Internal Model Boosts Design Optimization",
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\""
-  },
-  "engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses": {
-   "ts": 1796842838,
-   "status": "posted",
-   "label": "Meta AI Glasses Battery Engineering",
-   "title": "Battery Life Engineering for AI Glasses"
-  },
-  "www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
-   "ts": 1796842844,
-   "status": "posted",
-   "label": "Prince Sparks Bitcoin Security Debate",
-   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare"
-  },
-  "developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics": {
-   "ts": 1796842851,
-   "status": "posted",
-   "label": "NVIDIA NCCL Communication Library",
-   "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
-   "ts": 1796842858,
-   "status": "posted",
-   "label": "Post-Quantum Crypto Threat",
-   "title": "The transition to post-quantum cryptography is urgent but confusing"
-  },
-  "the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": {
-   "ts": 1796846432,
-   "status": "posted",
-   "label": "CIA Shares China AI Intel",
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
-  },
-  "huggingface.co/blog/dharma-ai/lenovo-nvidia-hackathon-thinkstation-pgx": {
-   "ts": 1796846438,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
-  },
   "www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe": {
    "ts": 1796846446,
    "status": "posted",
@@ -3755,6 +3713,12 @@
    "status": "posted",
    "label": "NEJM AI Reduces Review Requirements",
    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review"
+  },
+  "aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": {
+   "ts": 1798660861,
+   "status": "posted",
+   "label": "Senpex Deploys Bedrock AgentCore",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
   }
  }
 }
