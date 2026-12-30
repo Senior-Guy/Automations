@@ -1,17 +1,5 @@
 {
  "items": {
-  "techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device": {
-   "ts": 1796824830,
-   "status": "posted",
-   "label": "Amazon Bee Eclipse Privacy Concerns",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too"
-  },
-  "www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded": {
-   "ts": 1796824838,
-   "status": "posted",
-   "label": "Iranian Malware Disrupts US Water Utilities",
-   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded"
-  },
   "www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth": {
    "ts": 1796828436,
    "status": "posted",
@@ -3815,6 +3803,12 @@
    "status": "posted",
    "label": "Neoclouds Face Turbulent 2027",
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+  },
+  "the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits": {
+   "ts": 1798639258,
+   "status": "posted",
+   "label": "Alibaba Launches Qwen-Image-3.5",
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
   }
  }
 }
