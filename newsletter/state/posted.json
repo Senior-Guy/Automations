@@ -1,11 +1,5 @@
 {
  "items": {
-  "news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209": {
-   "ts": 1796794392,
-   "status": "posted",
-   "label": "MIT Researchers Enable Architecture Transfer",
-   "title": "Designing deep-learning models that require less memory and power when deployed"
-  },
   "the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds": {
    "ts": 1796810429,
    "status": "posted",
@@ -3809,6 +3803,12 @@
    "status": "posted",
    "label": "Privacy Questioned by Wang",
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+  },
+  "the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment": {
+   "ts": 1798624837,
+   "status": "posted",
+   "label": "Meta AI Chief Predicts AI Dominance",
+   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
   }
  }
 }
