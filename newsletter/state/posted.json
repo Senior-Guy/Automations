@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds": {
-   "ts": 1796810429,
-   "status": "posted",
-   "label": "AI Agents Expose Security Gaps",
-   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds"
-  },
-  "news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209": {
-   "ts": 1796814027,
-   "status": "posted",
-   "label": "AI Model Boosts Molecule Identification",
-   "title": "A better way to identify unknown molecules"
-  },
   "news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209": {
    "ts": 1796817658,
    "status": "posted",
@@ -3809,6 +3797,24 @@
    "status": "posted",
    "label": "Meta AI Chief Predicts AI Dominance",
    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
+  },
+  "the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too": {
+   "ts": 1798628444,
+   "status": "posted",
+   "label": "Google Gemini Code Theft",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+  },
+  "www.marktechpost.com/2026/12/30/what-is-an-agent-harness": {
+   "ts": 1798628450,
+   "status": "posted",
+   "label": "Understanding AI Agent Harnesses",
+   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails"
+  },
+  "www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model": {
+   "ts": 1798628456,
+   "status": "posted",
+   "label": "Alibaba Launches Qwen-Image-3.5",
+   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing"
   }
  }
 }
