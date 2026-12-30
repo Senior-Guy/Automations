@@ -3815,6 +3815,30 @@
    "status": "posted",
    "label": "Alibaba Launches Qwen-Image-3.5",
    "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing"
+  },
+  "the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6": {
+   "ts": 1798632059,
+   "status": "posted",
+   "label": "Anthropic Extends Data Retention",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+   "ts": 1798632066,
+   "status": "posted",
+   "label": "Anthropic Model Security Fallout",
+   "title": "The year AI hacked it all"
+  },
+  "www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "ts": 1798632072,
+   "status": "posted",
+   "label": "Google Removes Camera Coach",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch"
+  },
+  "www.wired.com/story/expired-tired-wired-ai-agents-privacy": {
+   "ts": 1798632078,
+   "status": "posted",
+   "label": "AI Agents vs Targeted Ads",
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways"
   }
  }
 }
