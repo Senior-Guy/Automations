@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
-   "ts": 1796770826,
-   "status": "posted",
-   "label": "Anthropic Blocks Claude Cryptanalysis",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
-  },
-  "research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": {
-   "ts": 1796770834,
-   "status": "posted",
-   "label": "Google Research on Climate & Sustainability",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO"
-  },
   "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
    "ts": 1796774452,
    "status": "posted",
@@ -3821,6 +3809,12 @@
    "status": "posted",
    "label": "Telegram Open‑Sources TinyASR",
    "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
+  },
+  "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+   "ts": 1798588844,
+   "status": "posted",
+   "label": "TechCrunch Curated Favorites",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026"
   }
  }
 }
