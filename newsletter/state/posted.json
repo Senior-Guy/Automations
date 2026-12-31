@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation": {
-   "ts": 1796904047,
-   "status": "posted",
-   "label": "Meta Moves Velox to Linux Foundation",
-   "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance"
-  },
   "the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model": {
    "ts": 1796907632,
    "status": "posted",
@@ -3623,6 +3617,18 @@
    "status": "posted",
    "label": "Tech Year Chaos Quiz",
    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons"
+  },
+  "the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human": {
+   "ts": 1798722046,
+   "status": "posted",
+   "label": "Word Swap Alters AI Detector Verdict",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human"
+  },
+  "www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+   "ts": 1798722052,
+   "status": "posted",
+   "label": "Meta AI Data Center Sparks Power Concerns",
+   "title": "2026’s biggest power play"
   }
  }
 }
