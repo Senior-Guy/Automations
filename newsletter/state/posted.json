@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model": {
-   "ts": 1796907632,
-   "status": "posted",
-   "label": "Swiss Startup Unveils Theta Model",
-   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model"
-  },
-  "the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": {
-   "ts": 1796907638,
-   "status": "posted",
-   "label": "Black Forest Labs Acquires Mimic Robotics",
-   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics"
-  },
   "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
    "ts": 1796911234,
    "status": "posted",
@@ -3629,6 +3617,18 @@
    "status": "posted",
    "label": "Meta AI Data Center Sparks Power Concerns",
    "title": "2026’s biggest power play"
+  },
+  "the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say": {
+   "ts": 1798725636,
+   "status": "posted",
+   "label": "Claude Conjecture Faces Criticism",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say"
+  },
+  "the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility": {
+   "ts": 1798725642,
+   "status": "posted",
+   "label": "Claude Proves Riemann Hypothesis",
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility"
   }
  }
 }
