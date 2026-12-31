@@ -1,41 +1,5 @@
 {
  "items": {
-  "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
-   "ts": 1796911234,
-   "status": "posted",
-   "label": "AlphaFold Kinome Maps Cellular Signals",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
-  },
-  "techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
-   "ts": 1796911242,
-   "status": "posted",
-   "label": "Conduct Valuation Surges 4.5x",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
-  },
-  "openai.com/index/honoring-human-rights-defenders": {
-   "ts": 1796914837,
-   "status": "posted",
-   "label": "OpenAI Releases Human Rights Resources",
-   "title": "Honoring human rights defenders"
-  },
-  "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
-   "ts": 1796914843,
-   "status": "posted",
-   "label": "Nvidia Austerity Halts Anthropic Data Center",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
-  },
-  "www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
-   "ts": 1796914853,
-   "status": "posted",
-   "label": "Gemini AI Guides Coffee Walk",
-   "title": "I wore Google’s trendy new AI glasses for a week"
-  },
-  "www.wired.com/story/flora-ai-ivy-agent": {
-   "ts": 1796914860,
-   "status": "posted",
-   "label": "Flora Launches Ivy Agent",
-   "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps"
-  },
   "openai.com/index/investing-in-san-francisco-housing": {
    "ts": 1796918434,
    "status": "posted",
@@ -3629,6 +3593,18 @@
    "status": "posted",
    "label": "Claude Proves Riemann Hypothesis",
    "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility"
+  },
+  "aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": {
+   "ts": 1798732842,
+   "status": "posted",
+   "label": "Samsung Deploys Bedrock AgentCore",
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore": {
+   "ts": 1798732848,
+   "status": "posted",
+   "label": "Samsung Deploys Bedrock AgentCore",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
   }
  }
 }
