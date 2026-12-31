@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": {
-   "ts": 1796893246,
-   "status": "posted",
-   "label": "Meta Unveils Universal Brain Model",
-   "title": "Meta brings the foundation model approach behind modern AI to brain research"
-  },
-  "www.wired.com/story/black-forest-labs-acquires-mimic-robotics": {
-   "ts": 1796893254,
-   "status": "posted",
-   "label": "Black Forest Labs Targets Robotics",
-   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing"
-  },
-  "huggingface.co/blog/qvac/transcribepsy2": {
-   "ts": 1796894686,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
-  },
   "the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": {
    "ts": 1796896827,
    "status": "posted",
@@ -3617,6 +3599,12 @@
    "status": "posted",
    "label": "Alibaba Releases Qwen-Audio-4",
    "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
+  },
+  "the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first": {
+   "ts": 1798711237,
+   "status": "posted",
+   "label": "US Agencies Flag Crypto Replacements",
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first"
   }
  }
 }
