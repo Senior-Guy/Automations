@@ -1,35 +1,5 @@
 {
  "items": {
-  "engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta": {
-   "ts": 1796929230,
-   "status": "posted",
-   "label": "Meta Deploys Oblivious HTTP",
-   "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
-  },
-  "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
-   "ts": 1796929240,
-   "status": "posted",
-   "label": "Chrome Adds Gemini Skill Builder",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills"
-  },
-  "huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
-   "ts": 1796929247,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "Why Open Models Matter, and When Should Teams Customize Them"
-  },
-  "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context": {
-   "ts": 1796929254,
-   "status": "posted",
-   "label": "SageMaker AI Integrates with Glue Catalog",
-   "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
-  },
-  "www.wired.com/story/great-the-robots-are-speaking-in-tongues-now": {
-   "ts": 1796929262,
-   "status": "posted",
-   "label": "Growing Risks of Machine-Only Language",
-   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans"
-  },
   "the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy": {
    "ts": 1796932834,
    "status": "posted",
@@ -3509,6 +3479,12 @@
    "status": "posted",
    "label": "AI Projects That Faltered",
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+  },
+  "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+   "ts": 1798747237,
+   "status": "posted",
+   "label": "AI Generates Strange New Math",
+   "title": "AI is coming up with math that even experts find strange"
   }
  }
 }
