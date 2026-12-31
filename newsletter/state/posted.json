@@ -1,89 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe": {
-   "ts": 1796846446,
-   "status": "posted",
-   "label": "AI Agents Holiday Shopping",
-   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy"
-  },
-  "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues": {
-   "ts": 1796846453,
-   "status": "posted",
-   "label": "Anthropic Releases Public Artifacts Page",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues"
-  },
-  "the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": {
-   "ts": 1796848648,
-   "status": "posted",
-   "label": "OpenAI textGrain Watermark Detection",
-   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use"
-  },
-  "techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam": {
-   "ts": 1796848654,
-   "status": "posted",
-   "label": "AI Jevons Paradox Cracks",
-   "title": "AI’s Jevons paradox may be losing steam"
-  },
-  "techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican": {
-   "ts": 1796850029,
-   "status": "posted",
-   "label": "Lawmakers Face Data Center Backlash",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
-  },
-  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
-   "ts": 1796853637,
-   "status": "posted",
-   "label": "Neolab Probes AI Perception",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
-  },
-  "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": {
-   "ts": 1796853644,
-   "status": "posted",
-   "label": "US Charges Nvidia Chip Smuggling Ring",
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
-  },
-  "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1": {
-   "ts": 1796853652,
-   "status": "posted",
-   "label": "Nvidia Cuts CEO Salary",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
-  },
-  "www.wired.com/story/openai-power-users-water-and-energy-use": {
-   "ts": 1796853659,
-   "status": "posted",
-   "label": "Report Shows Query Resource Cost",
-   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use"
-  },
-  "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
-   "ts": 1796857231,
-   "status": "posted",
-   "label": "Google Announces Gemini 4 Integration",
-   "title": "Try your Google AI Ultra plan in eligible coding agents"
-  },
-  "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": {
-   "ts": 1796857245,
-   "status": "posted",
-   "label": "Valkai Secures $1.5B Series B",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
-  },
-  "news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209": {
-   "ts": 1796857252,
-   "status": "posted",
-   "label": "MIT SES 10th Anniversary",
-   "title": "Tackling society’s biggest challenges with interdisciplinary expertise"
-  },
-  "www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
-   "ts": 1796857259,
-   "status": "posted",
-   "label": "Nvidia Earnings Reveal Investigations",
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal"
-  },
-  "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
-   "ts": 1796857265,
-   "status": "posted",
-   "label": "Startup Differentiates Good vs Bad Bots",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil"
-  },
   "www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
    "ts": 1796860843,
    "status": "posted",
@@ -3719,6 +3635,18 @@
    "status": "posted",
    "label": "Senpex Deploys Bedrock AgentCore",
    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
+  },
+  "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": {
+   "ts": 1798675246,
+   "status": "posted",
+   "label": "SageMaker Optimized Inference Recommendations",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+  },
+  "www.marktechpost.com/2026/12/30/best-agent-harnesses-compared": {
+   "ts": 1798675252,
+   "status": "posted",
+   "label": "Codex CLI Leads Harness Rankings",
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill"
   }
  }
 }
