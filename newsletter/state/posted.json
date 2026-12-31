@@ -1,41 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
-   "ts": 1796860843,
-   "status": "posted",
-   "label": "OpenAI Adds Violence Safeguards",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
-  },
-  "www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model": {
-   "ts": 1796860850,
-   "status": "posted",
-   "label": "Cohere Launches Transcribe 2.0",
-   "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model"
-  },
-  "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
-   "ts": 1796864441,
-   "status": "posted",
-   "label": "Nvidia 10-Q Highlights Business Woes",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business"
-  },
-  "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
-   "ts": 1796871628,
-   "status": "posted",
-   "label": "Nothing Lags AI Adoption",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
-  },
-  "www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine": {
-   "ts": 1796878831,
-   "status": "posted",
-   "label": "MiniMax Open-Sources MFlashKV Engine",
-   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed"
-  },
-  "news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210": {
-   "ts": 1796882430,
-   "status": "posted",
-   "label": "Tool‑Choosing System Boosts LLM Accuracy",
-   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy"
-  },
   "the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": {
    "ts": 1796893246,
    "status": "posted",
@@ -3647,6 +3611,12 @@
    "status": "posted",
    "label": "Codex CLI Leads Harness Rankings",
    "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill"
+  },
+  "www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts": {
+   "ts": 1798707641,
+   "status": "posted",
+   "label": "Alibaba Releases Qwen-Audio-4",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
   }
  }
 }
