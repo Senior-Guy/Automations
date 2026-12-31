@@ -1,35 +1,5 @@
 {
  "items": {
-  "openai.com/index/investing-in-san-francisco-housing": {
-   "ts": 1796918434,
-   "status": "posted",
-   "label": "OpenAI Loans $100M Housing Fund",
-   "title": "Investing in San Francisco"
-  },
-  "techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
-   "ts": 1796918441,
-   "status": "posted",
-   "label": "Sunflower Secures $4.2M Seed Funding",
-   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place"
-  },
-  "huggingface.co/blog/allenai/google-cloud-neurips": {
-   "ts": 1796918450,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "Training the next Olmo with Google Cloud TPUs"
-  },
-  "www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
-   "ts": 1796918461,
-   "status": "posted",
-   "label": "Anthropic Governance Explained by Noah Feldman",
-   "title": "Meet the man who designed Anthropic’s wild corporate structure"
-  },
-  "www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report": {
-   "ts": 1796918468,
-   "status": "posted",
-   "label": "AI Coding Spurs Security Tradeoff",
-   "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report"
-  },
   "the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data": {
    "ts": 1796922033,
    "status": "posted",
@@ -3605,6 +3575,12 @@
    "status": "posted",
    "label": "Samsung Deploys Bedrock AgentCore",
    "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
+  },
+  "news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+   "ts": 1798736433,
+   "status": "posted",
+   "label": "AI Boosts Superconducting Magnet Current",
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy"
   }
  }
 }
