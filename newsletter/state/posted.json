@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/tech/1053803/meta-muse-charm-ai-review": {
-   "ts": 1796997640,
-   "status": "posted",
-   "label": "Meta Releases Muse Charm",
-   "title": "Meta’s Muse Charm is a little too cute"
-  },
   "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
    "ts": 1797001238,
    "status": "posted",
@@ -3371,6 +3365,12 @@
    "status": "posted",
    "label": "SpaceX Launches Grok 5",
    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
+  },
+  "the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training": {
+   "ts": 1798815632,
+   "status": "posted",
+   "label": "River AI Launches River-1",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
   }
  }
 }
