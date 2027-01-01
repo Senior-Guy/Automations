@@ -3365,6 +3365,12 @@
    "status": "posted",
    "label": "Anthropic Claude Data Leak",
    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+  },
+  "the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs": {
+   "ts": 1798797631,
+   "status": "posted",
+   "label": "OpenAI Desktop App Data Leak",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
   }
  }
 }
