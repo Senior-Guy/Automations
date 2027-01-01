@@ -1,29 +1,5 @@
 {
  "items": {
-  "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
-   "ts": 1797001238,
-   "status": "posted",
-   "label": "CANOS Tools Ease Grid Congestion",
-   "title": "Easing power grid congestion"
-  },
-  "www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": {
-   "ts": 1797004839,
-   "status": "posted",
-   "label": "Light Phone III Expands Features",
-   "title": "The minimalist phones are starting to figure it out"
-  },
-  "the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load": {
-   "ts": 1797008428,
-   "status": "posted",
-   "label": "OpenAI Reveals Usage Energy",
-   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
-  },
-  "techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": {
-   "ts": 1797008435,
-   "status": "posted",
-   "label": "US Mulls Soft AI Nationalization",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
-  },
   "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
    "ts": 1797008442,
    "status": "posted",
@@ -3371,6 +3347,12 @@
    "status": "posted",
    "label": "River AI Launches River-1",
    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
+  },
+  "www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+   "ts": 1798822853,
+   "status": "posted",
+   "label": "Anthropic Sends Data to Sift",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
   }
  }
 }
