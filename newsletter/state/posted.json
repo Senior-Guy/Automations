@@ -1,23 +1,5 @@
 {
  "items": {
-  "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
-   "ts": 1797008442,
-   "status": "posted",
-   "label": "Claude Managed Agents Preview",
-   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
-  },
-  "techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
-   "ts": 1797008449,
-   "status": "posted",
-   "label": "Karman Industries Secures $320M Series B",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-  },
-  "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
-   "ts": 1797008459,
-   "status": "posted",
-   "label": "Fallon Comments on Unclear Incident",
-   "title": "Jensen Huang had another bad day in Congress"
-  },
   "the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
    "ts": 1797012037,
    "status": "posted",
@@ -3353,6 +3335,12 @@
    "status": "posted",
    "label": "Anthropic Sends Data to Sift",
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+  },
+  "the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate": {
+   "ts": 1798826434,
+   "status": "posted",
+   "label": "AI-Driven Holiday Cyberattacks Surge",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate"
   }
  }
 }
