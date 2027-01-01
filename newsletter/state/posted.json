@@ -1,17 +1,5 @@
 {
  "items": {
-  "the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
-   "ts": 1797012037,
-   "status": "posted",
-   "label": "Alibaba Unveils Qwen‑SVG Model",
-   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code"
-  },
-  "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
-   "ts": 1797012045,
-   "status": "posted",
-   "label": "Google Research Health Article",
-   "title": "10 years: From a landmark paper to one million AI eye screenings"
-  },
   "www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward": {
    "ts": 1797015630,
    "status": "posted",
@@ -3341,6 +3329,12 @@
    "status": "posted",
    "label": "AI-Driven Holiday Cyberattacks Surge",
    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate"
+  },
+  "techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": {
+   "ts": 1798830036,
+   "status": "posted",
+   "label": "Reclaiming Your Social Feed",
+   "title": "How to regain control of your feed if you’re sticking with social media"
   }
  }
 }
