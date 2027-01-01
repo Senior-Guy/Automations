@@ -1,23 +1,5 @@
 {
  "items": {
-  "the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold": {
-   "ts": 1796994050,
-   "status": "posted",
-   "label": "Anthropic Delays Flagship Model",
-   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
-  },
-  "www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": {
-   "ts": 1796994057,
-   "status": "posted",
-   "label": "Warren Vows AI Accountability",
-   "title": "Elizabeth Warren is sharpening her knives for AI industry"
-  },
-  "www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release": {
-   "ts": 1796994064,
-   "status": "posted",
-   "label": "Zyphra Unveils ZAYA1.5 Diffusion Model",
-   "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding"
-  },
   "www.theverge.com/tech/1053803/meta-muse-charm-ai-review": {
    "ts": 1796997640,
    "status": "posted",
@@ -3383,6 +3365,12 @@
    "status": "posted",
    "label": "Distillation Attack Explained",
    "title": "What Is a Distillation Attack? How It Works and Defenses"
+  },
+  "the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic": {
+   "ts": 1798812040,
+   "status": "posted",
+   "label": "SpaceX Launches Grok 5",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
   }
  }
 }
