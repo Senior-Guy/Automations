@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
-   "ts": 1796983228,
-   "status": "posted",
-   "label": "Chamberlain Revises AI Data Policy",
-   "title": "After outcry, Chamberlain decides it doesn’t own your data"
-  },
   "the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold": {
    "ts": 1796994050,
    "status": "posted",
@@ -3371,6 +3365,24 @@
    "status": "posted",
    "label": "OpenAI Desktop App Data Leak",
    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+  },
+  "www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+   "ts": 1798808430,
+   "status": "posted",
+   "label": "New State AI Regulations Take Effect",
+   "title": "Meet the new tech laws of 2027"
+  },
+  "arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": {
+   "ts": 1798808437,
+   "status": "posted",
+   "label": "Robots and Drones Surge 2026",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown"
+  },
+  "www.marktechpost.com/2027/01/01/what-is-a-distillation-attack": {
+   "ts": 1798808443,
+   "status": "posted",
+   "label": "Distillation Attack Explained",
+   "title": "What Is a Distillation Attack? How It Works and Defenses"
   }
  }
 }
