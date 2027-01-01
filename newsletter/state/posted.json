@@ -1,131 +1,5 @@
 {
  "items": {
-  "the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy": {
-   "ts": 1796932834,
-   "status": "posted",
-   "label": "UK Court Rejects Getty Claim",
-   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation"
-  },
-  "arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says": {
-   "ts": 1796932841,
-   "status": "posted",
-   "label": "Amazon Targets Mobile AI Gadgets",
-   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
-  },
-  "www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
-   "ts": 1796932847,
-   "status": "posted",
-   "label": "Google Launches Gemini Transcribe Models",
-   "title": "Google’s new Gemini transcription models are built right into the app"
-  },
-  "huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
-   "ts": 1796932854,
-   "status": "posted",
-   "label": "No Article Provided",
-   "title": "The Open Data Behind Nemotron Models"
-  },
-  "aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore": {
-   "ts": 1796932860,
-   "status": "posted",
-   "label": "Amazon Bedrock Continuous Insights",
-   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore"
-  },
-  "the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique": {
-   "ts": 1796932866,
-   "status": "posted",
-   "label": "Black Forest Labs Unveils Flung 8B",
-   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique"
-  },
-  "the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors": {
-   "ts": 1796936438,
-   "status": "posted",
-   "label": "Google Launches Gemini Transcribe Models",
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors"
-  },
-  "the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist": {
-   "ts": 1796936445,
-   "status": "posted",
-   "label": "Anthropic Launches Claude Duet",
-   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
-  },
-  "www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model": {
-   "ts": 1796936452,
-   "status": "posted",
-   "label": "Nvidia Halts Advanced AI Sales",
-   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model"
-  },
-  "aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
-   "ts": 1796936459,
-   "status": "posted",
-   "label": "Databox Adds Memory to Genie",
-   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
-  },
-  "www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
-   "ts": 1796940034,
-   "status": "posted",
-   "label": "Apple Adds Third-Party AI to HomeView",
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude"
-  },
-  "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
-   "ts": 1796940040,
-   "status": "posted",
-   "label": "Google Engineer Jeff Klinger Resigns",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’"
-  },
-  "www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-   "ts": 1796940047,
-   "status": "posted",
-   "label": "Nvidia Announces New Compliance Policy",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
-  },
-  "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
-   "ts": 1796940054,
-   "status": "posted",
-   "label": "Nvidia CEO Testifies in Congress",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
-  },
-  "aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
-   "ts": 1796940061,
-   "status": "posted",
-   "label": "Amazon IVS Enables Real-Time Voice Agents",
-   "title": "Build conversational voice agents on WebRTC with Amazon IVS"
-  },
-  "aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore": {
-   "ts": 1796943627,
-   "status": "posted",
-   "label": "Jamf Deploys AI Assistant",
-   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore"
-  },
-  "www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee": {
-   "ts": 1796947242,
-   "status": "posted",
-   "label": "Nvidia CEO Testimony Reaction",
-   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee"
-  },
-  "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
-   "ts": 1796950835,
-   "status": "posted",
-   "label": "Nvidia Stock Retraces Gains",
-   "title": "Nvidia’s stock gives back its Huang bump entirely"
-  },
-  "www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
-   "ts": 1796950842,
-   "status": "posted",
-   "label": "Washington Outraged Over AI Chip Smuggling",
-   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle"
-  },
-  "www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data": {
-   "ts": 1796961639,
-   "status": "posted",
-   "label": "Sakana AI Launches AutoSim",
-   "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code"
-  },
-  "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
-   "ts": 1796976034,
-   "status": "posted",
-   "label": "WhatsApp Pushes Off AI Agents",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
-  },
   "www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
    "ts": 1796983228,
    "status": "posted",
@@ -3485,6 +3359,12 @@
    "status": "posted",
    "label": "AI Generates Strange New Math",
    "title": "AI is coming up with math that even experts find strange"
+  },
+  "the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift": {
+   "ts": 1798790597,
+   "status": "posted",
+   "label": "Anthropic Claude Data Leak",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
   }
  }
 }
