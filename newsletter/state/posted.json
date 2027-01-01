@@ -1,47 +1,5 @@
 {
  "items": {
-  "www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward": {
-   "ts": 1797015630,
-   "status": "posted",
-   "label": "AI Code Factories Face Quality Challenge",
-   "title": "Why dim software factories are the way forward"
-  },
-  "the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029": {
-   "ts": 1797019243,
-   "status": "posted",
-   "label": "Anthropic Predicts AI Explosion",
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
-  },
-  "openai.com/index/introducing-gpt-6-3-astra": {
-   "ts": 1797019250,
-   "status": "posted",
-   "label": "OpenAI Launches GPT-6.3 Astra",
-   "title": "Introducing GPT‑6.3 Astra"
-  },
-  "the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator": {
-   "ts": 1797019261,
-   "status": "posted",
-   "label": "Midjourney Rolls Out V9 Update",
-   "title": "Midjourney is back with a major V9 update to its AI image generator"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
-   "ts": 1797019271,
-   "status": "posted",
-   "label": "OpenAI Launches GPT-6.3 Astra",
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
-  },
-  "the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode": {
-   "ts": 1797022839,
-   "status": "posted",
-   "label": "OpenAI Unveils GPT-6.3 Astra",
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode"
-  },
-  "techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints": {
-   "ts": 1797022846,
-   "status": "posted",
-   "label": "SpaceX Colossus Data Center Lawsuits",
-   "title": "SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?"
-  },
   "developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron": {
    "ts": 1797030031,
    "status": "posted",
@@ -3335,6 +3293,12 @@
    "status": "posted",
    "label": "Reclaiming Your Social Feed",
    "title": "How to regain control of your feed if you’re sticking with social media"
+  },
+  "www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": {
+   "ts": 1798840839,
+   "status": "posted",
+   "label": "Plaud AI Recorder Breach",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations"
   }
  }
 }
