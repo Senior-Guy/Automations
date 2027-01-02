@@ -1,17 +1,5 @@
 {
  "items": {
-  "www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
-   "ts": 1797037224,
-   "status": "posted",
-   "label": "Thinking Machines Releases Inkling 2 Mini Base",
-   "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model"
-  },
-  "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
-   "ts": 1797037231,
-   "status": "posted",
-   "label": "Hyprlabs Commits to Fee‑Free Delivery",
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
-  },
   "www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": {
    "ts": 1797073086,
    "status": "posted",
@@ -3293,6 +3281,12 @@
    "status": "posted",
    "label": "AI Assistant Links to Pestopost",
    "title": "PestoPost/mcp - Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP."
+  },
+  "the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher": {
+   "ts": 1798884059,
+   "status": "posted",
+   "label": "Deepmind Researcher Calls AI Resource",
+   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher"
   }
  }
 }
