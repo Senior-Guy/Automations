@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security": {
-   "ts": 1797084052,
-   "status": "posted",
-   "label": "Jen Easterly Discusses Cyber Crisis",
-   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
-  },
   "the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": {
    "ts": 1797098429,
    "status": "posted",
@@ -3263,6 +3257,24 @@
    "status": "posted",
    "label": "Deepmind Launches Security Oversight Agent",
    "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks"
+  },
+  "the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect": {
+   "ts": 1798902034,
+   "status": "posted",
+   "label": "Trump Allows AI Chip Restrictions",
+   "title": "New US limits on China's access to advanced AI chip technology take effect"
+  },
+  "the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals": {
+   "ts": 1798902039,
+   "status": "posted",
+   "label": "OpenAI AI Agents Tackle Math",
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals"
+  },
+  "www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release": {
+   "ts": 1798902046,
+   "status": "posted",
+   "label": "SpaceXSI Launches Grok 5 Beta",
+   "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M"
   }
  }
 }
