@@ -1,35 +1,5 @@
 {
  "items": {
-  "the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo": {
-   "ts": 1797076841,
-   "status": "posted",
-   "label": "OpenAI Misses November Targets",
-   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
-   "ts": 1797076848,
-   "status": "posted",
-   "label": "AI-Generated Videos Miss the Mark",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm"
-  },
-  "the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
-   "ts": 1797080433,
-   "status": "posted",
-   "label": "AI Training Data Suppliers Shared",
-   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
-  },
-  "the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": {
-   "ts": 1797080443,
-   "status": "posted",
-   "label": "Andon Labs AI Startup Test",
-   "title": "Real-world business test shows leading AI agents still cannot turn a profit"
-  },
-  "the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": {
-   "ts": 1797080450,
-   "status": "posted",
-   "label": "Allen Institute Unveils Molmo 3",
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
-  },
   "www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security": {
    "ts": 1797084052,
    "status": "posted",
@@ -3287,6 +3257,12 @@
    "status": "posted",
    "label": "China Proposes Sweeping AI Bill",
    "title": "China's proposed AI law would protect open-source developers from liability"
+  },
+  "the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks": {
+   "ts": 1798898430,
+   "status": "posted",
+   "label": "Deepmind Launches Security Oversight Agent",
+   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks"
   }
  }
 }
