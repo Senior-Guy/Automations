@@ -1,17 +1,5 @@
 {
  "items": {
-  "developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron": {
-   "ts": 1797030031,
-   "status": "posted",
-   "label": "Retailer-Owned AI Assistants Advantage",
-   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron"
-  },
-  "www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
-   "ts": 1797033639,
-   "status": "posted",
-   "label": "Google SynthID Detects C2PA Credentials",
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now"
-  },
   "www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
    "ts": 1797037224,
    "status": "posted",
@@ -3299,6 +3287,12 @@
    "status": "posted",
    "label": "Plaud AI Recorder Breach",
    "title": "Plaud says a hacker may have accessed your private recordings and conversations"
+  },
+  "github.com/pestopost/mcp": {
+   "ts": 1798851632,
+   "status": "posted",
+   "label": "AI Assistant Links to Pestopost",
+   "title": "PestoPost/mcp - Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP."
   }
  }
 }
