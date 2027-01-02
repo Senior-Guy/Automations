@@ -1,11 +1,5 @@
 {
  "items": {
-  "www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": {
-   "ts": 1797073086,
-   "status": "posted",
-   "label": "Local AI Scam Detection Feature",
-   "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
-  },
   "the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo": {
    "ts": 1797076841,
    "status": "posted",
@@ -3287,6 +3281,12 @@
    "status": "posted",
    "label": "Deepmind Researcher Calls AI Resource",
    "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher"
+  },
+  "the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability": {
+   "ts": 1798891239,
+   "status": "posted",
+   "label": "China Proposes Sweeping AI Bill",
+   "title": "China's proposed AI law would protect open-source developers from liability"
   }
  }
 }
